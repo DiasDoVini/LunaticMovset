@@ -1,0 +1,2999 @@
+Projectiles: {
+	PhantasmalSphere.DisplayName: Phantasmal Sphere
+	VoidSphere.DisplayName: Void Sphere
+	PhantasmalDeathray.DisplayName: Phantasmal Deathray
+	RitualCircle.DisplayName: Ritual Circle
+	IceCrystal.DisplayName: Ice Crystal
+	RitualShield.DisplayName: Ritual Shield
+	NebulaCollapse.DisplayName: Nebula Collapse
+	SolarFlare.DisplayName: Solar Flare
+	StardustField.DisplayName: Stardust Field
+	VortexStorm.DisplayName: Vortex Storm
+	CultistClone.DisplayName: Cultist Clone
+	CultistDragon.DisplayName: Cultist Dragon
+	PhantasmalBolt.DisplayName: Phantasmal Bolt
+	WardPulse.DisplayName: Ward Pulse
+	LightPillar.DisplayName: Light Pillar
+	VerdantOrb.DisplayName: Verdant Orb
+	BlackHole.DisplayName: Black Hole
+	Supernova.DisplayName: Supernova
+	SupernovaDeathray.DisplayName: Supernova Deathray
+	SealStar.DisplayName: Seal Star
+	StarVolleySeal.DisplayName: Star Volley Seal
+	Boulder.DisplayName: Boulder
+	EarthquakeRite.DisplayName: Earthquake Rite
+	ElementAura.DisplayName: Element Aura
+	ElementBlast.DisplayName: Element Blast
+	ElementRite.DisplayName: Element Rite
+	Fireball.DisplayName: Fireball
+	FlameJet.DisplayName: Flame Jet
+	GustWave.DisplayName: Gust Wave
+	Hurricane.DisplayName: Hurricane
+	LineStrike.DisplayName: Arc
+	Meteor.DisplayName: Meteor
+	RockShard.DisplayName: Rock Shard
+	SpellBeam.DisplayName: Beam
+	SpellBolt.DisplayName: Spell
+	SpellMinion.DisplayName: Elemental Spirit
+	SpellPillar.DisplayName: Pillar
+	SpellWard.DisplayName: Ward
+	SpellZone.DisplayName: Spell Field
+	StoneSpike.DisplayName: Stone Spike
+	SunCore.DisplayName: Sun Core
+	Tornado.DisplayName: Tornado
+	TsunamiWave.DisplayName: Tsunami Wave
+	WaterBolt.DisplayName: Water Bolt
+	Whirlpool.DisplayName: Whirlpool
+	WindBlade.DisplayName: Wind Blade
+	CelestialRite.DisplayName: Celestial Rite
+	StarDragon.DisplayName: Star Dragon
+	BubblePrison.DisplayName: Bubble Prison
+	DrawnSlash.DisplayName: Drawn Slash
+	FrozenOrb.DisplayName: Frozen Orb
+	HarvestedSoul.DisplayName: Harvested Soul
+	LastPrism.DisplayName: Last Prism
+	LightningRod.DisplayName: Lightning Rod
+	LockOn.DisplayName: Lock On
+	RainbowRod.DisplayName: Rainbow Rod
+	ReaperSweep.DisplayName: Reaper Sweep
+	SniperScope.DisplayName: Sniper Scope
+	SolarEruption.DisplayName: Solar Eruption
+	Telekinesis.DisplayName: Telekinesis
+	ThousandCuts.DisplayName: Thousand Cuts
+	VampiricTether.DisplayName: Vampiric Tether
+	BabylonWeapon.DisplayName: Babylon Weapon
+	BloodOrb.DisplayName: Blood Orb
+	CruelSun.DisplayName: Cruel Sun
+	ElementSerpent.DisplayName: Element Serpent
+	FireFist.DisplayName: Fire Fist
+	GateOfBabylon.DisplayName: Gate Of Babylon
+	IceClone.DisplayName: Ice Clone
+	LightSwordSwing.DisplayName: Light Sword Swing
+	PsychicStorm.DisplayName: Psychic Storm
+	SandCoffin.DisplayName: Sand Coffin
+	ShadowRemnant.DisplayName: Shadow Remnant
+	ShadowSoldier.DisplayName: Shadow Soldier
+	StandRush.DisplayName: Stand Rush
+	SunDance.DisplayName: Sun Dance
+}
+
+Items: {
+	NullMask: {
+		DisplayName: Null Cultist's Mask
+		Tooltip:
+			'''
+			[c/BFB2E6:Null Cultist] - a form with no magic of its own, which casts whatever you write into it
+			F takes or leaves the form, with the mask equipped or in the inventory
+			Open the inventory for the grimoire and put a tome on each key
+			Tomes are written at a bookcase, with that form's own mask to hand
+			Any tome fits any key
+			Tomes also cast their spell in a plain character's hand
+			Passive: life and mana come back a little faster
+			'''
+	}
+
+	CosmicDye: {
+		DisplayName: Cosmic Dye
+		Tooltip:
+			'''
+			Paints what wears it with the Lunatic Cultist's night sky
+			The nebula drifts and the stars twinkle
+			'''
+	}
+
+	SanctuarySeal: {
+		DisplayName: Sanctuary Seal
+		Tooltip:
+			'''
+			Raises the cult sanctuary around you
+			A chest for every form, with its mask and all the tomes of its spells
+			It flattens whatever stood there, so use it somewhere empty
+			'''
+	}
+
+	TomeCrate: {
+		DisplayName: Tome Crate (test)
+		Tooltip:
+			'''
+			Holds every spell tome in the mod
+			Whatever does not fit in the inventory falls at your feet
+			{$CommonItemTooltip.RightClickToOpen}
+			'''
+	}
+
+	LunaticCrate: {
+		DisplayName: Lunatic Cult Crate
+		Tooltip:
+			'''
+			Holds one of every item in the mod
+			{$CommonItemTooltip.RightClickToOpen}
+			'''
+	}
+
+	CultistMask: {
+		Tooltip: ""
+		DisplayName: Cultist Mask
+	}
+
+	StarlitHourglass: {
+		DisplayName: Starlit Hourglass (test)
+		Tooltip:
+			'''
+			Testing item
+			Equip it as an accessory, or just carry it, and no ultimate has a cooldown
+			Covers the cultist's supernova and every mage's ultimate
+			'''
+	}
+
+	BloodMask: {
+		DisplayName: Hemomancer's Mask
+		Tooltip:
+			'''
+			[c/EB2D3C:Hemomancer] - master of blood, after Choso. Grows stronger as their own life runs low
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Vampire Knives - knives that carry a little of the wound back to you | Vampiric Tether - a thread to the enemy nearest the cursor that drains while you hold it | Sharp Tears - drops of blood driven forward like nails
+			[c/FFD27F:Shift:] Supernova - orbs of blood circle you; cast again to fire them all, after Choso | Piercing Blood - blood compressed while you hold it, loosed as a single shot | Hemoclysm - every bleeding enemy bursts at once, and the blood mends you
+			[c/FFD27F:Ctrl:] Blood Bore - a lance of blood that tunnels through the terrain | Creepers - the creepers of the Brain of Cthulhu circle you and bite | Dreadnautilus - the beast of the blood moon, planted at the cursor and firing
+			[c/FFD27F:Alt:] Blood Pact - you pay in life and take back fury: far heavier spells | Transfusion - a great mending, and everything near you starts to bleed | Blood Ward - a ring of blood that swallows shots and mends you
+			[c/FFD27F:Shift + double tap:] Sanguine Rush - a surge of blood you steer, untouchable while it carries you
+			[c/FFD27F:R:] BLOOD MOON - blood rains over the screen and spikes tear up under every enemy
+			[c/9FD8FF:Exclusive debuff - Hemorrhage:] bleeding out; also steals life
+			Passive: more damage the lower your life, a little life steal, immune to Bleeding
+			'''
+	}
+
+	IceMask: {
+		DisplayName: Cryomancer's Mask
+		Tooltip:
+			'''
+			[c/A0E1FF:Cryomancer] - master of ice, after Todoroki and Sub-Zero. Frozen enemies take more damage
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Frost Shards - shards of ice thrown as fast as you can hold | Shatter - every frozen enemy near the cursor breaks apart at once | Glacier - a surge of ice spikes races along the ground to the cursor
+			[c/FFD27F:Shift:] Ice Sickles - sickles of ice that sweep out and come back | Frozen Orb - an orb that spirals, spraying shards as it turns | Flash Freeze - the cold takes hold and everything near it freezes solid
+			[c/FFD27F:Ctrl:] Ice Spear - a spear of ice that bores through the terrain | Frost Queens - little Ice Queens that hunt beside you | Ice Clone - a double of ice that freezes whatever comes near and shatters when it melts
+			[c/FFD27F:Alt:] Frostbite - the cold sharpens you: heavier spells and enemies that slow as you hit | Glacial Armour - a shell of ice mends you and takes the next blows for you | Ice Ward - a ring of ice that swallows shots and spits them back frozen
+			[c/FFD27F:Shift + double tap:] Glacial Slide - a long skate over the air, untouchable, ending in a burst of cold
+			[c/FFD27F:R:] ABSOLUTE ZERO - the world freezes solid, spikes rise and the cold keeps killing
+			[c/9FD8FF:Exclusive debuff - Deep Freeze:] frozen solid; bosses are only slowed
+			Passive: ice skates, immune to cold, bonus damage to chilled enemies
+			'''
+	}
+
+	CelestialTablet: {
+		DisplayName: Celestial Tablet
+		Tooltip:
+			'''
+			The cultists' tablet, carved with the four celestial pillars
+			F takes or leaves the form of the selected planetary cultist, equipped or in the inventory
+			Q turns to the next cultist and Shift + Q to the previous one, even mid-form
+			Switching keeps the ultimate and movement cooldowns
+			'''
+	}
+
+	SolarMask: {
+		DisplayName: Solar Cultist's Mask
+		Tooltip:
+			'''
+			[c/FFAA32:Solar Cultist] - pillar of the sun, after Escanor. Stronger the higher the sun
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Daybreak Spears - spears of solar flame that stick and keep burning | Solar Eruption - a whip of living fire lashed at the cursor | Solar Pillar - the star of the lunatic cultist gathers overhead and erupts
+			[c/FFD27F:Shift:] Hellfire - orbs of solar fire that bounce and burn what they touch | Cruel Sun - a small sun that swells as it flies and bursts, after Escanor | Corites - beasts of the pillar that charge the nearest enemy and burst
+			[c/FFD27F:Ctrl:] Solar Drill - solar fire melts a tunnel wherever you point | Drakomires - the pillar beasts fight beside you, trailing fire | Solar Totem - a totem of the pillar that throws fire at whatever comes near
+			[c/FFD27F:Alt:] Solar Blaze - the noon burns in you: far heavier spells while the sun is high | Solar Shields - shields of the pillar turn around you and eat the blows | Solar Ward - a ring of solar fire that swallows shots and bursts
+			[c/FFD27F:Shift + double tap:] Solar Charge - the charge of the solar armour, bursting where it lands
+			[c/FFD27F:R:] SOLAR IMPACT - the solar planet falls onto the cursor in a storm of meteors
+			[c/9FD8FF:Exclusive debuff - Solar Detonation:] a sun wakes inside it and bursts when it runs out
+			Passive: stronger by day, peaking at noon; extra defense, immune to fire, lava and Daybreak
+			'''
+	}
+
+	NebulaMask: {
+		DisplayName: Nebula Cultist's Mask
+		Tooltip:
+			'''
+			[c/FF5ACD:Nebula Cultist] - pillar of the mind, after Tatsumaki. Seeking magic that confuses and weakens
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Nebula Blaze - blazes of the nebula that turn and seek the enemy | Nebula Collapse - the gravity well of the lunatic cultist, growing while you hold it | Mind Control - the enemy nearest the cursor turns on its own allies
+			[c/FFD27F:Shift:] Spirit Flames - flames of the pillar that drift in and gather on a target | Psychic Storm - rocks rise around you and are hurled at the cursor, after Tatsumaki | Mind Blast - a wave of thought that leaves enemies confused and reeling
+			[c/FFD27F:Ctrl:] Nebula Drill - nebular light carves a tunnel through the terrain | Nebula Brains - brains of the pillar that float beside you and fire | Brain Suckler - a sucker of the pillar planted at the cursor, draining what it can reach
+			[c/FFD27F:Alt:] Nebula Damage - the pillar booster: everything you cast hits far harder | Nebula Life - the pillar booster that mends you and keeps mending | Nebula Ward - a ring of the nebula that swallows shots and throws them back
+			[c/FFD27F:Shift + double tap:] Mind Step - you appear right behind the enemy nearest the cursor
+			[c/FFD27F:R:] MINDSTORM - beams of the nebula fall on every enemy while their minds come apart
+			[c/9FD8FF:Exclusive debuff - Mindbroken:] charmed, it hunts and hurts its own allies
+			Passive: more critical strikes and mana regeneration, immune to Confused
+			'''
+	}
+
+	StardustMask: {
+		DisplayName: Stardust Cultist's Mask
+		Tooltip:
+			'''
+			[c/5FB4FF:Stardust Cultist] - pillar of the stars, after Jotaro. Fights alongside a host of summons
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Star Bolts - bolts of starlight that seek what you aim at | Stardust Field - the field of the lunatic cultist, which slows enemy shots to a crawl | Constellation - the enemies near the cursor are linked, and share what one of them takes
+			[c/FFD27F:Shift:] Thunder Spear - spears of the pillar that stick and burst after a moment | Star Platinum - a stand rains punches at the cursor while you hold: ORA ORA ORA | Stardust Dragon - the dragon of the pillar coils around you and hunts
+			[c/FFD27F:Ctrl:] Star Drill - a drill of starlight that spins through the terrain | Stardust Cells - cells of the pillar that split and cling to your enemies | Jellyfish - a jellyfish of the pillar planted at the cursor, stinging what comes near
+			[c/FFD27F:Alt:] Stellar Guardian - the guardian of the pillar stands with you and takes the blows | Stardust Renewal - starlight mends you and keeps you whole a while | Stardust Ward - a ring of starlight that swallows shots and throws them back
+			[c/FFD27F:Shift + double tap:] Constellation Dash - a dash that leaves star mines hanging in its wake
+			[c/FFD27F:R:] ZA WARUDO - time stops for everything but you, while a colossal dragon hunts
+			[c/9FD8FF:Exclusive debuff - Constellation:] what hurts one star of the constellation hurts them all
+			Passive: regeneration, extra defense and night vision
+			'''
+	}
+
+	VortexMask: {
+		DisplayName: Vortex Cultist's Mask
+		Tooltip:
+			'''
+			[c/5FEBB9:Vortex Cultist] - pillar of the storm. Fast, precise and hard to catch
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Vortex Rifle - a rifle of the pillar, firing bursts that pierce | Vortex Storm - the storm of the lunatic cultist, raining lightning where it stands | Itano Circus - sweep the cursor to lock on, let go and the rockets swarm in from everywhere
+			[c/FFD27F:Shift:] Phantasm Arrows - volleys of spectral arrows that pierce whatever they find | Magnet Sphere - a sphere that hangs in the air and zaps whatever comes near it | Sniper Shot - take aim behind a laser sight, hold to charge, let go to cross the screen
+			[c/FFD27F:Ctrl:] Phantasmal Drill - a drill of phantasmal light that bores through the terrain | Vortex Hornets - alien hornets of the pillar that dart at your enemies | Lunar Turret - a turret of the pillar planted at the cursor, firing through its portal
+			[c/FFD27F:Alt:] Vortex Stealth - the pillar hides you: unseen, and far heavier when you strike | Vortex Overdrive - the storm runs through you: a heal and everything faster | Vortex Ward - a ring of the storm that throws shots back where they came from
+			[c/FFD27F:Shift + double tap:] Portal Jump - a long jump through a portal, walls and all
+			[c/FFD27F:R:] SINGULARITY - a colossal vortex drags everything in under a storm of lightning
+			[c/9FD8FF:Exclusive debuff - Vortex Shred:] every vortex hit strips more of its armor
+			Passive: armor penetration, more critical strikes and speed
+			'''
+	}
+
+	OmniMaguus: {
+		DisplayName: Omni Maguus
+		Tooltip:
+			'''
+			The mask of every mage
+			F takes or leaves the form of the selected mage, equipped or in the inventory
+			Q turns to the next mage and Shift + Q to the previous one, even mid-form
+			Switching keeps the ultimate and movement cooldowns
+			'''
+	}
+
+	WaterMask: {
+		DisplayName: Hydromancer's Mask
+		Tooltip:
+			'''
+			[c/7FC8FF:Hydromancer] - master of water, after Tobirama and Kisame. Fluid flight: fast, but with momentum
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Seafoam Volley - bubbles burst one after another, soaking whatever they touch | Riptide Lance - a needle of water under pressure, held as long as you like | Maelstrom - a whirlpool opens at the cursor and drags everything toward its eye
+			[c/FFD27F:Shift:] Sleet Volley - shards of frozen sea that chill what they pierce | Water Dragon Bullet - a serpent of water that hunts on its own, after Tobirama | Bubble Prison - the enemy nearest the cursor is sealed in a rising bubble and drowned
+			[c/FFD27F:Ctrl:] Hydro Cutter - a pressurised jet that carves a tunnel through stone | Undines - spirits of the tide that spit bubbles at whatever you fight | Monsoon Cloud - a cloud that hangs over the cursor and pours on whatever stands under it
+			[c/FFD27F:Alt:] Tidal Flow - the tide carries you: swifter spells and swifter flight | Wellspring - a spring wells up and mends whoever stands in it | Tideguard - a ring of water that swallows shots and mends you
+			[c/FFD27F:Shift + double tap:] Undertow - you become the current: untouchable while it carries you
+			[c/FFD27F:R:] TSUNAMI - a wall of ocean sweeps the screen and drags everything with it
+			[c/9FD8FF:Exclusive debuff - Soaked:] slowed and with lowered defense
+			Passive: breathe and swim freely underwater
+			'''
+	}
+
+	FireMask: {
+		DisplayName: Pyromancer's Mask
+		Tooltip:
+			'''
+			[c/FF9C4A:Pyromancer] - master of fire, after Roy Mustang and Ace. Quick, aggressive flight
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Ember Volley - fireballs thrown one after another, setting the air alight | Pyre Breath - a stream of flame that clings and keeps burning | Falling Star - a meteor called down onto the cursor
+			[c/FFD27F:Shift:] Cinder Scatter - embers that bounce and scatter, burning what they graze | Fire Fist - a colossal fist of flame ploughs straight ahead, after Ace | Flame Alchemy - a snap of the fingers and the air explodes at the cursor, after Mustang
+			[c/FFD27F:Ctrl:] Magma Bore - molten rock eats a tunnel wherever you point | Phoenixes - birds of fire that dive at your enemies again and again | Brazier - a standing flame that throws fireballs at whatever comes near
+			[c/FFD27F:Alt:] Kindled Fury - the fire takes you: heavier blows and hotter spells | Phoenix Blessing - the next death is not one: you rise again from your own ashes | Flame Ward - a ring of fire that eats shots and bursts when it breaks
+			[c/FFD27F:Shift + double tap:] Afterburner - you shoot forward on a trail of fire that burns the way behind you
+			[c/FFD27F:R:] RISING SUN - a sun of your own burns overhead and rains fire on everything
+			[c/9FD8FF:Exclusive debuff - Scorched:] burns hard and explodes when it dies
+			Passive: immune to fire and lava
+			'''
+	}
+
+	EarthMask: {
+		DisplayName: Geomancer's Mask
+		Tooltip:
+			'''
+			[c/D2A060:Geomancer] - master of earth, after Gaara and Toph. Heavy flight, sturdy body
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Stone Volley - stones hurled one after another, heavy enough to stagger | Spine of the Hill - a row of spikes tears out of the ground toward the cursor | Boulder - hold to grow the rock, let go to roll it over everything
+			[c/FFD27F:Shift:] Gravel Shot - a spray of gravel at close range, like a shotgun of stone | Stone Pillar - a pillar of rock erupts under the cursor and throws what it hits | Sand Coffin - sand wraps the enemy nearest the cursor and closes, after Gaara
+			[c/FFD27F:Ctrl:] Tunnel Drill - a spinning stone that bores a wide tunnel | Golem Fists - stone fists of the temple golem that ram your enemies | Crystal Turret - a crystal that fires seeds of Plantera at whatever comes near
+			[c/FFD27F:Alt:] Stoneskin - your skin turns to rock: much less damage taken | Vigour of Gaia - the ground gives back what it took: a heal and lasting strength | Stone Ward - a wall of rock that takes twice as many shots as it should
+			[c/FFD27F:Shift + double tap:] Seismic Leap - a leap that ends in a slam, cracking the ground where you land
+			[c/FFD27F:R:] EARTHQUAKE - the ground shakes, spikes erupt and rocks rain from the sky
+			[c/9FD8FF:Exclusive debuff - Petrified:] turning to stone, very slow and with its armor cracked
+			Passive: seismic sense (reveals creatures), extra defense, damage reduction and no knockback
+			'''
+	}
+
+	AirMask: {
+		DisplayName: Aeromancer's Mask
+		Tooltip:
+			'''
+			[c/AAFFE1:Aeromancer] - master of air and of the blade, after Zoro and Temari. The fastest flight of all
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Gale Blades - blades of wind thrown as fast as you can press | Drawn Slash - hold and draw a stroke with the cursor; let go and the wind cuts along all of it | Gale Push - a gust that hurls back everything in front of you
+			[c/FFD27F:Shift:] A Thousand Cuts - a storm of slashes crossing a single point at the cursor | Sharknado - the tornado of Duke Fishron walks the ground, lifting what it catches | Great Sickle Weasel - a wall of wind blades swept forward at once, after Temari
+			[c/FFD27F:Ctrl:] Wind Drill - a whirling edge that cuts a narrow tunnel | Wyvern - the dragon of the sky hunts beside you | Wind Chime - a chime that looses harpy feathers at whatever comes near
+			[c/FFD27F:Alt:] Tailwind - the wind at your back: faster flight and faster spells | Second Wind - you breathe in and everything ailing you is blown away | Wind Ward - a ring of wind that throws shots back where they came from
+			[c/FFD27F:Shift + double tap:] Blink - a short step through the air that can be chained
+			[c/FFD27F:R:] HURRICANE - a storm turns around you, pulling enemies in and striking them
+			[c/9FD8FF:Exclusive debuff - Windswept:] lifted off its feet, drifting helplessly
+			Passive: no fall damage, immune to wind
+			'''
+	}
+
+	LightningMask: {
+		DisplayName: Electromancer's Mask
+		Tooltip:
+			'''
+			[c/FFEB5A:Electromancer] - master of lightning, after Kakashi and Sasuke. The snappiest flight
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Crackle - sparks that leap from one enemy to the next | Arc Beam - a continuous arc that pins whatever it touches | Thunderbolt - a bolt called down on the cursor, loud enough to stun
+			[c/FFD27F:Shift:] Chidori - a hand of lightning driven through everything to the cursor, after Kakashi | Chain Lightning - one bolt that keeps finding the next enemy | Lightning Rod - a rod planted at the cursor that calls the storm onto everything near it
+			[c/FFD27F:Ctrl:] Plasma Charge - a charge that blasts a crater out of the terrain | Destroyer Probes - probes of the Destroyer that circle you and fire | Thunder Cloud - an angry cloud that zaps whatever passes under it
+			[c/FFD27F:Alt:] Overcharge - the current runs through you: every spell comes back faster | Galvanize - a jolt that mends you and leaves you quicker on your feet | Storm Ward - a ring of lightning that zaps whoever shoots at it
+			[c/FFD27F:Shift + double tap:] Bolt Ride - you become the bolt: untouchable, landing with a thunderclap
+			[c/FFD27F:R:] WRATH OF THE STORM - lightning falls on every enemy, and the Kirin dives down to finish it
+			[c/9FD8FF:Exclusive debuff - Paralyzed:] seized by the current again and again
+			Passive: immune to Electrified, faster movement
+			'''
+	}
+
+	VoidMask: {
+		DisplayName: Voidmancer's Mask
+		Tooltip:
+			'''
+			[c/AF5AFF:Voidmancer] - master of gravity, after Gojo and Pain. Steady flight
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Null Spheres - orbs that drag enemies toward them as they fly | Rift - a singularity at the cursor that swallows enemies and loose items alike | Shinra Tensei - everything around you is hurled away, shots included, after Pain
+			[c/FFD27F:Shift:] Telekinesis - seize the enemy nearest the cursor and everything loose around it, then throw | Hollow Purple - a sphere that erases what it crosses, terrain and all, after Gojo | Gravity Crush - gravity doubles and slams everything in the area into the ground
+			[c/FFD27F:Ctrl:] Erasure - terrain is unmade rather than mined: nothing is left to pick up | True Eyes of Cthulhu - the Moon Lord lends you his eyes, and they fire while you fight | Void Anchor - an anchor planted at the cursor that holds everything near it in place
+			[c/FFD27F:Alt:] Entropy - your spells unmake more: heavier damage and armour that means less | Stasis - a moment outside the world: a heal and a breath of invulnerability | Void Ward - a ring that swallows shots and spits them back
+			[c/FFD27F:Shift + double tap:] Phase Shift - you drift through solid walls, untouchable while it lasts
+			[c/FFD27F:R:] BIG CRUNCH - a colossal black hole devours everything, items and terrain included
+			[c/9FD8FF:Exclusive debuff - Crushed:] its own weight drags it to the ground
+			Passive: pulls in items from far away, armor penetration, immune to Darkness and Blackout
+			'''
+	}
+
+	LightMask: {
+		DisplayName: Photomancer's Mask
+		Tooltip:
+			'''
+			[c/FFEBA0:Photomancer] - master of the weapons of light, after Gilgamesh. Bright, graceful flight
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Nightglow - darts of light that seek out whatever you look at | Last Prism - six rainbow beams that draw together the longer you hold | Rainbow Rod - an orb of light that goes wherever the cursor goes
+			[c/FFD27F:Shift:] Kaleidoscope - lances of every colour, thrown as fast as you can hold | Sword Rain - gates open in the sky and the ethereal lances of the Empress fall | Excalibur - a great sword swung in an arc, its edge flying on ahead
+			[c/FFD27F:Ctrl:] Laser Drill - a beam that melts a path through the terrain | Terraprisma - blades of light that hunt beside you | Sacred Sword - a blade planted in the ground that fires light and mends you
+			[c/FFD27F:Alt:] Radiance - you shine: heavier spells and light that follows you | Blessing - a great mending, and the Sun Dance opens blades of sunlight around you | Divine Ward - a ring of light that swallows shots and mends you
+			[c/FFD27F:Shift + double tap:] Light Speed - you cross a long distance in an instant, burning the line you took
+			[c/FFD27F:R:] GATE OF BABYLON - golden gates open behind you and in the sky, and the treasury rains blades
+			[c/9FD8FF:Exclusive debuff - Radiant Mark:] takes more damage from everything
+			Passive: shines, regenerates, immune to Darkness and Blackout
+			'''
+	}
+
+	DarkMask: {
+		DisplayName: Umbramancer's Mask
+		Tooltip:
+			'''
+			[c/E1325F:Umbramancer] - master of fear, after Sung Jinwoo and Itachi. Silent flight
+			F takes or leaves the form, with the mask equipped or in the inventory
+			[c/FFD27F:Left / Middle / Right:] Umbral Bolts - bolts that drink the life out of whatever they strike | Reapers Sweep - a scythe whose kills give up souls that mend you | Curse - a mark that weakens the enemy and lets the dark in
+			[c/FFD27F:Shift:] Shadow Scythes - crescents of shadow thrown one after another | Amaterasu - black flames that will not go out, set on the enemy nearest the cursor | Shadow Swap - you trade places with the enemy nearest the cursor
+			[c/FFD27F:Ctrl:] Corrosion - the dark eats holes straight through the terrain | ARISE - the shadows of those you killed rise and fight for you, after Sung Jinwoo | Skull of Skeletron - a skull planted at the cursor that spits more skulls
+			[c/FFD27F:Alt:] Bloodlust - every blow you land gives some of it back as life | Shroud - the dark hides you: enemies lose sight of you and strike harder for it | Shadow Ward - a ring of shadow that swallows shots and throws them back
+			[c/FFD27F:Shift + double tap:] Shadow Step - you sink into the dark and rise again at the cursor
+			[c/FFD27F:R:] ECLIPSE - darkness falls, claws rise under every enemy and every kill feeds you
+			[c/9FD8FF:Exclusive debuff - Terrified:] flees from you and hits weakly
+			Passive: stronger at night, night vision, immune to Darkness and Blackout
+			'''
+	}
+
+	CosmicRobe: {
+		DisplayName: Cosmic Robe
+		Tooltip: ""
+	}
+
+	TomeNone0: {
+		DisplayName: Tome None0
+		Tooltip: ""
+	}
+
+	TomeWater0: {
+		DisplayName: Tome Water0
+		Tooltip: ""
+	}
+
+	TomeWater1: {
+		DisplayName: Tome Water1
+		Tooltip: ""
+	}
+
+	TomeWater2: {
+		DisplayName: Tome Water2
+		Tooltip: ""
+	}
+
+	TomeWater3: {
+		DisplayName: Tome Water3
+		Tooltip: ""
+	}
+
+	TomeWater4: {
+		DisplayName: Tome Water4
+		Tooltip: ""
+	}
+
+	TomeWater5: {
+		DisplayName: Tome Water5
+		Tooltip: ""
+	}
+
+	TomeWater6: {
+		DisplayName: Tome Water6
+		Tooltip: ""
+	}
+
+	TomeWater7: {
+		DisplayName: Tome Water7
+		Tooltip: ""
+	}
+
+	TomeWater8: {
+		DisplayName: Tome Water8
+		Tooltip: ""
+	}
+
+	TomeWater9: {
+		DisplayName: Tome Water9
+		Tooltip: ""
+	}
+
+	TomeWater10: {
+		DisplayName: Tome Water10
+		Tooltip: ""
+	}
+
+	TomeWater11: {
+		DisplayName: Tome Water11
+		Tooltip: ""
+	}
+
+	TomeWater12: {
+		DisplayName: Tome Water12
+		Tooltip: ""
+	}
+
+	TomeWater13: {
+		DisplayName: Tome Water13
+		Tooltip: ""
+	}
+
+	TomeFire0: {
+		DisplayName: Tome Fire0
+		Tooltip: ""
+	}
+
+	TomeFire1: {
+		DisplayName: Tome Fire1
+		Tooltip: ""
+	}
+
+	TomeFire2: {
+		DisplayName: Tome Fire2
+		Tooltip: ""
+	}
+
+	TomeFire3: {
+		DisplayName: Tome Fire3
+		Tooltip: ""
+	}
+
+	TomeFire4: {
+		DisplayName: Tome Fire4
+		Tooltip: ""
+	}
+
+	TomeFire5: {
+		DisplayName: Tome Fire5
+		Tooltip: ""
+	}
+
+	TomeFire6: {
+		DisplayName: Tome Fire6
+		Tooltip: ""
+	}
+
+	TomeFire7: {
+		DisplayName: Tome Fire7
+		Tooltip: ""
+	}
+
+	TomeFire8: {
+		DisplayName: Tome Fire8
+		Tooltip: ""
+	}
+
+	TomeFire9: {
+		DisplayName: Tome Fire9
+		Tooltip: ""
+	}
+
+	TomeFire10: {
+		DisplayName: Tome Fire10
+		Tooltip: ""
+	}
+
+	TomeFire11: {
+		DisplayName: Tome Fire11
+		Tooltip: ""
+	}
+
+	TomeFire12: {
+		DisplayName: Tome Fire12
+		Tooltip: ""
+	}
+
+	TomeFire13: {
+		DisplayName: Tome Fire13
+		Tooltip: ""
+	}
+
+	TomeEarth0: {
+		DisplayName: Tome Earth0
+		Tooltip: ""
+	}
+
+	TomeEarth1: {
+		DisplayName: Tome Earth1
+		Tooltip: ""
+	}
+
+	TomeEarth2: {
+		DisplayName: Tome Earth2
+		Tooltip: ""
+	}
+
+	TomeEarth3: {
+		DisplayName: Tome Earth3
+		Tooltip: ""
+	}
+
+	TomeEarth4: {
+		DisplayName: Tome Earth4
+		Tooltip: ""
+	}
+
+	TomeEarth5: {
+		DisplayName: Tome Earth5
+		Tooltip: ""
+	}
+
+	TomeEarth6: {
+		DisplayName: Tome Earth6
+		Tooltip: ""
+	}
+
+	TomeEarth7: {
+		DisplayName: Tome Earth7
+		Tooltip: ""
+	}
+
+	TomeEarth8: {
+		DisplayName: Tome Earth8
+		Tooltip: ""
+	}
+
+	TomeEarth9: {
+		DisplayName: Tome Earth9
+		Tooltip: ""
+	}
+
+	TomeEarth10: {
+		DisplayName: Tome Earth10
+		Tooltip: ""
+	}
+
+	TomeEarth11: {
+		DisplayName: Tome Earth11
+		Tooltip: ""
+	}
+
+	TomeEarth12: {
+		DisplayName: Tome Earth12
+		Tooltip: ""
+	}
+
+	TomeEarth13: {
+		DisplayName: Tome Earth13
+		Tooltip: ""
+	}
+
+	TomeAir0: {
+		DisplayName: Tome Air0
+		Tooltip: ""
+	}
+
+	TomeAir1: {
+		DisplayName: Tome Air1
+		Tooltip: ""
+	}
+
+	TomeAir2: {
+		DisplayName: Tome Air2
+		Tooltip: ""
+	}
+
+	TomeAir3: {
+		DisplayName: Tome Air3
+		Tooltip: ""
+	}
+
+	TomeAir4: {
+		DisplayName: Tome Air4
+		Tooltip: ""
+	}
+
+	TomeAir5: {
+		DisplayName: Tome Air5
+		Tooltip: ""
+	}
+
+	TomeAir6: {
+		DisplayName: Tome Air6
+		Tooltip: ""
+	}
+
+	TomeAir7: {
+		DisplayName: Tome Air7
+		Tooltip: ""
+	}
+
+	TomeAir8: {
+		DisplayName: Tome Air8
+		Tooltip: ""
+	}
+
+	TomeAir9: {
+		DisplayName: Tome Air9
+		Tooltip: ""
+	}
+
+	TomeAir10: {
+		DisplayName: Tome Air10
+		Tooltip: ""
+	}
+
+	TomeAir11: {
+		DisplayName: Tome Air11
+		Tooltip: ""
+	}
+
+	TomeAir12: {
+		DisplayName: Tome Air12
+		Tooltip: ""
+	}
+
+	TomeAir13: {
+		DisplayName: Tome Air13
+		Tooltip: ""
+	}
+
+	TomeLightning0: {
+		DisplayName: Tome Lightning0
+		Tooltip: ""
+	}
+
+	TomeLightning1: {
+		DisplayName: Tome Lightning1
+		Tooltip: ""
+	}
+
+	TomeLightning2: {
+		DisplayName: Tome Lightning2
+		Tooltip: ""
+	}
+
+	TomeLightning3: {
+		DisplayName: Tome Lightning3
+		Tooltip: ""
+	}
+
+	TomeLightning4: {
+		DisplayName: Tome Lightning4
+		Tooltip: ""
+	}
+
+	TomeLightning5: {
+		DisplayName: Tome Lightning5
+		Tooltip: ""
+	}
+
+	TomeLightning6: {
+		DisplayName: Tome Lightning6
+		Tooltip: ""
+	}
+
+	TomeLightning7: {
+		DisplayName: Tome Lightning7
+		Tooltip: ""
+	}
+
+	TomeLightning8: {
+		DisplayName: Tome Lightning8
+		Tooltip: ""
+	}
+
+	TomeLightning9: {
+		DisplayName: Tome Lightning9
+		Tooltip: ""
+	}
+
+	TomeLightning10: {
+		DisplayName: Tome Lightning10
+		Tooltip: ""
+	}
+
+	TomeLightning11: {
+		DisplayName: Tome Lightning11
+		Tooltip: ""
+	}
+
+	TomeLightning12: {
+		DisplayName: Tome Lightning12
+		Tooltip: ""
+	}
+
+	TomeLightning13: {
+		DisplayName: Tome Lightning13
+		Tooltip: ""
+	}
+
+	TomeVoid0: {
+		DisplayName: Tome Void0
+		Tooltip: ""
+	}
+
+	TomeVoid1: {
+		DisplayName: Tome Void1
+		Tooltip: ""
+	}
+
+	TomeVoid2: {
+		DisplayName: Tome Void2
+		Tooltip: ""
+	}
+
+	TomeVoid3: {
+		DisplayName: Tome Void3
+		Tooltip: ""
+	}
+
+	TomeVoid4: {
+		DisplayName: Tome Void4
+		Tooltip: ""
+	}
+
+	TomeVoid5: {
+		DisplayName: Tome Void5
+		Tooltip: ""
+	}
+
+	TomeVoid6: {
+		DisplayName: Tome Void6
+		Tooltip: ""
+	}
+
+	TomeVoid7: {
+		DisplayName: Tome Void7
+		Tooltip: ""
+	}
+
+	TomeVoid8: {
+		DisplayName: Tome Void8
+		Tooltip: ""
+	}
+
+	TomeVoid9: {
+		DisplayName: Tome Void9
+		Tooltip: ""
+	}
+
+	TomeVoid10: {
+		DisplayName: Tome Void10
+		Tooltip: ""
+	}
+
+	TomeVoid11: {
+		DisplayName: Tome Void11
+		Tooltip: ""
+	}
+
+	TomeVoid12: {
+		DisplayName: Tome Void12
+		Tooltip: ""
+	}
+
+	TomeVoid13: {
+		DisplayName: Tome Void13
+		Tooltip: ""
+	}
+
+	TomeLight0: {
+		DisplayName: Tome Light0
+		Tooltip: ""
+	}
+
+	TomeLight1: {
+		DisplayName: Tome Light1
+		Tooltip: ""
+	}
+
+	TomeLight2: {
+		DisplayName: Tome Light2
+		Tooltip: ""
+	}
+
+	TomeLight3: {
+		DisplayName: Tome Light3
+		Tooltip: ""
+	}
+
+	TomeLight4: {
+		DisplayName: Tome Light4
+		Tooltip: ""
+	}
+
+	TomeLight5: {
+		DisplayName: Tome Light5
+		Tooltip: ""
+	}
+
+	TomeLight6: {
+		DisplayName: Tome Light6
+		Tooltip: ""
+	}
+
+	TomeLight7: {
+		DisplayName: Tome Light7
+		Tooltip: ""
+	}
+
+	TomeLight8: {
+		DisplayName: Tome Light8
+		Tooltip: ""
+	}
+
+	TomeLight9: {
+		DisplayName: Tome Light9
+		Tooltip: ""
+	}
+
+	TomeLight10: {
+		DisplayName: Tome Light10
+		Tooltip: ""
+	}
+
+	TomeLight11: {
+		DisplayName: Tome Light11
+		Tooltip: ""
+	}
+
+	TomeLight12: {
+		DisplayName: Tome Light12
+		Tooltip: ""
+	}
+
+	TomeLight13: {
+		DisplayName: Tome Light13
+		Tooltip: ""
+	}
+
+	TomeDark0: {
+		DisplayName: Tome Dark0
+		Tooltip: ""
+	}
+
+	TomeDark1: {
+		DisplayName: Tome Dark1
+		Tooltip: ""
+	}
+
+	TomeDark2: {
+		DisplayName: Tome Dark2
+		Tooltip: ""
+	}
+
+	TomeDark3: {
+		DisplayName: Tome Dark3
+		Tooltip: ""
+	}
+
+	TomeDark4: {
+		DisplayName: Tome Dark4
+		Tooltip: ""
+	}
+
+	TomeDark5: {
+		DisplayName: Tome Dark5
+		Tooltip: ""
+	}
+
+	TomeDark6: {
+		DisplayName: Tome Dark6
+		Tooltip: ""
+	}
+
+	TomeDark7: {
+		DisplayName: Tome Dark7
+		Tooltip: ""
+	}
+
+	TomeDark8: {
+		DisplayName: Tome Dark8
+		Tooltip: ""
+	}
+
+	TomeDark9: {
+		DisplayName: Tome Dark9
+		Tooltip: ""
+	}
+
+	TomeDark10: {
+		DisplayName: Tome Dark10
+		Tooltip: ""
+	}
+
+	TomeDark11: {
+		DisplayName: Tome Dark11
+		Tooltip: ""
+	}
+
+	TomeDark12: {
+		DisplayName: Tome Dark12
+		Tooltip: ""
+	}
+
+	TomeDark13: {
+		DisplayName: Tome Dark13
+		Tooltip: ""
+	}
+
+	TomeBlood0: {
+		DisplayName: Tome Blood0
+		Tooltip: ""
+	}
+
+	TomeBlood1: {
+		DisplayName: Tome Blood1
+		Tooltip: ""
+	}
+
+	TomeBlood2: {
+		DisplayName: Tome Blood2
+		Tooltip: ""
+	}
+
+	TomeBlood3: {
+		DisplayName: Tome Blood3
+		Tooltip: ""
+	}
+
+	TomeBlood4: {
+		DisplayName: Tome Blood4
+		Tooltip: ""
+	}
+
+	TomeBlood5: {
+		DisplayName: Tome Blood5
+		Tooltip: ""
+	}
+
+	TomeBlood6: {
+		DisplayName: Tome Blood6
+		Tooltip: ""
+	}
+
+	TomeBlood7: {
+		DisplayName: Tome Blood7
+		Tooltip: ""
+	}
+
+	TomeBlood8: {
+		DisplayName: Tome Blood8
+		Tooltip: ""
+	}
+
+	TomeBlood9: {
+		DisplayName: Tome Blood9
+		Tooltip: ""
+	}
+
+	TomeBlood10: {
+		DisplayName: Tome Blood10
+		Tooltip: ""
+	}
+
+	TomeBlood11: {
+		DisplayName: Tome Blood11
+		Tooltip: ""
+	}
+
+	TomeBlood12: {
+		DisplayName: Tome Blood12
+		Tooltip: ""
+	}
+
+	TomeBlood13: {
+		DisplayName: Tome Blood13
+		Tooltip: ""
+	}
+
+	TomeIce0: {
+		DisplayName: Tome Ice0
+		Tooltip: ""
+	}
+
+	TomeIce1: {
+		DisplayName: Tome Ice1
+		Tooltip: ""
+	}
+
+	TomeIce2: {
+		DisplayName: Tome Ice2
+		Tooltip: ""
+	}
+
+	TomeIce3: {
+		DisplayName: Tome Ice3
+		Tooltip: ""
+	}
+
+	TomeIce4: {
+		DisplayName: Tome Ice4
+		Tooltip: ""
+	}
+
+	TomeIce5: {
+		DisplayName: Tome Ice5
+		Tooltip: ""
+	}
+
+	TomeIce6: {
+		DisplayName: Tome Ice6
+		Tooltip: ""
+	}
+
+	TomeIce7: {
+		DisplayName: Tome Ice7
+		Tooltip: ""
+	}
+
+	TomeIce8: {
+		DisplayName: Tome Ice8
+		Tooltip: ""
+	}
+
+	TomeIce9: {
+		DisplayName: Tome Ice9
+		Tooltip: ""
+	}
+
+	TomeIce10: {
+		DisplayName: Tome Ice10
+		Tooltip: ""
+	}
+
+	TomeIce11: {
+		DisplayName: Tome Ice11
+		Tooltip: ""
+	}
+
+	TomeIce12: {
+		DisplayName: Tome Ice12
+		Tooltip: ""
+	}
+
+	TomeIce13: {
+		DisplayName: Tome Ice13
+		Tooltip: ""
+	}
+
+	TomeSolar0: {
+		DisplayName: Tome Solar0
+		Tooltip: ""
+	}
+
+	TomeSolar1: {
+		DisplayName: Tome Solar1
+		Tooltip: ""
+	}
+
+	TomeSolar2: {
+		DisplayName: Tome Solar2
+		Tooltip: ""
+	}
+
+	TomeSolar3: {
+		DisplayName: Tome Solar3
+		Tooltip: ""
+	}
+
+	TomeSolar4: {
+		DisplayName: Tome Solar4
+		Tooltip: ""
+	}
+
+	TomeSolar5: {
+		DisplayName: Tome Solar5
+		Tooltip: ""
+	}
+
+	TomeSolar6: {
+		DisplayName: Tome Solar6
+		Tooltip: ""
+	}
+
+	TomeSolar7: {
+		DisplayName: Tome Solar7
+		Tooltip: ""
+	}
+
+	TomeSolar8: {
+		DisplayName: Tome Solar8
+		Tooltip: ""
+	}
+
+	TomeSolar9: {
+		DisplayName: Tome Solar9
+		Tooltip: ""
+	}
+
+	TomeSolar10: {
+		DisplayName: Tome Solar10
+		Tooltip: ""
+	}
+
+	TomeSolar11: {
+		DisplayName: Tome Solar11
+		Tooltip: ""
+	}
+
+	TomeSolar12: {
+		DisplayName: Tome Solar12
+		Tooltip: ""
+	}
+
+	TomeSolar13: {
+		DisplayName: Tome Solar13
+		Tooltip: ""
+	}
+
+	TomeNebula0: {
+		DisplayName: Tome Nebula0
+		Tooltip: ""
+	}
+
+	TomeNebula1: {
+		DisplayName: Tome Nebula1
+		Tooltip: ""
+	}
+
+	TomeNebula2: {
+		DisplayName: Tome Nebula2
+		Tooltip: ""
+	}
+
+	TomeNebula3: {
+		DisplayName: Tome Nebula3
+		Tooltip: ""
+	}
+
+	TomeNebula4: {
+		DisplayName: Tome Nebula4
+		Tooltip: ""
+	}
+
+	TomeNebula5: {
+		DisplayName: Tome Nebula5
+		Tooltip: ""
+	}
+
+	TomeNebula6: {
+		DisplayName: Tome Nebula6
+		Tooltip: ""
+	}
+
+	TomeNebula7: {
+		DisplayName: Tome Nebula7
+		Tooltip: ""
+	}
+
+	TomeNebula8: {
+		DisplayName: Tome Nebula8
+		Tooltip: ""
+	}
+
+	TomeNebula9: {
+		DisplayName: Tome Nebula9
+		Tooltip: ""
+	}
+
+	TomeNebula10: {
+		DisplayName: Tome Nebula10
+		Tooltip: ""
+	}
+
+	TomeNebula11: {
+		DisplayName: Tome Nebula11
+		Tooltip: ""
+	}
+
+	TomeNebula12: {
+		DisplayName: Tome Nebula12
+		Tooltip: ""
+	}
+
+	TomeNebula13: {
+		DisplayName: Tome Nebula13
+		Tooltip: ""
+	}
+
+	TomeStardust0: {
+		DisplayName: Tome Stardust0
+		Tooltip: ""
+	}
+
+	TomeStardust1: {
+		DisplayName: Tome Stardust1
+		Tooltip: ""
+	}
+
+	TomeStardust2: {
+		DisplayName: Tome Stardust2
+		Tooltip: ""
+	}
+
+	TomeStardust3: {
+		DisplayName: Tome Stardust3
+		Tooltip: ""
+	}
+
+	TomeStardust4: {
+		DisplayName: Tome Stardust4
+		Tooltip: ""
+	}
+
+	TomeStardust5: {
+		DisplayName: Tome Stardust5
+		Tooltip: ""
+	}
+
+	TomeStardust6: {
+		DisplayName: Tome Stardust6
+		Tooltip: ""
+	}
+
+	TomeStardust7: {
+		DisplayName: Tome Stardust7
+		Tooltip: ""
+	}
+
+	TomeStardust8: {
+		DisplayName: Tome Stardust8
+		Tooltip: ""
+	}
+
+	TomeStardust9: {
+		DisplayName: Tome Stardust9
+		Tooltip: ""
+	}
+
+	TomeStardust10: {
+		DisplayName: Tome Stardust10
+		Tooltip: ""
+	}
+
+	TomeStardust11: {
+		DisplayName: Tome Stardust11
+		Tooltip: ""
+	}
+
+	TomeStardust12: {
+		DisplayName: Tome Stardust12
+		Tooltip: ""
+	}
+
+	TomeStardust13: {
+		DisplayName: Tome Stardust13
+		Tooltip: ""
+	}
+
+	TomeVortex0: {
+		DisplayName: Tome Vortex0
+		Tooltip: ""
+	}
+
+	TomeVortex1: {
+		DisplayName: Tome Vortex1
+		Tooltip: ""
+	}
+
+	TomeVortex2: {
+		DisplayName: Tome Vortex2
+		Tooltip: ""
+	}
+
+	TomeVortex3: {
+		DisplayName: Tome Vortex3
+		Tooltip: ""
+	}
+
+	TomeVortex4: {
+		DisplayName: Tome Vortex4
+		Tooltip: ""
+	}
+
+	TomeVortex5: {
+		DisplayName: Tome Vortex5
+		Tooltip: ""
+	}
+
+	TomeVortex6: {
+		DisplayName: Tome Vortex6
+		Tooltip: ""
+	}
+
+	TomeVortex7: {
+		DisplayName: Tome Vortex7
+		Tooltip: ""
+	}
+
+	TomeVortex8: {
+		DisplayName: Tome Vortex8
+		Tooltip: ""
+	}
+
+	TomeVortex9: {
+		DisplayName: Tome Vortex9
+		Tooltip: ""
+	}
+
+	TomeVortex10: {
+		DisplayName: Tome Vortex10
+		Tooltip: ""
+	}
+
+	TomeVortex11: {
+		DisplayName: Tome Vortex11
+		Tooltip: ""
+	}
+
+	TomeVortex12: {
+		DisplayName: Tome Vortex12
+		Tooltip: ""
+	}
+
+	TomeVortex13: {
+		DisplayName: Tome Vortex13
+		Tooltip: ""
+	}
+
+	TomeCosmic0: {
+		DisplayName: Tome Cosmic0
+		Tooltip: ""
+	}
+
+	TomeCosmic1: {
+		DisplayName: Tome Cosmic1
+		Tooltip: ""
+	}
+
+	TomeCosmic2: {
+		DisplayName: Tome Cosmic2
+		Tooltip: ""
+	}
+
+	TomeCosmic3: {
+		DisplayName: Tome Cosmic3
+		Tooltip: ""
+	}
+
+	TomeCosmic4: {
+		DisplayName: Tome Cosmic4
+		Tooltip: ""
+	}
+
+	TomeCosmic5: {
+		DisplayName: Tome Cosmic5
+		Tooltip: ""
+	}
+
+	TomeCosmic6: {
+		DisplayName: Tome Cosmic6
+		Tooltip: ""
+	}
+
+	TomeCosmic7: {
+		DisplayName: Tome Cosmic7
+		Tooltip: ""
+	}
+
+	TomeCosmic8: {
+		DisplayName: Tome Cosmic8
+		Tooltip: ""
+	}
+
+	TomeCosmic9: {
+		DisplayName: Tome Cosmic9
+		Tooltip: ""
+	}
+
+	TomeCosmic10: {
+		DisplayName: Tome Cosmic10
+		Tooltip: ""
+	}
+
+	TomeCosmic11: {
+		DisplayName: Tome Cosmic11
+		Tooltip: ""
+	}
+
+	TomeCosmic12: {
+		DisplayName: Tome Cosmic12
+		Tooltip: ""
+	}
+
+	TomeCosmic13: {
+		DisplayName: Tome Cosmic13
+		Tooltip: ""
+	}
+
+	TomeCosmic4v1: {
+		DisplayName: Tome Cosmic4v1
+		Tooltip: ""
+	}
+
+	TomeCosmic4v2: {
+		DisplayName: Tome Cosmic4v2
+		Tooltip: ""
+	}
+
+	TomeCosmic4v3: {
+		DisplayName: Tome Cosmic4v3
+		Tooltip: ""
+	}
+
+	TomeCosmic4v4: {
+		DisplayName: Tome Cosmic4v4
+		Tooltip: ""
+	}
+
+	TomeCosmic4v5: {
+		DisplayName: Tome Cosmic4v5
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	Amaterasu: {
+		DisplayName: Amaterasu
+		Description: Black flames that burn until nothing is left
+	}
+
+	Soaked: {
+		DisplayName: Soaked
+		Description: Slowed and easier to hurt
+	}
+
+	Scorched: {
+		DisplayName: Scorched
+		Description: Burning hard; explodes on death
+	}
+
+	Petrified: {
+		DisplayName: Petrified
+		Description: Very slow, with its armor cracked
+	}
+
+	Windswept: {
+		DisplayName: Windswept
+		Description: Drifting helplessly in the air
+	}
+
+	Paralyzed: {
+		DisplayName: Paralyzed
+		Description: Seized by the current again and again
+	}
+
+	Crushed: {
+		DisplayName: Crushed
+		Description: Dragged down by its own weight
+	}
+
+	RadiantMark: {
+		DisplayName: Radiant Mark
+		Description: Takes 20% more damage
+	}
+
+	Terrified: {
+		DisplayName: Terrified
+		Description: Flees and hits weakly
+	}
+
+	SolarDetonation: {
+		DisplayName: Solar Detonation
+		Description: Explodes when this runs out
+	}
+
+	Mindbroken: {
+		DisplayName: Mindbroken
+		Description: Turns on its own allies
+	}
+
+	Constellation: {
+		DisplayName: Constellation
+		Description: Shares the damage taken with every other star
+	}
+
+	VortexShred: {
+		DisplayName: Vortex Shred
+		Description: Armor shredded further with each vortex hit
+	}
+
+	SolarBlaze: {
+		DisplayName: Solar Blaze
+		Description: Stronger spells; your hits burn with Daybreak
+	}
+
+	SolarShield: {
+		DisplayName: Solar Shields
+		Description: Much less damage taken, no knockback; attackers are burned
+	}
+
+	NebulaDamage: {
+		DisplayName: Damage Booster
+		Description: Much stronger spells and more critical strikes
+	}
+
+	NebulaLife: {
+		DisplayName: Life Booster
+		Description: Strong life and mana regeneration
+	}
+
+	StellarGuardian: {
+		DisplayName: Stellar Guardian
+		Description: More defense, damage reduction and spell damage
+	}
+
+	StardustRenewal: {
+		DisplayName: Stardust Renewal
+		Description: Strong regeneration and faster flight
+	}
+
+	VortexStealth: {
+		DisplayName: Vortex Stealth
+		Description: Enemies lose track of you; many more critical strikes
+	}
+
+	VortexOverdrive: {
+		DisplayName: Vortex Overdrive
+		Description: Faster cooldowns and flight; spells pierce armor
+	}
+
+	BloodFrenzy: {
+		DisplayName: Blood Frenzy
+		Description: Much stronger spells, faster cooldowns and life steal, but no natural regeneration
+	}
+
+	Frostbite: {
+		DisplayName: Frostbite
+		Description: More critical strikes; your hits freeze, and frozen enemies take more damage
+	}
+
+	GlacialArmor: {
+		DisplayName: Glacial Armor
+		Description: More defense, damage reduction and regeneration; immune to freezing
+	}
+
+	Hemorrhage: {
+		DisplayName: Hemorrhage
+		Description: Bleeding out
+	}
+
+	DeepFreeze: {
+		DisplayName: Deep Freeze
+		Description: Frozen solid
+	}
+
+	LunaticForm: {
+		DisplayName: Lunatic Form
+		Description: You have taken the form of the Lunatic Cultist
+	}
+
+	LunarRenewal: {
+		DisplayName: Lunar Renewal
+		Description: Regenerates life and raises defense
+	}
+
+	LunarFrenzy: {
+		DisplayName: Lunar Frenzy
+		Description: Faster flight and stronger spells
+	}
+
+	LunarWeakness: {
+		DisplayName: Lunar Weakness
+		Description: Deals 25% less damage and has 30% less defense
+	}
+
+	TidalFlow: {
+		DisplayName: Tidal Flow
+		Description: Stronger spells, faster flight, mana and life regeneration
+	}
+
+	KindledFury: {
+		DisplayName: Kindled Fury
+		Description: Stronger spells and critical strikes; your hits set enemies ablaze
+	}
+
+	PhoenixBlessing: {
+		DisplayName: Phoenix Blessing
+		Description: You will rise again from death once
+	}
+
+	Stoneskin: {
+		DisplayName: Stoneskin
+		Description: Much higher defense and damage reduction; attackers take damage
+	}
+
+	GaiaVigor: {
+		DisplayName: Gaia's Vigor
+		Description: More maximum life and strong regeneration
+	}
+
+	Tailwind: {
+		DisplayName: Tailwind
+		Description: Faster flight, faster cooldowns and a chance to dodge attacks
+	}
+
+	SecondWind: {
+		DisplayName: Second Wind
+		Description: Life regeneration; immune to slowing effects
+	}
+
+	Overcharge: {
+		DisplayName: Overcharge
+		Description: Much faster cooldowns and more critical strikes; your hits electrify
+	}
+
+	Galvanize: {
+		DisplayName: Galvanize
+		Description: Life and mana regeneration and faster flight
+	}
+
+	Entropy: {
+		DisplayName: Entropy
+		Description: Your spells pierce armor and weaken enemies
+	}
+
+	Radiance: {
+		DisplayName: Radiance
+		Description: Stronger spells and critical strikes; you shine
+	}
+
+	Blessing: {
+		DisplayName: Blessing
+		Description: Strong regeneration; immune to most ailments
+	}
+
+	Bloodlust: {
+		DisplayName: Bloodlust
+		Description: Your spells steal life and hit harder
+	}
+
+	Shroud: {
+		DisplayName: Shroud
+		Description: Enemies lose track of you; more critical strikes and a chance to dodge
+	}
+}
+
+Mages: {
+	Arise: ARISE!
+	NoTarget: No target
+	FormTaken: Form taken: {0}
+	PowerLine: Spell power: {0}% (grows with maximum life and mana)
+	HoverLocked: Hover: locked
+	HoverFree: Hover: free
+	Dodge: Dodged!
+	Dismissed: Dismissed
+	OmniSelected: Selected mage: {0}
+
+	Blood: {
+		Name: Hemomancer
+		Ultimate: BLOOD MOON!
+	}
+
+	Ice: {
+		Name: Cryomancer
+		Ultimate: ABSOLUTE ZERO!
+	}
+
+	Solar: {
+		Name: Solar Cultist
+		Ultimate: SOLAR IMPACT!
+	}
+
+	Nebula: {
+		Name: Nebula Cultist
+		Ultimate: MINDSTORM!
+	}
+
+	Stardust: {
+		Name: Stardust Cultist
+		Ultimate: ZA WARUDO!
+	}
+
+	Vortex: {
+		Name: Vortex Cultist
+		Ultimate: SINGULARITY!
+	}
+
+	Null: {
+		Name: Null Cultist
+		Ultimate: VOID!
+	}
+
+	Cosmic: {
+		Name: Lunatic Cultist
+		Ultimate: SUPERNOVA!
+	}
+
+	Water: {
+		Name: Hydromancer
+		Ultimate: TSUNAMI!
+	}
+
+	Fire: {
+		Name: Pyromancer
+		Ultimate: RISING SUN!
+	}
+
+	Earth: {
+		Name: Geomancer
+		Ultimate: EARTHQUAKE!
+	}
+
+	Air: {
+		Name: Aeromancer
+		Ultimate: HURRICANE!
+	}
+
+	Lightning: {
+		Name: Electromancer
+		Ultimate: WRATH OF THE STORM!
+	}
+
+	Void: {
+		Name: Voidmancer
+		Ultimate: BIG CRUNCH!
+	}
+
+	Light: {
+		Name: Photomancer
+		Ultimate: GATE OF BABYLON!
+	}
+
+	Dark: {
+		Name: Umbramancer
+		Ultimate: ECLIPSE!
+	}
+}
+
+Spells: {
+	Water0: {
+		Name: Seafoam Volley
+		Desc: bubbles burst one after another, soaking whatever they touch
+	}
+
+	Water1: {
+		Name: Riptide Lance
+		Desc: a needle of water under pressure, held as long as you like
+	}
+
+	Water2: {
+		Name: Maelstrom
+		Desc: a whirlpool opens at the cursor and drags everything toward its eye
+	}
+
+	Water3: {
+		Name: Sleet Volley
+		Desc: shards of frozen sea that chill what they pierce
+	}
+
+	Water4: {
+		Name: Water Dragon Bullet
+		Desc: a serpent of water that hunts on its own, after Tobirama
+	}
+
+	Water5: {
+		Name: Bubble Prison
+		Desc: the enemy nearest the cursor is sealed in a rising bubble and drowned
+	}
+
+	Water6: {
+		Name: Hydro Cutter
+		Desc: a pressurised jet that carves a tunnel through stone
+	}
+
+	Water7: {
+		Name: Undines
+		Desc: spirits of the tide that spit bubbles at whatever you fight
+	}
+
+	Water8: {
+		Name: Monsoon Cloud
+		Desc: a cloud that hangs over the cursor and pours on whatever stands under it
+	}
+
+	Water9: {
+		Name: Tidal Flow
+		Desc: the tide carries you: swifter spells and swifter flight
+	}
+
+	Water10: {
+		Name: Wellspring
+		Desc: a spring wells up and mends whoever stands in it
+	}
+
+	Water11: {
+		Name: Tideguard
+		Desc: a ring of water that swallows shots and mends you
+	}
+
+	Water12: {
+		Name: Undertow
+		Desc: you become the current: untouchable while it carries you
+	}
+
+	Water13: {
+		Name: TSUNAMI
+		Desc: a wall of ocean sweeps the screen and drags everything with it
+	}
+
+	Fire0: {
+		Name: Ember Volley
+		Desc: fireballs thrown one after another, setting the air alight
+	}
+
+	Fire1: {
+		Name: Pyre Breath
+		Desc: a stream of flame that clings and keeps burning
+	}
+
+	Fire2: {
+		Name: Falling Star
+		Desc: a meteor called down onto the cursor
+	}
+
+	Fire3: {
+		Name: Cinder Scatter
+		Desc: embers that bounce and scatter, burning what they graze
+	}
+
+	Fire4: {
+		Name: Fire Fist
+		Desc: a colossal fist of flame ploughs straight ahead, after Ace
+	}
+
+	Fire5: {
+		Name: Flame Alchemy
+		Desc: a snap of the fingers and the air explodes at the cursor, after Mustang
+	}
+
+	Fire6: {
+		Name: Magma Bore
+		Desc: molten rock eats a tunnel wherever you point
+	}
+
+	Fire7: {
+		Name: Phoenixes
+		Desc: birds of fire that dive at your enemies again and again
+	}
+
+	Fire8: {
+		Name: Brazier
+		Desc: a standing flame that throws fireballs at whatever comes near
+	}
+
+	Fire9: {
+		Name: Kindled Fury
+		Desc: the fire takes you: heavier blows and hotter spells
+	}
+
+	Fire10: {
+		Name: Phoenix Blessing
+		Desc: the next death is not one: you rise again from your own ashes
+	}
+
+	Fire11: {
+		Name: Flame Ward
+		Desc: a ring of fire that eats shots and bursts when it breaks
+	}
+
+	Fire12: {
+		Name: Afterburner
+		Desc: you shoot forward on a trail of fire that burns the way behind you
+	}
+
+	Fire13: {
+		Name: RISING SUN
+		Desc: a sun of your own burns overhead and rains fire on everything
+	}
+
+	Earth0: {
+		Name: Stone Volley
+		Desc: stones hurled one after another, heavy enough to stagger
+	}
+
+	Earth1: {
+		Name: Spine of the Hill
+		Desc: a row of spikes tears out of the ground toward the cursor
+	}
+
+	Earth2: {
+		Name: Boulder
+		Desc: hold to grow the rock, let go to roll it over everything
+	}
+
+	Earth3: {
+		Name: Gravel Shot
+		Desc: a spray of gravel at close range, like a shotgun of stone
+	}
+
+	Earth4: {
+		Name: Stone Pillar
+		Desc: a pillar of rock erupts under the cursor and throws what it hits
+	}
+
+	Earth5: {
+		Name: Sand Coffin
+		Desc: sand wraps the enemy nearest the cursor and closes, after Gaara
+	}
+
+	Earth6: {
+		Name: Tunnel Drill
+		Desc: a spinning stone that bores a wide tunnel
+	}
+
+	Earth7: {
+		Name: Golem Fists
+		Desc: stone fists of the temple golem that ram your enemies
+	}
+
+	Earth8: {
+		Name: Crystal Turret
+		Desc: a crystal that fires seeds of Plantera at whatever comes near
+	}
+
+	Earth9: {
+		Name: Stoneskin
+		Desc: your skin turns to rock: much less damage taken
+	}
+
+	Earth10: {
+		Name: Vigour of Gaia
+		Desc: the ground gives back what it took: a heal and lasting strength
+	}
+
+	Earth11: {
+		Name: Stone Ward
+		Desc: a wall of rock that takes twice as many shots as it should
+	}
+
+	Earth12: {
+		Name: Seismic Leap
+		Desc: a leap that ends in a slam, cracking the ground where you land
+	}
+
+	Earth13: {
+		Name: EARTHQUAKE
+		Desc: the ground shakes, spikes erupt and rocks rain from the sky
+	}
+
+	Air0: {
+		Name: Gale Blades
+		Desc: blades of wind thrown as fast as you can press
+	}
+
+	Air1: {
+		Name: Drawn Slash
+		Desc: hold and draw a stroke with the cursor; let go and the wind cuts along all of it
+	}
+
+	Air2: {
+		Name: Gale Push
+		Desc: a gust that hurls back everything in front of you
+	}
+
+	Air3: {
+		Name: A Thousand Cuts
+		Desc: a storm of slashes crossing a single point at the cursor
+	}
+
+	Air4: {
+		Name: Sharknado
+		Desc: the tornado of Duke Fishron walks the ground, lifting what it catches
+	}
+
+	Air5: {
+		Name: Great Sickle Weasel
+		Desc: a wall of wind blades swept forward at once, after Temari
+	}
+
+	Air6: {
+		Name: Wind Drill
+		Desc: a whirling edge that cuts a narrow tunnel
+	}
+
+	Air7: {
+		Name: Wyvern
+		Desc: the dragon of the sky hunts beside you
+	}
+
+	Air8: {
+		Name: Wind Chime
+		Desc: a chime that looses harpy feathers at whatever comes near
+	}
+
+	Air9: {
+		Name: Tailwind
+		Desc: the wind at your back: faster flight and faster spells
+	}
+
+	Air10: {
+		Name: Second Wind
+		Desc: you breathe in and everything ailing you is blown away
+	}
+
+	Air11: {
+		Name: Wind Ward
+		Desc: a ring of wind that throws shots back where they came from
+	}
+
+	Air12: {
+		Name: Blink
+		Desc: a short step through the air that can be chained
+	}
+
+	Air13: {
+		Name: HURRICANE
+		Desc: a storm turns around you, pulling enemies in and striking them
+	}
+
+	Lightning0: {
+		Name: Crackle
+		Desc: sparks that leap from one enemy to the next
+	}
+
+	Lightning1: {
+		Name: Arc Beam
+		Desc: a continuous arc that pins whatever it touches
+	}
+
+	Lightning2: {
+		Name: Thunderbolt
+		Desc: a bolt called down on the cursor, loud enough to stun
+	}
+
+	Lightning3: {
+		Name: Chidori
+		Desc: a hand of lightning driven through everything to the cursor, after Kakashi
+	}
+
+	Lightning4: {
+		Name: Chain Lightning
+		Desc: one bolt that keeps finding the next enemy
+	}
+
+	Lightning5: {
+		Name: Lightning Rod
+		Desc: a rod planted at the cursor that calls the storm onto everything near it
+	}
+
+	Lightning6: {
+		Name: Plasma Charge
+		Desc: a charge that blasts a crater out of the terrain
+	}
+
+	Lightning7: {
+		Name: Destroyer Probes
+		Desc: probes of the Destroyer that circle you and fire
+	}
+
+	Lightning8: {
+		Name: Thunder Cloud
+		Desc: an angry cloud that zaps whatever passes under it
+	}
+
+	Lightning9: {
+		Name: Overcharge
+		Desc: the current runs through you: every spell comes back faster
+	}
+
+	Lightning10: {
+		Name: Galvanize
+		Desc: a jolt that mends you and leaves you quicker on your feet
+	}
+
+	Lightning11: {
+		Name: Storm Ward
+		Desc: a ring of lightning that zaps whoever shoots at it
+	}
+
+	Lightning12: {
+		Name: Bolt Ride
+		Desc: you become the bolt: untouchable, landing with a thunderclap
+	}
+
+	Lightning13: {
+		Name: WRATH OF THE STORM
+		Desc: lightning falls on every enemy, and the Kirin dives down to finish it
+	}
+
+	Void0: {
+		Name: Null Spheres
+		Desc: orbs that drag enemies toward them as they fly
+	}
+
+	Void1: {
+		Name: Rift
+		Desc: a singularity at the cursor that swallows enemies and loose items alike
+	}
+
+	Void2: {
+		Name: Shinra Tensei
+		Desc: everything around you is hurled away, shots included, after Pain
+	}
+
+	Void3: {
+		Name: Telekinesis
+		Desc: seize the enemy nearest the cursor and everything loose around it, then throw
+	}
+
+	Void4: {
+		Name: Hollow Purple
+		Desc: a sphere that erases what it crosses, terrain and all, after Gojo
+	}
+
+	Void5: {
+		Name: Gravity Crush
+		Desc: gravity doubles and slams everything in the area into the ground
+	}
+
+	Void6: {
+		Name: Erasure
+		Desc: terrain is unmade rather than mined: nothing is left to pick up
+	}
+
+	Void7: {
+		Name: True Eyes of Cthulhu
+		Desc: the Moon Lord lends you his eyes, and they fire while you fight
+	}
+
+	Void8: {
+		Name: Void Anchor
+		Desc: an anchor planted at the cursor that holds everything near it in place
+	}
+
+	Void9: {
+		Name: Entropy
+		Desc: your spells unmake more: heavier damage and armour that means less
+	}
+
+	Void10: {
+		Name: Stasis
+		Desc: a moment outside the world: a heal and a breath of invulnerability
+	}
+
+	Void11: {
+		Name: Void Ward
+		Desc: a ring that swallows shots and spits them back
+	}
+
+	Void12: {
+		Name: Phase Shift
+		Desc: you drift through solid walls, untouchable while it lasts
+	}
+
+	Void13: {
+		Name: BIG CRUNCH
+		Desc: a colossal black hole devours everything, items and terrain included
+	}
+
+	Light0: {
+		Name: Nightglow
+		Desc: darts of light that seek out whatever you look at
+	}
+
+	Light1: {
+		Name: Last Prism
+		Desc: six rainbow beams that draw together the longer you hold
+	}
+
+	Light2: {
+		Name: Rainbow Rod
+		Desc: an orb of light that goes wherever the cursor goes
+	}
+
+	Light3: {
+		Name: Kaleidoscope
+		Desc: lances of every colour, thrown as fast as you can hold
+	}
+
+	Light4: {
+		Name: Sword Rain
+		Desc: gates open in the sky and the ethereal lances of the Empress fall
+	}
+
+	Light5: {
+		Name: Excalibur
+		Desc: a great sword swung in an arc, its edge flying on ahead
+	}
+
+	Light6: {
+		Name: Laser Drill
+		Desc: a beam that melts a path through the terrain
+	}
+
+	Light7: {
+		Name: Terraprisma
+		Desc: blades of light that hunt beside you
+	}
+
+	Light8: {
+		Name: Sacred Sword
+		Desc: a blade planted in the ground that fires light and mends you
+	}
+
+	Light9: {
+		Name: Radiance
+		Desc: you shine: heavier spells and light that follows you
+	}
+
+	Light10: {
+		Name: Blessing
+		Desc: a great mending, and the Sun Dance opens blades of sunlight around you
+	}
+
+	Light11: {
+		Name: Divine Ward
+		Desc: a ring of light that swallows shots and mends you
+	}
+
+	Light12: {
+		Name: Light Speed
+		Desc: you cross a long distance in an instant, burning the line you took
+	}
+
+	Light13: {
+		Name: GATE OF BABYLON
+		Desc: golden gates open behind you and in the sky, and the treasury rains blades
+	}
+
+	Dark0: {
+		Name: Umbral Bolts
+		Desc: bolts that drink the life out of whatever they strike
+	}
+
+	Dark1: {
+		Name: Reapers Sweep
+		Desc: a scythe whose kills give up souls that mend you
+	}
+
+	Dark2: {
+		Name: Curse
+		Desc: a mark that weakens the enemy and lets the dark in
+	}
+
+	Dark3: {
+		Name: Shadow Scythes
+		Desc: crescents of shadow thrown one after another
+	}
+
+	Dark4: {
+		Name: Amaterasu
+		Desc: black flames that will not go out, set on the enemy nearest the cursor
+	}
+
+	Dark5: {
+		Name: Shadow Swap
+		Desc: you trade places with the enemy nearest the cursor
+	}
+
+	Dark6: {
+		Name: Corrosion
+		Desc: the dark eats holes straight through the terrain
+	}
+
+	Dark7: {
+		Name: ARISE
+		Desc: the shadows of those you killed rise and fight for you, after Sung Jinwoo
+	}
+
+	Dark8: {
+		Name: Skull of Skeletron
+		Desc: a skull planted at the cursor that spits more skulls
+	}
+
+	Dark9: {
+		Name: Bloodlust
+		Desc: every blow you land gives some of it back as life
+	}
+
+	Dark10: {
+		Name: Shroud
+		Desc: the dark hides you: enemies lose sight of you and strike harder for it
+	}
+
+	Dark11: {
+		Name: Shadow Ward
+		Desc: a ring of shadow that swallows shots and throws them back
+	}
+
+	Dark12: {
+		Name: Shadow Step
+		Desc: you sink into the dark and rise again at the cursor
+	}
+
+	Dark13: {
+		Name: ECLIPSE
+		Desc: darkness falls, claws rise under every enemy and every kill feeds you
+	}
+
+	Blood0: {
+		Name: Vampire Knives
+		Desc: knives that carry a little of the wound back to you
+	}
+
+	Blood1: {
+		Name: Vampiric Tether
+		Desc: a thread to the enemy nearest the cursor that drains while you hold it
+	}
+
+	Blood2: {
+		Name: Sharp Tears
+		Desc: drops of blood driven forward like nails
+	}
+
+	Blood3: {
+		Name: Supernova
+		Desc: orbs of blood circle you; cast again to fire them all, after Choso
+	}
+
+	Blood4: {
+		Name: Piercing Blood
+		Desc: blood compressed while you hold it, loosed as a single shot
+	}
+
+	Blood5: {
+		Name: Hemoclysm
+		Desc: every bleeding enemy bursts at once, and the blood mends you
+	}
+
+	Blood6: {
+		Name: Blood Bore
+		Desc: a lance of blood that tunnels through the terrain
+	}
+
+	Blood7: {
+		Name: Creepers
+		Desc: the creepers of the Brain of Cthulhu circle you and bite
+	}
+
+	Blood8: {
+		Name: Dreadnautilus
+		Desc: the beast of the blood moon, planted at the cursor and firing
+	}
+
+	Blood9: {
+		Name: Blood Pact
+		Desc: you pay in life and take back fury: far heavier spells
+	}
+
+	Blood10: {
+		Name: Transfusion
+		Desc: a great mending, and everything near you starts to bleed
+	}
+
+	Blood11: {
+		Name: Blood Ward
+		Desc: a ring of blood that swallows shots and mends you
+	}
+
+	Blood12: {
+		Name: Sanguine Rush
+		Desc: a surge of blood you steer, untouchable while it carries you
+	}
+
+	Blood13: {
+		Name: BLOOD MOON
+		Desc: blood rains over the screen and spikes tear up under every enemy
+	}
+
+	Ice0: {
+		Name: Frost Shards
+		Desc: shards of ice thrown as fast as you can hold
+	}
+
+	Ice1: {
+		Name: Shatter
+		Desc: every frozen enemy near the cursor breaks apart at once
+	}
+
+	Ice2: {
+		Name: Glacier
+		Desc: a surge of ice spikes races along the ground to the cursor
+	}
+
+	Ice3: {
+		Name: Ice Sickles
+		Desc: sickles of ice that sweep out and come back
+	}
+
+	Ice4: {
+		Name: Frozen Orb
+		Desc: an orb that spirals, spraying shards as it turns
+	}
+
+	Ice5: {
+		Name: Flash Freeze
+		Desc: the cold takes hold and everything near it freezes solid
+	}
+
+	Ice6: {
+		Name: Ice Spear
+		Desc: a spear of ice that bores through the terrain
+	}
+
+	Ice7: {
+		Name: Frost Queens
+		Desc: little Ice Queens that hunt beside you
+	}
+
+	Ice8: {
+		Name: Ice Clone
+		Desc: a double of ice that freezes whatever comes near and shatters when it melts
+	}
+
+	Ice9: {
+		Name: Frostbite
+		Desc: the cold sharpens you: heavier spells and enemies that slow as you hit
+	}
+
+	Ice10: {
+		Name: Glacial Armour
+		Desc: a shell of ice mends you and takes the next blows for you
+	}
+
+	Ice11: {
+		Name: Ice Ward
+		Desc: a ring of ice that swallows shots and spits them back frozen
+	}
+
+	Ice12: {
+		Name: Glacial Slide
+		Desc: a long skate over the air, untouchable, ending in a burst of cold
+	}
+
+	Ice13: {
+		Name: ABSOLUTE ZERO
+		Desc: the world freezes solid, spikes rise and the cold keeps killing
+	}
+
+	Solar0: {
+		Name: Daybreak Spears
+		Desc: spears of solar flame that stick and keep burning
+	}
+
+	Solar1: {
+		Name: Solar Eruption
+		Desc: a whip of living fire lashed at the cursor
+	}
+
+	Solar2: {
+		Name: Solar Pillar
+		Desc: the star of the lunatic cultist gathers overhead and erupts
+	}
+
+	Solar3: {
+		Name: Hellfire
+		Desc: orbs of solar fire that bounce and burn what they touch
+	}
+
+	Solar4: {
+		Name: Cruel Sun
+		Desc: a small sun that swells as it flies and bursts, after Escanor
+	}
+
+	Solar5: {
+		Name: Corites
+		Desc: beasts of the pillar that charge the nearest enemy and burst
+	}
+
+	Solar6: {
+		Name: Solar Drill
+		Desc: solar fire melts a tunnel wherever you point
+	}
+
+	Solar7: {
+		Name: Drakomires
+		Desc: the pillar beasts fight beside you, trailing fire
+	}
+
+	Solar8: {
+		Name: Solar Totem
+		Desc: a totem of the pillar that throws fire at whatever comes near
+	}
+
+	Solar9: {
+		Name: Solar Blaze
+		Desc: the noon burns in you: far heavier spells while the sun is high
+	}
+
+	Solar10: {
+		Name: Solar Shields
+		Desc: shields of the pillar turn around you and eat the blows
+	}
+
+	Solar11: {
+		Name: Solar Ward
+		Desc: a ring of solar fire that swallows shots and bursts
+	}
+
+	Solar12: {
+		Name: Solar Charge
+		Desc: the charge of the solar armour, bursting where it lands
+	}
+
+	Solar13: {
+		Name: SOLAR IMPACT
+		Desc: the solar planet falls onto the cursor in a storm of meteors
+	}
+
+	Nebula0: {
+		Name: Nebula Blaze
+		Desc: blazes of the nebula that turn and seek the enemy
+	}
+
+	Nebula1: {
+		Name: Nebula Collapse
+		Desc: the gravity well of the lunatic cultist, growing while you hold it
+	}
+
+	Nebula2: {
+		Name: Mind Control
+		Desc: the enemy nearest the cursor turns on its own allies
+	}
+
+	Nebula3: {
+		Name: Spirit Flames
+		Desc: flames of the pillar that drift in and gather on a target
+	}
+
+	Nebula4: {
+		Name: Psychic Storm
+		Desc: rocks rise around you and are hurled at the cursor, after Tatsumaki
+	}
+
+	Nebula5: {
+		Name: Mind Blast
+		Desc: a wave of thought that leaves enemies confused and reeling
+	}
+
+	Nebula6: {
+		Name: Nebula Drill
+		Desc: nebular light carves a tunnel through the terrain
+	}
+
+	Nebula7: {
+		Name: Nebula Brains
+		Desc: brains of the pillar that float beside you and fire
+	}
+
+	Nebula8: {
+		Name: Brain Suckler
+		Desc: a sucker of the pillar planted at the cursor, draining what it can reach
+	}
+
+	Nebula9: {
+		Name: Nebula Damage
+		Desc: the pillar booster: everything you cast hits far harder
+	}
+
+	Nebula10: {
+		Name: Nebula Life
+		Desc: the pillar booster that mends you and keeps mending
+	}
+
+	Nebula11: {
+		Name: Nebula Ward
+		Desc: a ring of the nebula that swallows shots and throws them back
+	}
+
+	Nebula12: {
+		Name: Mind Step
+		Desc: you appear right behind the enemy nearest the cursor
+	}
+
+	Nebula13: {
+		Name: MINDSTORM
+		Desc: beams of the nebula fall on every enemy while their minds come apart
+	}
+
+	Stardust0: {
+		Name: Star Bolts
+		Desc: bolts of starlight that seek what you aim at
+	}
+
+	Stardust1: {
+		Name: Stardust Field
+		Desc: the field of the lunatic cultist, which slows enemy shots to a crawl
+	}
+
+	Stardust2: {
+		Name: Constellation
+		Desc: the enemies near the cursor are linked, and share what one of them takes
+	}
+
+	Stardust3: {
+		Name: Thunder Spear
+		Desc: spears of the pillar that stick and burst after a moment
+	}
+
+	Stardust4: {
+		Name: Star Platinum
+		Desc: a stand rains punches at the cursor while you hold: ORA ORA ORA
+	}
+
+	Stardust5: {
+		Name: Stardust Dragon
+		Desc: the dragon of the pillar coils around you and hunts
+	}
+
+	Stardust6: {
+		Name: Star Drill
+		Desc: a drill of starlight that spins through the terrain
+	}
+
+	Stardust7: {
+		Name: Stardust Cells
+		Desc: cells of the pillar that split and cling to your enemies
+	}
+
+	Stardust8: {
+		Name: Jellyfish
+		Desc: a jellyfish of the pillar planted at the cursor, stinging what comes near
+	}
+
+	Stardust9: {
+		Name: Stellar Guardian
+		Desc: the guardian of the pillar stands with you and takes the blows
+	}
+
+	Stardust10: {
+		Name: Stardust Renewal
+		Desc: starlight mends you and keeps you whole a while
+	}
+
+	Stardust11: {
+		Name: Stardust Ward
+		Desc: a ring of starlight that swallows shots and throws them back
+	}
+
+	Stardust12: {
+		Name: Constellation Dash
+		Desc: a dash that leaves star mines hanging in its wake
+	}
+
+	Stardust13: {
+		Name: ZA WARUDO
+		Desc: time stops for everything but you, while a colossal dragon hunts
+	}
+
+	Vortex0: {
+		Name: Vortex Rifle
+		Desc: a rifle of the pillar, firing bursts that pierce
+	}
+
+	Vortex1: {
+		Name: Vortex Storm
+		Desc: the storm of the lunatic cultist, raining lightning where it stands
+	}
+
+	Vortex2: {
+		Name: Itano Circus
+		Desc: sweep the cursor to lock on, let go and the rockets swarm in from everywhere
+	}
+
+	Vortex3: {
+		Name: Phantasm Arrows
+		Desc: volleys of spectral arrows that pierce whatever they find
+	}
+
+	Vortex4: {
+		Name: Magnet Sphere
+		Desc: a sphere that hangs in the air and zaps whatever comes near it
+	}
+
+	Vortex5: {
+		Name: Sniper Shot
+		Desc: take aim behind a laser sight, hold to charge, let go to cross the screen
+	}
+
+	Vortex6: {
+		Name: Phantasmal Drill
+		Desc: a drill of phantasmal light that bores through the terrain
+	}
+
+	Vortex7: {
+		Name: Vortex Hornets
+		Desc: alien hornets of the pillar that dart at your enemies
+	}
+
+	Vortex8: {
+		Name: Lunar Turret
+		Desc: a turret of the pillar planted at the cursor, firing through its portal
+	}
+
+	Vortex9: {
+		Name: Vortex Stealth
+		Desc: the pillar hides you: unseen, and far heavier when you strike
+	}
+
+	Vortex10: {
+		Name: Vortex Overdrive
+		Desc: the storm runs through you: a heal and everything faster
+	}
+
+	Vortex11: {
+		Name: Vortex Ward
+		Desc: a ring of the storm that throws shots back where they came from
+	}
+
+	Vortex12: {
+		Name: Portal Jump
+		Desc: a long jump through a portal, walls and all
+	}
+
+	Vortex13: {
+		Name: SINGULARITY
+		Desc: a colossal vortex drags everything in under a storm of lightning
+	}
+
+	Cosmic0: {
+		Name: Phantasmal Sphere
+		Desc: an orb of the cultist, thrown already gathered
+	}
+
+	Cosmic1: {
+		Name: Phantasmal Deathray
+		Desc: the beam of the cultist, following the cursor until it ends
+	}
+
+	Cosmic2: {
+		Name: Verdant Orb
+		Desc: an orb thrown in an arc; where it breaks, a pillar of light rises
+	}
+
+	Cosmic3: {
+		Name: Crystal Rain
+		Desc: a volley of motes that fall on the cursor and burst open
+	}
+
+	Cosmic4: {
+		Name: Chosen Planet
+		Desc: the planet chosen on the cultist wheel is called down
+	}
+
+	Cosmic4v1: {
+		Name: Nebula World
+		Desc: the nebula world falls on the cursor and drags everything into its collapse
+	}
+
+	Cosmic4v2: {
+		Name: Solar World
+		Desc: the solar world burns where it lands and throws flares around it
+	}
+
+	Cosmic4v3: {
+		Name: Vortex World
+		Desc: the vortex world settles over the cursor and rains lightning
+	}
+
+	Cosmic4v4: {
+		Name: Stardust World
+		Desc: the stardust world slows every enemy shot inside it to a crawl
+	}
+
+	Cosmic4v5: {
+		Name: The Black Hole
+		Desc: a black hole opens around you and swallows what comes near, terrain and all
+	}
+
+	Cosmic5: {
+		Name: Star Seal
+		Desc: a seal opens at the cursor and looses homing stars
+	}
+
+	Cosmic6: {
+		Name: Corrupted Sphere
+		Desc: the black orb of the cultist, which eats a tunnel as it goes
+	}
+
+	Cosmic7: {
+		Name: Illusions
+		Desc: copies of the cultist that fight beside you until dismissed
+	}
+
+	Cosmic8: {
+		Name: Ancient Dragon
+		Desc: the dragon of the cult, called to hunt for you
+	}
+
+	Cosmic9: {
+		Name: Lunar Barrier
+		Desc: a barrier that drinks damage until it breaks
+	}
+
+	Cosmic10: {
+		Name: Lunar Renewal
+		Desc: the cult mends you and keeps mending for a while
+	}
+
+	Cosmic11: {
+		Name: Lunar Frenzy
+		Desc: the cult drives you: far heavier spells while it lasts
+	}
+
+	Cosmic12: {
+		Name: Ritual Step
+		Desc: the cultist teleport, leaving a seal where you stood
+	}
+
+	Cosmic13: {
+		Name: SUPERNOVA
+		Desc: you become the star itself, and it ends in a nova
+	}
+
+	Null0: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null1: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null2: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null3: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null4: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null5: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null6: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null7: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null8: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null9: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null10: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null11: {
+		Name: Borrowed Spell
+		Desc: whatever tome sits on this key
+	}
+
+	Null12: {
+		Name: Borrowed Step
+		Desc: whatever tome sits on the dash key
+	}
+
+	Null13: {
+		Name: Borrowed Rite
+		Desc: whatever tome sits on the ultimate key
+	}
+}
+
+Sanctuary: {
+	Raised: The sanctuary rises.
+	Relics: Relics of the Cult
+}
+
+Grimoire: {
+	Title: Null Cultist Grimoire
+	Keys: Keys
+	Move: Dash
+	Ultimate: R
+	TomeOf: Spell of the {0}
+	TomeUse: Put it in the null cultist's grimoire, on any key
+	TomeCast: Or hold the tome and click to cast the spell yourself
+	KindAttack: Attack
+	KindMining: Breaks terrain
+	KindSummon: Summon
+	KindSentry: Sentry
+	KindBuff: Boon
+	KindMending: Mending
+	KindWard: Ward
+	KindDash: Dash
+	KindSupreme: Supreme spell
+	NeedsMask: While carrying that form's mask
+	Stance0: None
+	Stance1: Shift
+	Stance2: Ctrl
+	Stance3: Alt
+	Button0: Left
+	Button1: Middle
+	Button2: Right
+	SlotName0: Left
+	SlotName1: Middle
+	SlotName2: Right
+	SlotName3: Shift + Left
+	SlotName4: Shift + Middle
+	SlotName5: Shift + Right
+	SlotName6: Ctrl + Left
+	SlotName7: Ctrl + Middle
+	SlotName8: Ctrl + Right
+	SlotName9: Alt + Left
+	SlotName10: Alt + Middle
+	SlotName11: Alt + Right
+	SlotName12: Shift + double tap (dash)
+	SlotName13: R (ultimate)
+}

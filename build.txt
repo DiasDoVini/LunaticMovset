@@ -1,0 +1,7 @@
+author = Vini
+version = 0.1
+displayName = Lunatic Cultist Movset
+homepage =
+description = Use um item para se transformar no Lunatic Cultist e usar seu moveset de ataques.
+side = Both
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, *.md
