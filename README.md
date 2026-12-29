@@ -1,86 +1,88 @@
+**English** | [Português (Brasil)](README.pt-BR.md)
+
 # Lunatic Cultist Movset
 
-Mod para [tModLoader](https://github.com/tModLoader/tModLoader) (Terraria) que permite ao jogador se transformar no Lunatic Cultist e lutar com um moveset inspirado nos ataques do chefe. O mod também traz formas elementais (magos e cultistas) com kits próprios de magias.
+A [tModLoader](https://github.com/tModLoader/tModLoader) (Terraria) mod that lets the player transform into the Lunatic Cultist and fight with a moveset inspired by the boss's attacks. The mod also brings elemental forms (mages and cultists) with their own spell kits.
 
-- Autor: Vini
-- Versão: 0.1 (`build.txt`)
-- Lado: cliente e servidor (`side = Both`)
-- Idiomas: inglês (`en-US`) e português do Brasil (`pt-BR`)
+- Author: Vini
+- Version: 0.1 (`build.txt`)
+- Side: client and server (`side = Both`)
+- Languages: English (`en-US`) and Brazilian Portuguese (`pt-BR`)
 
-## Funcionalidades
+## Features
 
-### Forma do Cultista Lunar
+### Lunatic Cultist form
 
-Equipando a Máscara do Cultista (ou deixando-a no inventário), a tecla F assume ou deixa a forma. Segundo o tooltip do item:
+With the Cultist Mask equipped (or left in the inventory), the F key assumes or leaves the form. According to the item tooltip:
 
-- Voo livre com direcionais, teleporte para o cursor (dois toques lateral), corrida em alta velocidade com Shift.
-- Ataques: esfera de energia (com carga), raio fantasmal, orbe verde que ergue um pilar de luz.
-- Variações com Ctrl (esfera corrompida, clones, dragão), Shift (chuva de energia, planeta selecionado, selo estelar) e Alt (barreira, renovação, fúria).
-- Tecla G: roda do Controle do Tempo (hora, clima, eventos e invocação de chefes vanilla).
-- Tecla R: Supernova, a ultimate do cultista (recarga de 60 s após a explosão), com variações como estrela.
+- Free flight with the directional keys, teleport to the cursor (double tap sideways), high-speed dash with Shift.
+- Attacks: energy sphere (chargeable), ghostly beam, green orb that raises a pillar of light.
+- Variations with Ctrl (corrupted sphere, clones, dragon), Shift (energy rain, selected planet, stellar seal) and Alt (barrier, renewal, fury).
+- G key: Time Control wheel (time, weather, events and summoning of vanilla bosses).
+- R key: Supernova, the cultist's ultimate (60 s cooldown after the explosion), with variations such as star.
 
-### Formas elementais
+### Elemental forms
 
-- Máscaras de formas elementais: Água, Fogo, Terra, Ar, Raio, Vazio, Luz, Trevas, Sangue e Gelo, além das formas Solar, Nebulosa, Poeira Estelar, Vórtice e Nulo (`Content/Elements`).
-- Cada elemento possui um kit de magias (`Content/Elements/Kits`) com projéteis procedurais próprios.
-- Tomos de magia (`SpellTome`) e glifos; a forma Nula usa um grimório (interface no inventário) onde um tomo pode ser colocado em cada tecla.
-- Item `OmniMaguus` que reúne ciclos de formas (F assume a forma, Q alterna).
-- Efeito de parar o tempo (`TimeStop`).
+- Elemental form masks: Water, Fire, Earth, Air, Lightning, Void, Light, Darkness, Blood and Ice, plus the Solar, Nebula, Stardust, Vortex and Null forms (`Content/Elements`).
+- Each element has a spell kit (`Content/Elements/Kits`) with its own procedural projectiles.
+- Spell tomes (`SpellTome`) and glyphs; the Null form uses a grimoire (inventory interface) where one tome can be placed on each key.
+- `OmniMaguus` item that gathers form cycles (F assumes the form, Q switches).
+- Time stop effect (`TimeStop`).
 
-### Itens utilitários
+### Utility items
 
-- Selo do Santuário: ergue um santuário com um baú por forma, contendo a máscara e os tomos correspondentes.
-- Tintura Cósmica (visual de céu noturno), Caixa do Culto Lunar e Caixa de Tomos (itens de teste), Ampulheta Estelar (item de teste que remove as recargas das ultimates).
+- Sanctuary Seal: raises a sanctuary with one chest per form, containing the corresponding mask and tomes.
+- Cosmic Dye (night sky look), Lunar Cult Box and Tome Box (test items), Stellar Hourglass (test item that removes the ultimates' cooldowns).
 
-### Efeitos visuais
+### Visual effects
 
-Shaders compilados (`Assets/Effects/*.fxc`: `CosmicRobe`, `GravitationalLens`, `SpellDistortion`) e geração procedural de texturas e efeitos (`Common/`).
+Compiled shaders (`Assets/Effects/*.fxc`: `CosmicRobe`, `GravitationalLens`, `SpellDistortion`) and procedural generation of textures and effects (`Common/`).
 
 ## Stack
 
 - C# / .NET 8 (`net8.0`)
-- tModLoader (API do Terraria e XNA/FNA)
-- Localização em arquivos `.hjson`
+- tModLoader (Terraria API and XNA/FNA)
+- Localization in `.hjson` files
 
-## Estrutura de pastas
+## Folder structure
 
 ```
-LunaticMovset.cs        Classe do mod (pacotes de rede: controle do tempo e invocação de chefes)
-LunaticMovset.csproj    Projeto .NET (importa tMLMod.targets do tModLoader)
-build.txt               Metadados do mod
-description.txt         Descrição exibida no tModLoader
-Common/                 Sistemas compartilhados: controle do tempo, santuário, invocação de chefes,
-                        buracos negros/lentes, texturas e efeitos procedurais, paleta cósmica
+LunaticMovset.cs        Mod class (network packets: time control and boss summoning)
+LunaticMovset.csproj    .NET project (imports tMLMod.targets from tModLoader)
+build.txt               Mod metadata
+description.txt         Description shown in tModLoader
+Common/                 Shared systems: time control, sanctuary, boss summoning,
+                        black holes/lenses, procedural textures and effects, cosmic palette
 Content/
-  Buffs/                Buffs da forma lunática
-  Items/                Máscara do Cultista, selo, tintura, caixas, ampulheta
-  Players/              Camadas de desenho e ModPlayer da forma lunática
-  Projectiles/          Projéteis do moveset do Cultista
-  Elements/             Formas elementais: kits, máscaras, projéteis, buffs, UI do grimório
-  Assets/               Sprites de referência (CultistReference, Utils)
-Assets/Effects/         Shaders compilados (.fxc)
-Localization/           Traduções en-US e pt-BR
-BOSS-ART.md             Quais chefes vanilla cada forma usa como referência de arte
+  Buffs/                Lunatic form buffs
+  Items/                Cultist Mask, seal, dye, boxes, hourglass
+  Players/              Drawing layers and ModPlayer of the lunatic form
+  Projectiles/          Cultist moveset projectiles
+  Elements/             Elemental forms: kits, masks, projectiles, buffs, grimoire UI
+  Assets/               Reference sprites (CultistReference, Utils)
+Assets/Effects/         Compiled shaders (.fxc)
+Localization/           en-US and pt-BR translations
+BOSS-ART.md             Which vanilla bosses each form uses as an art reference
 ```
 
-## Pré-requisitos
+## Prerequisites
 
-- tModLoader instalado (versão Steam) com as ferramentas de desenvolvimento de mods.
-- SDK do .NET 8.
-- O `LunaticMovset.csproj` importa `tMLMod.targets` de `C:\Program Files (x86)\Steam\steamapps\common\tModLoader\`. Se o tModLoader estiver em outro caminho, ajuste a linha `Import` do `.csproj`.
+- tModLoader installed (Steam version) with the mod development tools.
+- .NET 8 SDK.
+- `LunaticMovset.csproj` imports `tMLMod.targets` from `C:\Program Files (x86)\Steam\steamapps\common\tModLoader\`. If tModLoader is in another path, adjust the `Import` line in the `.csproj`.
 
-## Build e instalação
+## Build and installation
 
-1. Clone o repositório dentro da pasta `ModSources` do tModLoader (ou aponte-a para ele).
-2. No tModLoader, abra **Workshop > Develop Mods** e use **Build + Reload** em "Lunatic Cultist Movset".
-3. Ative o mod em **Mods** e entre em um mundo.
+1. Clone the repository inside tModLoader's `ModSources` folder (or point it to the repository).
+2. In tModLoader, open **Workshop > Develop Mods** and use **Build + Reload** on "Lunatic Cultist Movset".
+3. Enable the mod in **Mods** and enter a world.
 
-## Uso
+## Usage
 
-1. Obtenha a Máscara do Cultista (há uma receita provisória de teste: Espada de Madeira em Bancada) ou use a Caixa do Culto Lunar, que contém um de cada item.
-2. Pressione F para assumir a forma e consulte o tooltip da máscara para a lista completa de controles.
-3. Use o Selo do Santuário em um terreno vazio para obter as máscaras e tomos das demais formas. Atenção: ele arrasa o que estiver no local.
+1. Get the Cultist Mask (there is a provisional test recipe: Wooden Sword at a Work Bench) or use the Lunar Cult Box, which contains one of each item.
+2. Press F to assume the form and check the mask's tooltip for the full list of controls.
+3. Use the Sanctuary Seal on empty terrain to obtain the masks and tomes of the other forms. Warning: it razes whatever is at the location.
 
-## Licença
+## License
 
-O repositório não possui arquivo de licença.
+The repository has no license file.
