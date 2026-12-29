@@ -12,6 +12,7 @@ using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.GameInput;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
@@ -67,7 +68,10 @@ namespace LunaticMovset.Content.Players
 		public const float CorruptGenesisSpread = 320f;
 		public const float CorruptGenesisDamageMultiplier = 2.5f;
 
-		private static readonly string[] PlanetNames = { "Nebula", "Solar", "Vortex", "Stardust", "Black Hole" };
+		private const int PlanetCount = 5;
+
+		private static string PlanetName(int index) => Language.GetTextValue("Mods.LunaticMovset.LunarForm.Planet" + index);
+
 		private static readonly Color[] PlanetColors = { new Color(220, 120, 255), new Color(255, 160, 60), new Color(90, 230, 180), new Color(130, 180, 255), new Color(160, 110, 220) };
 		private static readonly int[] PlanetDamage = { 176, 154, 37, 0, 200 };
 		public const int BodyFrameCount = 16;
@@ -1037,7 +1041,7 @@ namespace LunaticMovset.Content.Players
 
 				if (supernovaCooldown == 0)
 				{
-					CombatText.NewText(Player.getRect(), new Color(255, 230, 150), "Supernova pronta!");
+					CombatText.NewText(Player.getRect(), new Color(255, 230, 150), Language.GetTextValue("Mods.LunaticMovset.LunarForm.SupernovaReady"));
 					SoundEngine.PlaySound(SoundID.MaxMana, Player.Center);
 				}
 			}
@@ -1131,7 +1135,7 @@ namespace LunaticMovset.Content.Players
 				genesisShotsLeft = corrupted ? CorruptGenesisShots : GenesisShots;
 				genesisShotTimer = 0;
 				SoundEngine.PlaySound(corrupted ? SoundID.Item104 : SoundID.Item122, Player.Center);
-				CombatText.NewText(Player.getRect(), corrupted ? CosmicPalette.EclipseHot : CosmicPalette.Teal, corrupted ? "Genesis corrompido" : "Genesis");
+				CombatText.NewText(Player.getRect(), corrupted ? CosmicPalette.EclipseHot : CosmicPalette.Teal, Language.GetTextValue(corrupted ? "Mods.LunaticMovset.LunarForm.GenesisCorrupted" : "Mods.LunaticMovset.LunarForm.Genesis"));
 			}
 
 			if (pressedRay && starRayCooldown == 0)
@@ -1147,7 +1151,7 @@ namespace LunaticMovset.Content.Players
 		private void StartStarsVolley()
 		{
 			starVolleyCooldown = ScaledCooldown(StarVolleyCooldownMax);
-			CombatText.NewText(Player.getRect(), CosmicPalette.Teal, "Stars Volley");
+			CombatText.NewText(Player.getRect(), CosmicPalette.Teal, Language.GetTextValue("Mods.LunaticMovset.LunarForm.StarsVolley"));
 
 			var source = Player.GetSource_Misc("LunaticFormSupernovaVolley");
 			Projectile.NewProjectile(source, Player.Center, Vector2.Zero, ModContent.ProjectileType<StarVolleySeal>(), ScaledDamage(StarVolleyDamage), 1f, Player.whoAmI);
@@ -1303,14 +1307,14 @@ namespace LunaticMovset.Content.Players
 		{
 			HoverLocked = !HoverLocked;
 
-			CombatText.NewText(Player.getRect(), HoverLocked ? Color.LightSkyBlue : Color.Gray, HoverLocked ? "Voo fixo" : "Voo livre");
+			CombatText.NewText(Player.getRect(), HoverLocked ? Color.LightSkyBlue : Color.Gray, Language.GetTextValue(HoverLocked ? "Mods.LunaticMovset.LunarForm.HoverLocked" : "Mods.LunaticMovset.LunarForm.HoverFree"));
 			SoundEngine.PlaySound(SoundID.MenuTick, Player.Center);
 		}
 
 		private void CyclePlanet()
 		{
-			selectedPlanet = (selectedPlanet + 1) % PlanetNames.Length;
-			CombatText.NewText(Player.getRect(), PlanetColors[selectedPlanet], PlanetNames[selectedPlanet]);
+			selectedPlanet = (selectedPlanet + 1) % PlanetCount;
+			CombatText.NewText(Player.getRect(), PlanetColors[selectedPlanet], PlanetName(selectedPlanet));
 			SoundEngine.PlaySound(SoundID.MenuTick, Player.Center);
 		}
 
@@ -1483,7 +1487,7 @@ namespace LunaticMovset.Content.Players
 			summonAnimationTimer = SummonAnimationTicks;
 
 			Player.AddBuff(ModContent.BuffType<LunarRenewal>(), ScaledDuration(RenewalDuration));
-			CombatText.NewText(Player.getRect(), CosmicPalette.Teal, "Renovacao lunar");
+			CombatText.NewText(Player.getRect(), CosmicPalette.Teal, Language.GetTextValue("Mods.LunaticMovset.LunarForm.Renewal"));
 			SoundEngine.PlaySound(SoundID.Item4, Player.Center);
 			BuffBurst(DustID.IceTorch, 0f);
 		}
@@ -1494,7 +1498,7 @@ namespace LunaticMovset.Content.Players
 			summonAnimationTimer = SummonAnimationTicks;
 
 			Player.AddBuff(ModContent.BuffType<LunarFrenzy>(), ScaledDuration(FrenzyDuration));
-			CombatText.NewText(Player.getRect(), CosmicPalette.EclipseHot, "Furia lunar");
+			CombatText.NewText(Player.getRect(), CosmicPalette.EclipseHot, Language.GetTextValue("Mods.LunaticMovset.LunarForm.Frenzy"));
 			SoundEngine.PlaySound(SoundID.Item119, Player.Center);
 			BuffBurst(DustID.RedTorch, 1f);
 		}

@@ -2,6 +2,7 @@ using LunaticMovset.Content.Players;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace LunaticMovset.Content.Buffs
@@ -46,7 +47,7 @@ namespace LunaticMovset.Content.Buffs
 		public override void ModifyBuffText(ref string buffName, ref string tip, ref int rare)
 		{
 			float progress = Main.LocalPlayer.GetModPlayer<LunaticFormPlayer>().PoolProgress;
-			tip = $"Voo {(SpeedMultiplier(progress) - 1f) * 100f:0}% mais rapido, magias {(PowerMultiplier(progress) - 1f) * 100f:0}% mais fortes e +{CritBonus(progress):0}% de critico";
+			tip = Language.GetTextValue("Mods.LunaticMovset.Buffs.LunarFrenzy.Stats", ((SpeedMultiplier(progress) - 1f) * 100f).ToString("0"), ((PowerMultiplier(progress) - 1f) * 100f).ToString("0"), CritBonus(progress).ToString("0"));
 		}
 	}
 }

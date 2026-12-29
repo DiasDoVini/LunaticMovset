@@ -3,6 +3,7 @@ using LunaticMovset.Content.Elements.Items;
 using LunaticMovset.Content.Players;
 using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace LunaticMovset.Content.Items
@@ -29,37 +30,18 @@ namespace LunaticMovset.Content.Items
 			player.GetModPlayer<LunaticFormPlayer>().MaskEquipped = true;
 		}
 
+		private const int ControlLines = 20;
+
 		public override void ModifyTooltips(List<TooltipLine> tooltips)
 		{
 			float power = Main.LocalPlayer.GetModPlayer<LunaticFormPlayer>().SpellPower;
 
-			string[] lines =
+			// Line 0 is the power line; the rest is the control list.
+			for (int i = 0; i < ControlLines; i++)
 			{
-				$"Poder das magias: {power * 100f:0}% (cresce com vida e mana maximas, assim como recargas, cargas e duracoes)",
-				"F assume ou deixa a forma, com a mascara equipada ou no inventario",
-				"Voo: direcionais movem, dois toques para cima travam o voo",
-				"Dois toques em esquerda/direita: teleporte para o cursor",
-				"Shift acelera; Shift + dois toques numa direcao: corrida em alta velocidade (solte as direcoes para parar)",
-				"Esquerdo: esfera de energia (segure para carregar)",
-				"Meio: raio fantasmal",
-				"Direito: orbe verde (segure para carregar) que ergue um pilar de luz",
-				"Ctrl + esquerdo / meio / direito: esfera corrompida / clones / dragao",
-				"Os clones ficam ate voce repetir Ctrl + meio para desfaze-los",
-				"Shift + esquerdo: chuva de energia enquanto segurar",
-				"Shift + meio: planeta selecionado (Q troca)",
-				"Shift + direito: selo estelar (estrelas teleguiadas que confundem e enfraquecem)",
-				"Alt + esquerdo / meio / direito: barreira / renovacao / furia",
-				"A barreira absorve dano e dura ate ser quebrada",
-				"G: roda do Controle do Tempo (hora, clima, eventos e chefes)",
-				"R: SUPERNOVA (ultimate, recarga de 60s apos a explosao)",
-				"Como estrela - esquerdo / meio / direito: explosao / genesis / raio da morte",
-				"Como estrela + Ctrl: versoes corrompidas (destroem o terreno)",
-				"Como estrela + Shift + qualquer clique: Stars Volley",
-			};
-
-			for (int i = 0; i < lines.Length; i++)
-			{
-				tooltips.Add(new TooltipLine(Mod, $"Lunatic{i}", lines[i]));
+				string key = "Mods.LunaticMovset.Items.CultistMask.Line" + i;
+				string text = i == 0 ? Language.GetTextValue(key, (power * 100f).ToString("0")) : Language.GetTextValue(key);
+				tooltips.Add(new TooltipLine(Mod, $"Lunatic{i}", text));
 			}
 		}
 
