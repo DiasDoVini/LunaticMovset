@@ -14,7 +14,11 @@ namespace LunaticMovset.Common
 	{
 		public sealed class Boss
 		{
-			public string Name;
+			public string Key;
+
+			public string NameKey => "Mods.LunaticMovset.Bosses." + Key;
+
+			public string Name => Language.GetTextValue(NameKey);
 			public int Icon;
 			public int[] Types;
 		}
@@ -22,31 +26,31 @@ namespace LunaticMovset.Common
 		// Sent over the network by index, so keep the order stable.
 		public static readonly Boss[] Bosses =
 		{
-			Entry("Rei Slime", ItemID.SlimeCrown, NPCID.KingSlime),
-			Entry("Olho de Cthulhu", ItemID.SuspiciousLookingEye, NPCID.EyeofCthulhu),
-			Entry("Devorador de Mundos", ItemID.WormFood, NPCID.EaterofWorldsHead),
-			Entry("Cerebro de Cthulhu", ItemID.BloodySpine, NPCID.BrainofCthulhu),
-			Entry("Abelha Rainha", ItemID.Abeemination, NPCID.QueenBee),
+			Entry("KingSlime", ItemID.SlimeCrown, NPCID.KingSlime),
+			Entry("EyeOfCthulhu", ItemID.SuspiciousLookingEye, NPCID.EyeofCthulhu),
+			Entry("EaterOfWorlds", ItemID.WormFood, NPCID.EaterofWorldsHead),
+			Entry("BrainOfCthulhu", ItemID.BloodySpine, NPCID.BrainofCthulhu),
+			Entry("QueenBee", ItemID.Abeemination, NPCID.QueenBee),
 			Entry("Deerclops", ItemID.DeerThing, NPCID.Deerclops),
-			Entry("Esqueletron", ItemID.ClothierVoodooDoll, NPCID.SkeletronHead),
-			Entry("Parede de Carne", ItemID.GuideVoodooDoll, NPCID.WallofFlesh),
-			Entry("Rainha Slime", ItemID.QueenSlimeCrystal, NPCID.QueenSlimeBoss),
-			Entry("O Destruidor", ItemID.MechanicalWorm, NPCID.TheDestroyer),
-			Entry("Os Gemeos", ItemID.MechanicalEye, NPCID.Retinazer, NPCID.Spazmatism),
-			Entry("Esqueletron Primordial", ItemID.MechanicalSkull, NPCID.SkeletronPrime),
+			Entry("Skeletron", ItemID.ClothierVoodooDoll, NPCID.SkeletronHead),
+			Entry("WallOfFlesh", ItemID.GuideVoodooDoll, NPCID.WallofFlesh),
+			Entry("QueenSlime", ItemID.QueenSlimeCrystal, NPCID.QueenSlimeBoss),
+			Entry("Destroyer", ItemID.MechanicalWorm, NPCID.TheDestroyer),
+			Entry("Twins", ItemID.MechanicalEye, NPCID.Retinazer, NPCID.Spazmatism),
+			Entry("SkeletronPrime", ItemID.MechanicalSkull, NPCID.SkeletronPrime),
 			Entry("Plantera", ItemID.PlanteraBossBag, NPCID.Plantera),
 			Entry("Golem", ItemID.LihzahrdPowerCell, NPCID.Golem),
-			Entry("Duque Fishron", ItemID.TruffleWorm, NPCID.DukeFishron),
-			Entry("Imperatriz da Luz", ItemID.EmpressButterfly, NPCID.HallowBoss),
-			Entry("Cultista Lunatico", ItemID.CultistBossBag, NPCID.CultistBoss),
-			Entry("Senhor da Lua", ItemID.CelestialSigil, NPCID.MoonLordCore),
+			Entry("DukeFishron", ItemID.TruffleWorm, NPCID.DukeFishron),
+			Entry("EmpressOfLight", ItemID.EmpressButterfly, NPCID.HallowBoss),
+			Entry("LunaticCultist", ItemID.CultistBossBag, NPCID.CultistBoss),
+			Entry("MoonLord", ItemID.CelestialSigil, NPCID.MoonLordCore),
 		};
 
 		private static readonly Color MessageColor = new Color(255, 120, 120);
 
-		private static Boss Entry(string name, int icon, params int[] types)
+		private static Boss Entry(string key, int icon, params int[] types)
 		{
-			return new Boss { Name = name, Icon = icon, Types = types };
+			return new Boss { Key = key, Icon = icon, Types = types };
 		}
 
 		public static void Request(int index)
@@ -85,7 +89,7 @@ namespace LunaticMovset.Common
 
 			if (NPC.AnyNPCs(boss.Types[0]))
 			{
-				Say(boss.Name + " ja esta presente.");
+				Say("BossPresent", boss);
 				return;
 			}
 
@@ -109,7 +113,7 @@ namespace LunaticMovset.Common
 		{
 			if (player.Center.Y / 16f < Main.UnderworldLayer)
 			{
-				Say(boss.Name + " so pode ser invocada no Submundo.");
+				Say("BossNeedsUnderworld", boss);
 				return;
 			}
 
@@ -117,15 +121,18 @@ namespace LunaticMovset.Common
 			NPC.SpawnWOF(player.Center);
 		}
 
-		private static void Say(string message)
+		// Sent as a localization key, so every player reads it in their own language.
+		private static void Say(string key, Boss boss)
 		{
+			NetworkText message = NetworkText.FromKey("Mods.LunaticMovset.TimeControl." + key, NetworkText.FromKey(boss.NameKey));
+
 			if (Main.netMode == NetmodeID.Server)
 			{
-				ChatHelper.BroadcastChatMessage(NetworkText.FromLiteral(message), MessageColor);
+				ChatHelper.BroadcastChatMessage(message, MessageColor);
 			}
 			else
 			{
-				Main.NewText(message, MessageColor);
+				Main.NewText(message.ToString(), MessageColor);
 			}
 		}
 	}

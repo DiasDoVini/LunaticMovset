@@ -184,9 +184,9 @@ namespace LunaticMovset.Content.Elements.Projectiles
 	{
 		private static readonly SpriteArt[] MeteorArt =
 		{
-			new("FireMage/Proj_Meteor1_424"),
-			new("FireMage/Proj_Meteor2_425"),
-			new("FireMage/Proj_Meteor3_426"),
+			new("Terraria/Images/Projectile_424"),
+			new("Terraria/Images/Projectile_425"),
+			new("Terraria/Images/Projectile_426"),
 		};
 
 		private const float Radius = 22f;

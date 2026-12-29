@@ -132,6 +132,26 @@ Items: {
 
 	CultistMask: {
 		Tooltip: ""
+		Line0: Spell power: {0}% (grows with maximum life and mana, as do cooldowns, charges and durations)
+		Line1: F takes or leaves the form, with the mask equipped or in the inventory
+		Line2: Flight: directional keys move, double tap up locks the hover
+		Line3: Double tap left/right: teleport to the cursor
+		Line4: Shift speeds up; Shift + double tap in a direction: high-speed dash (release the directions to stop)
+		Line5: Left: energy sphere (hold to charge)
+		Line6: Middle: phantasmal ray
+		Line7: Right: green orb (hold to charge) that raises a pillar of light
+		Line8: Ctrl + left / middle / right: corrupted sphere / clones / dragon
+		Line9: The clones last until you repeat Ctrl + middle to undo them
+		Line10: Shift + left: energy rain while held
+		Line11: Shift + middle: selected planet (Q switches)
+		Line12: Shift + right: stellar seal (homing stars that confuse and weaken)
+		Line13: Alt + left / middle / right: barrier / renewal / frenzy
+		Line14: The barrier absorbs damage and lasts until it is broken
+		Line15: G: Time Control wheel (time, weather, events and bosses)
+		Line16: R: SUPERNOVA (ultimate, 60s cooldown after the explosion)
+		Line17: As a star - left / middle / right: explosion / genesis / death ray
+		Line18: As a star + Ctrl: corrupted versions (they destroy terrain)
+		Line19: As a star + Shift + any click: Stars Volley
 		DisplayName: Cultist Mask
 	}
 
@@ -1630,11 +1650,13 @@ Buffs: {
 	LunarRenewal: {
 		DisplayName: Lunar Renewal
 		Description: Regenerates life and raises defense
+		Stats: Regenerates {0} life per second, +{1} defense and {2}% less damage taken
 	}
 
 	LunarFrenzy: {
 		DisplayName: Lunar Frenzy
 		Description: Faster flight and stronger spells
+		Stats: Flight {0}% faster, spells {1}% stronger and +{2}% critical chance
 	}
 
 	LunarWeakness: {
@@ -2996,4 +3018,118 @@ Grimoire: {
 	SlotName11: Alt + Right
 	SlotName12: Shift + double tap (dash)
 	SlotName13: R (ultimate)
+}
+
+Bosses: {
+	KingSlime: King Slime
+	EyeOfCthulhu: Eye of Cthulhu
+	EaterOfWorlds: Eater of Worlds
+	BrainOfCthulhu: Brain of Cthulhu
+	QueenBee: Queen Bee
+	Deerclops: Deerclops
+	Skeletron: Skeletron
+	WallOfFlesh: Wall of Flesh
+	QueenSlime: Queen Slime
+	Destroyer: The Destroyer
+	Twins: The Twins
+	SkeletronPrime: Skeletron Prime
+	Plantera: Plantera
+	Golem: Golem
+	DukeFishron: Duke Fishron
+	EmpressOfLight: Empress of Light
+	LunaticCultist: Lunatic Cultist
+	MoonLord: Moon Lord
+}
+
+TimeControl: {
+	Dawn: The Cultist calls the dawn.
+	Noon: The sun rises to noon.
+	Dusk: The Cultist calls the dusk.
+	Midnight: The moon reaches its highest point.
+	TimeFrozen: Time stops.
+	TimeResumed: Time flows again.
+	RainStops: The rain ceases.
+	RainStarts: Rain clouds gather.
+	SandstormEnds: The sandstorm dissipates.
+	SandstormStarts: A sandstorm rises.
+	SlimeRainStarts: Slimes fall from the sky!
+	SlimeRainEnds: The slime rain ends.
+	WindCalms: The wind calms.
+	WindBlows: A gale blows.
+	SkyClears: The sky opens.
+	BloodMoonEnds: The Blood Moon fades.
+	BloodMoonRises: The Blood Moon is rising...
+	EclipseEnds: The eclipse ends.
+	EclipseBegins: A solar eclipse is happening!
+	PartyStarts: Party time!
+	PartyEnds: The party is over.
+	StopEvents: The Cultist silences every event.
+	EventRetreats: "{0} retreats."
+	EventApproaches: "{0} approaches!"
+	EventNeedsLife: "{0} does not answer the call yet (needs 200 max life)."
+	EventEnds: "{0} ends."
+	EventRising: "{0} is rising..."
+	BossPresent: "{0} is already here."
+	BossNeedsUnderworld: "{0} can only be summoned in the Underworld."
+	Events: {
+		GoblinArmy: The Goblin Army
+		Pirates: The Pirate Invasion
+		FrostLegion: The Frost Legion
+		Martians: The Martian Madness
+		PumpkinMoon: The Pumpkin Moon
+		FrostMoon: The Frost Moon
+	}
+}
+
+TimeWheel: {
+	Title: Time Control
+	GroupTime: Time
+	GroupWeather: Weather
+	GroupEvents: Events
+	GroupBosses: Bosses
+	Dawn: Dawn
+	Noon: Noon
+	Dusk: Dusk
+	Midnight: Midnight
+	FreezeTime: Freeze time
+	Rain: Rain
+	Sandstorm: Sandstorm
+	SlimeRain: Slime rain
+	Wind: Gale
+	ClearSky: Clear sky
+	BloodMoon: Blood Moon
+	Eclipse: Solar Eclipse
+	GoblinArmy: Goblin Army
+	Pirates: Pirate Invasion
+	FrostLegion: Frost Legion
+	Martians: Martian Madness
+	PumpkinMoon: Pumpkin Moon
+	FrostMoon: Frost Moon
+	Party: Party
+	StopEvents: End events
+	ActiveHint: Active - click to end
+	IdleHint: Click to activate
+	BossPresent: Already here
+	BossSummon: Click to summon
+	HintRoot: Left: choose   Right/G: close
+	HintSub: Left: choose   Right: back
+	OpenCategory: Open category
+	ClickToUse: Click to use
+}
+
+LunarForm: {
+	SupernovaReady: Supernova ready!
+	Genesis: Genesis
+	GenesisCorrupted: Corrupted Genesis
+	StarsVolley: Stars Volley
+	HoverLocked: Fixed flight
+	HoverFree: Free flight
+	Renewal: Lunar Renewal
+	Frenzy: Lunar Frenzy
+	Planet0: Nebula
+	Planet1: Solar
+	Planet2: Vortex
+	Planet3: Stardust
+	Planet4: Black Hole
+	BarrierStats: Resistance {0}%  Defense {1}
 }

@@ -30,7 +30,7 @@ namespace LunaticMovset.Content.Projectiles
 		private float Charge => MathHelper.Clamp(Projectile.ai[0], 0f, 1f);
 
 		// Drawn procedurally; the sprite only satisfies the texture every projectile needs.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Projectile_Green_Energy_Sphere";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		public override void SetDefaults()
 		{

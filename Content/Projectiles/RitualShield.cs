@@ -5,6 +5,7 @@ using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.Audio;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace LunaticMovset.Content.Projectiles
@@ -29,7 +30,7 @@ namespace LunaticMovset.Content.Projectiles
 		private static readonly Color HealthFull = CosmicPalette.Teal;
 		private static readonly Color HealthLow = CosmicPalette.EclipseHot;
 
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Lunatic_Outer_Magic_Circle";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		private int Age => (int)Projectile.localAI[0];
 
@@ -190,7 +191,7 @@ namespace LunaticMovset.Content.Projectiles
 			}
 
 			string text = $"{modPlayer.BarrierHealth}/{modPlayer.BarrierMaxHealth}";
-			string stats = $"Resistencia {modPlayer.BarrierResistance * 100f:0}%  Defesa {modPlayer.BarrierDefense}";
+			string stats = Language.GetTextValue("Mods.LunaticMovset.LunarForm.BarrierStats", (modPlayer.BarrierResistance * 100f).ToString("0"), modPlayer.BarrierDefense);
 			Utils.DrawBorderString(Main.spriteBatch, text, center + new Vector2(0f, ArcRadius + 14f), lit * opacity, 0.75f, 0.5f, 0.5f);
 			Utils.DrawBorderString(Main.spriteBatch, stats, center + new Vector2(0f, ArcRadius + 30f), Color.LightGray * opacity, 0.6f, 0.5f, 0.5f);
 		}

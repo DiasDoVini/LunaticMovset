@@ -31,7 +31,8 @@ namespace LunaticMovset.Common
 		private const float SparkOrbit = 2.5f;
 		private const float SparkScalePerHorizon = 1f / 37.4f;
 
-		private static Asset<Texture2D> spark;
+		// The sizes below were tuned for a 54 px sparkle; the procedural one is larger.
+		private const float SparkTextureRatio = 54f / 256f;
 
 		// The pulse and orbit are driven by the caller's age in ticks; opacity fades the
 		// whole hole in or out.
@@ -94,9 +95,7 @@ namespace LunaticMovset.Common
 		// after the hole and the far half before it, which sells the disk as 3D.
 		private static void DrawSparks(Vector2 center, float horizon, float age, Color hot, Color cool, float opacity, bool front)
 		{
-			spark ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/Particle_White_Shine_4_Point_Star", AssetRequestMode.ImmediateLoad);
-
-			Texture2D texture = spark.Value;
+			Texture2D texture = ProceduralTextures.Star;
 			float radius = horizon * SparkOrbit;
 			float size = horizon * SparkScalePerHorizon;
 			float time = age * 0.06f;
@@ -113,7 +112,7 @@ namespace LunaticMovset.Common
 
 				Vector2 offset = new Vector2((float)Math.Cos(angle), depth * DiskFlatten).RotatedBy(DiskTilt) * radius;
 				Color color = Color.Lerp(hot, cool, (i % 3) / 2f) * ((0.55f + 0.45f * Math.Abs(depth)) * opacity);
-				float scale = size * (0.28f + 0.12f * (float)Math.Sin(angle * 3f + time));
+				float scale = size * (0.28f + 0.12f * (float)Math.Sin(angle * 3f + time)) * SparkTextureRatio;
 
 				Main.EntitySpriteDraw(texture, center + offset, null, color, angle, texture.Size() / 2f, scale, SpriteEffects.None, 0);
 			}

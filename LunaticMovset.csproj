@@ -7,7 +7,11 @@
 		<Nullable>disable</Nullable>
 	</PropertyGroup>
 
-	<!-- Path is specific to this machine's Steam install; update if tModLoader moves. -->
-	<Import Project="C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets" Condition="Exists('C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets')" />
+	<!-- Set the TModLoaderPath property (or environment variable) if tModLoader is not in the default Steam folder. -->
+	<PropertyGroup>
+		<TModLoaderPath Condition="'$(TModLoaderPath)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\tModLoader</TModLoaderPath>
+	</PropertyGroup>
+
+	<Import Project="$(TModLoaderPath)\tMLMod.targets" Condition="Exists('$(TModLoaderPath)\tMLMod.targets')" />
 
 </Project>

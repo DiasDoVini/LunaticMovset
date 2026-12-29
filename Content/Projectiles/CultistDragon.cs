@@ -175,8 +175,8 @@ namespace LunaticMovset.Content.Projectiles
 
 		public override bool PreDraw(ref Color lightColor)
 		{
-			bodyTexture ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/CultistReference/DragonBody", AssetRequestMode.ImmediateLoad);
-			tailTexture ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/CultistReference/DragonTail", AssetRequestMode.ImmediateLoad);
+			bodyTexture ??= ModContent.Request<Texture2D>("Terraria/Images/NPC_455", AssetRequestMode.ImmediateLoad);
+			tailTexture ??= ModContent.Request<Texture2D>("Terraria/Images/NPC_459", AssetRequestMode.ImmediateLoad);
 
 			float opacity = Opacity();
 

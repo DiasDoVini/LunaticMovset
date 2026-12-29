@@ -1,7 +1,7 @@
-author = Vini
+author = DiasDoVini
 version = 0.1
 displayName = Lunatic Cultist Movset
 homepage =
-description = Use um item para se transformar no Lunatic Cultist e usar seu moveset de ataques.
+description = Transform into the Lunatic Cultist! Use the Cultist Mask to take the boss's form and fight with its own attacks: a homing phantasmal sphere and a teleporting dash. Fourteen elemental mage forms add their own spell kits.
 side = Both
-buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, *.md
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, *.md, description.pt-BR.txt

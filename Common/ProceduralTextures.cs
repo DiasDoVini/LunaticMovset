@@ -20,6 +20,7 @@ namespace LunaticMovset.Common
 		private static Texture2D shell;
 		private static Texture2D band;
 		private static Texture2D spike;
+		private static Texture2D star;
 
 		// A filled circle with a thin anti-aliased edge.
 		public static Texture2D Disc => disc ??= Build(r => Smooth(1f - r, 0.015f));
@@ -42,6 +43,17 @@ namespace LunaticMovset.Common
 
 		// An upward-pointing triangle, broad at the bottom edge and sharp at the top.
 		public static Texture2D Spike => spike ??= BuildShape((u, v) => Smooth(0.5f * (1f - v) - Math.Abs(u - 0.5f), 0.01f));
+
+		// A four-pointed sparkle: thin arms along both axes around a bright core.
+		public static Texture2D Star => star ??= BuildShape((u, v) =>
+		{
+			float dx = Math.Abs(u - 0.5f) * 2f;
+			float dy = Math.Abs(v - 0.5f) * 2f;
+			float armX = (float)Math.Pow(Math.Max(0f, 1f - dx), 5f) * (float)Math.Exp(-(dy / 0.06f) * (dy / 0.06f));
+			float armY = (float)Math.Pow(Math.Max(0f, 1f - dy), 5f) * (float)Math.Exp(-(dx / 0.06f) * (dx / 0.06f));
+			float core = (float)Math.Pow(Math.Max(0f, 1f - (float)Math.Sqrt(dx * dx + dy * dy) / 0.25f), 2f);
+			return Math.Max(Math.Max(armX, armY), core);
+		});
 
 		public static Vector2 SpikeBase => new Vector2(Size / 2f, Size);
 
@@ -163,8 +175,8 @@ namespace LunaticMovset.Common
 
 		public override void Unload()
 		{
-			Texture2D[] textures = { disc, photonRing, diskRing, glow, shell, band, spike };
-			disc = photonRing = diskRing = glow = shell = band = spike = null;
+			Texture2D[] textures = { disc, photonRing, diskRing, glow, shell, band, spike, star };
+			disc = photonRing = diskRing = glow = shell = band = spike = star = null;
 
 			// Textures must be released on the thread that owns the graphics device.
 			Main.QueueMainThreadAction(() =>

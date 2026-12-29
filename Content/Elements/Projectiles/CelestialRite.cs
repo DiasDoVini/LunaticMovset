@@ -255,7 +255,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 			}
 
 			// The solar planet itself, glowing brighter as it nears the ground.
-			solarPlanet ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/SolarSky/Misc_Planet", AssetRequestMode.ImmediateLoad);
+			solarPlanet ??= ModContent.Request<Texture2D>("Terraria/Images/Misc/SolarSky/Planet", AssetRequestMode.ImmediateLoad);
 			Texture2D texture = solarPlanet.Value;
 			Vector2 center = PlanetPosition - Main.screenPosition;
 			float scale = PlanetDiameter / texture.Width;

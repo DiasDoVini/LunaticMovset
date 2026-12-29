@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace LunaticMovset.Content.Elements.Projectiles
 {
 	// The four planetary cultists' specs, drawn with the art from the Solar, Nebula,
-	// Stardust and Vortex sky folders (see Assets/Utils/CATALOG.md). Kept self-contained:
+	// Stardust and Vortex skies and pillar enemies. Kept self-contained:
 	// nothing here refers to the other Spellbook file, whose fields may not be set yet
 	// while these are being initialised.
 	public static partial class Spellbook
@@ -13,45 +13,45 @@ namespace LunaticMovset.Content.Elements.Projectiles
 		// ---------------------------------------------------------------- art
 
 		// Solar
-		public static readonly SpriteArt SolarBurstArt = new("SolarSky/Proj_DaybreakExplosion_953") { Frames = 5, Facing = ArtFacing.None };
-		public static readonly SpriteArt DaybreakArt = new("SolarSky/Proj_Daybreak_636") { Facing = ArtFacing.VelocityUp, Scale = 0.9f };
-		public static readonly SpriteArt MeteorStreakArt = new("SolarSky/Misc_MeteorStreak") { Frames = 4, RotationOffset = -MathHelper.PiOver4 * 3f, Scale = 1.1f, Trail = 0.2f };
-		public static readonly SpriteArt HelFireArt = new("SolarSky/Proj_HelFire_553") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.4f };
-		public static readonly SpriteArt CoriteArt = new("SolarSky/NPC_SolarCorite_418") { Frames = 8, FrameTicks = 4, Facing = ArtFacing.None, Scale = 0.9f };
-		public static readonly SpriteArt DrakomireArt = new("SolarSky/NPC_SolarDrakomire_415") { Frames = 10, FrameTicks = 5, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f, Lit = true };
+		public static readonly SpriteArt SolarBurstArt = new("Terraria/Images/Projectile_953") { Frames = 5, Facing = ArtFacing.None };
+		public static readonly SpriteArt DaybreakArt = new("Terraria/Images/Projectile_636") { Facing = ArtFacing.VelocityUp, Scale = 0.9f };
+		public static readonly SpriteArt MeteorStreakArt = new("Terraria/Images/Misc/SolarSky/Meteor") { Frames = 4, RotationOffset = -MathHelper.PiOver4 * 3f, Scale = 1.1f, Trail = 0.2f };
+		public static readonly SpriteArt HelFireArt = new("Terraria/Images/Projectile_553") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.4f };
+		public static readonly SpriteArt CoriteArt = new("Terraria/Images/NPC_418") { Frames = 8, FrameTicks = 4, Facing = ArtFacing.None, Scale = 0.9f };
+		public static readonly SpriteArt DrakomireArt = new("Terraria/Images/NPC_415") { Frames = 10, FrameTicks = 5, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f, Lit = true };
 
 		// Nebula
-		public static readonly SpriteArt NebulaBlazeArt = new("NebulaSky/Proj_NebulaBlaze1_634") { Frames = 4, Facing = ArtFacing.Spin, Spin = 0.2f };
-		public static readonly SpriteArt NebulaArcanumArt = new("NebulaSky/Proj_NebulaArcanum_617") { Facing = ArtFacing.Spin, Spin = 0.12f, Glow = true, Tint = new Color(255, 170, 240), Scale = 1.3f };
-		public static readonly SpriteArt SpiritFlameArt = new("NebulaSky/Proj_SpiritFlame_659") { Frames = 6, Facing = ArtFacing.None };
-		public static readonly SpriteArt DrakinShotArt = new("NebulaSky/Proj_DD2DrakinShot_671") { Frames = 2, Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt MindOrbArt = new("NebulaSky/Proj_DD2DarkMageBolt_675") { Facing = ArtFacing.Spin, Spin = 0.2f, Glow = true, Tint = new Color(255, 190, 250) };
-		public static readonly SpriteArt NebulaBrainArt = new("NebulaSky/NPC_NebulaBrain_420") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f };
-		public static readonly SpriteArt HeadcrabArt = new("NebulaSky/NPC_NebulaHeadcrab_421") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true };
+		public static readonly SpriteArt NebulaBlazeArt = new("Terraria/Images/Projectile_634") { Frames = 4, Facing = ArtFacing.Spin, Spin = 0.2f };
+		public static readonly SpriteArt NebulaArcanumArt = new("Terraria/Images/Projectile_617") { Facing = ArtFacing.Spin, Spin = 0.12f, Glow = true, Tint = new Color(255, 170, 240), Scale = 1.3f };
+		public static readonly SpriteArt SpiritFlameArt = new("Terraria/Images/Projectile_659") { Frames = 6, Facing = ArtFacing.None };
+		public static readonly SpriteArt DrakinShotArt = new("Terraria/Images/Projectile_671") { Frames = 2, Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt MindOrbArt = new("Terraria/Images/Projectile_675") { Facing = ArtFacing.Spin, Spin = 0.2f, Glow = true, Tint = new Color(255, 190, 250) };
+		public static readonly SpriteArt NebulaBrainArt = new("Terraria/Images/NPC_420") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f };
+		public static readonly SpriteArt HeadcrabArt = new("Terraria/Images/NPC_421") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true };
 
 		// Stardust
-		public static readonly SpriteArt StarArt = new("StarDustSky/Misc_TwinkleStar_1") { Facing = ArtFacing.Spin, Spin = 0.1f, Glow = true, Tint = new Color(150, 210, 255), Scale = 0.5f, Trail = 0.3f };
-		public static readonly SpriteArt BigStarArt = new("StarDustSky/Misc_TwinkleStar_0") { Facing = ArtFacing.Spin, Spin = 0.05f, Glow = true, Tint = new Color(170, 220, 255), Scale = 0.7f };
-		public static readonly SpriteArt CellShotArt = new("StarDustSky/Proj_StardustCellMinionShot_614") { Frames = 4, Facing = ArtFacing.None };
-		public static readonly SpriteArt ThunderSpearShotArt = new("StarDustSky/Proj_ThunderSpearShot_732") { Frames = 4, FrameTicks = 3 };
-		public static readonly SpriteArt KrakenArt = new("StarDustSky/Proj_Kraken_554") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.6f };
-		public static readonly SpriteArt StardustCellArt = new("StarDustSky/NPC_StardustCellSmall_406") { Frames = 2, FrameTicks = 10, Facing = ArtFacing.None };
-		public static readonly SpriteArt JellyfishArt = new("StarDustSky/NPC_StardustJellyfishBig_407") { Frames = 5, FrameTicks = 7, Facing = ArtFacing.None, Scale = 0.9f };
-		public static readonly SpriteArt DragonHeadArt = new("StarDustSky/Proj_StardustDragon1_625") { Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt DragonBodyArt = new("StarDustSky/Proj_StardustDragon2_626") { Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt DragonBodyAltArt = new("StarDustSky/Proj_StardustDragon3_627") { Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt DragonTailArt = new("StarDustSky/Proj_StardustDragon4_628") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt StarArt = new("Terraria/Images/Misc/StarDustSky/Star 1") { Facing = ArtFacing.Spin, Spin = 0.1f, Glow = true, Tint = new Color(150, 210, 255), Scale = 0.5f, Trail = 0.3f };
+		public static readonly SpriteArt BigStarArt = new("Terraria/Images/Misc/StarDustSky/Star 0") { Facing = ArtFacing.Spin, Spin = 0.05f, Glow = true, Tint = new Color(170, 220, 255), Scale = 0.7f };
+		public static readonly SpriteArt CellShotArt = new("Terraria/Images/Projectile_614") { Frames = 4, Facing = ArtFacing.None };
+		public static readonly SpriteArt ThunderSpearShotArt = new("Terraria/Images/Projectile_732") { Frames = 4, FrameTicks = 3 };
+		public static readonly SpriteArt KrakenArt = new("Terraria/Images/Projectile_554") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.6f };
+		public static readonly SpriteArt StardustCellArt = new("Terraria/Images/NPC_406") { Frames = 2, FrameTicks = 10, Facing = ArtFacing.None };
+		public static readonly SpriteArt JellyfishArt = new("Terraria/Images/NPC_407") { Frames = 5, FrameTicks = 7, Facing = ArtFacing.None, Scale = 0.9f };
+		public static readonly SpriteArt DragonHeadArt = new("Terraria/Images/Projectile_625") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt DragonBodyArt = new("Terraria/Images/Projectile_626") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt DragonBodyAltArt = new("Terraria/Images/Projectile_627") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt DragonTailArt = new("Terraria/Images/Projectile_628") { Facing = ArtFacing.VelocityUp };
 
 		// Vortex
-		public static readonly SpriteArt VortexBurstArt = new("VortexSky/Proj_LunarFlare_645") { Frames = 7, Facing = ArtFacing.None };
-		public static readonly SpriteArt VortexArrowArt = new("VortexSky/Proj_MoonlordArrow_639") { Facing = ArtFacing.VelocityUp, Trail = 0.3f };
-		public static readonly SpriteArt PhantasmArrowArt = new("VortexSky/Proj_PhantasmArrow_631") { Facing = ArtFacing.VelocityUp, Trail = 0.3f };
-		public static readonly SpriteArt VortexRocketArt = new("VortexSky/Proj_VortexBeaterRocket_616") { Facing = ArtFacing.VelocityUp, Scale = 1.2f };
-		public static readonly SpriteArt MagnetSphereArt = new("VortexSky/Proj_MagnetSphereBall_254") { Frames = 5, Facing = ArtFacing.None, Scale = 1.2f };
-		public static readonly SpriteArt PhantasmalBoltArt = new("VortexSky/Proj_PhantasmalBolt_462") { Frames = 5, Facing = ArtFacing.VelocityUp, Scale = 1.2f };
-		public static readonly SpriteArt VortexPortalArt = new("VortexSky/Proj_VortexVortexPortal_579") { Facing = ArtFacing.Spin, Spin = 0.08f, Glow = true, Tint = new Color(140, 255, 210) };
-		public static readonly SpriteArt TurretPortalArt = new("VortexSky/Proj_MoonlordTurret_641") { Facing = ArtFacing.Spin, Spin = 0.06f, Scale = 1.3f };
-		public static readonly SpriteArt HornetArt = new("VortexSky/NPC_VortexHornet_427") { Frames = 9, FrameTicks = 4, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f, Lit = true };
+		public static readonly SpriteArt VortexBurstArt = new("Terraria/Images/Projectile_645") { Frames = 7, Facing = ArtFacing.None };
+		public static readonly SpriteArt VortexArrowArt = new("Terraria/Images/Projectile_639") { Facing = ArtFacing.VelocityUp, Trail = 0.3f };
+		public static readonly SpriteArt PhantasmArrowArt = new("Terraria/Images/Projectile_631") { Facing = ArtFacing.VelocityUp, Trail = 0.3f };
+		public static readonly SpriteArt VortexRocketArt = new("Terraria/Images/Projectile_616") { Facing = ArtFacing.VelocityUp, Scale = 1.2f };
+		public static readonly SpriteArt MagnetSphereArt = new("Terraria/Images/Projectile_254") { Frames = 5, Facing = ArtFacing.None, Scale = 1.2f };
+		public static readonly SpriteArt PhantasmalBoltArt = new("Terraria/Images/Projectile_462") { Frames = 5, Facing = ArtFacing.VelocityUp, Scale = 1.2f };
+		public static readonly SpriteArt VortexPortalArt = new("Terraria/Images/Projectile_579") { Facing = ArtFacing.Spin, Spin = 0.08f, Glow = true, Tint = new Color(140, 255, 210) };
+		public static readonly SpriteArt TurretPortalArt = new("Terraria/Images/Projectile_641") { Facing = ArtFacing.Spin, Spin = 0.06f, Scale = 1.3f };
+		public static readonly SpriteArt HornetArt = new("Terraria/Images/NPC_427") { Frames = 9, FrameTicks = 4, Facing = ArtFacing.None, FacesLeft = true, Scale = 0.8f, Lit = true };
 
 		// Which elements burst with real art (see ElementBlast).
 		public static SpriteArt BurstArtFor(Element element)

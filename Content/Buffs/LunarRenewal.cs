@@ -2,6 +2,7 @@ using LunaticMovset.Content.Players;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace LunaticMovset.Content.Buffs
@@ -50,7 +51,7 @@ namespace LunaticMovset.Content.Buffs
 		public override void ModifyBuffText(ref string buffName, ref string tip, ref int rare)
 		{
 			float progress = Main.LocalPlayer.GetModPlayer<LunaticFormPlayer>().PoolProgress;
-			tip = $"Regenera {RegenBonus(progress) / 2} de vida por segundo, +{DefenseBonus(progress)} de defesa e {Endurance(progress) * 100f:0}% menos dano recebido";
+			tip = Language.GetTextValue("Mods.LunaticMovset.Buffs.LunarRenewal.Stats", RegenBonus(progress) / 2, DefenseBonus(progress), (Endurance(progress) * 100f).ToString("0"));
 		}
 	}
 }

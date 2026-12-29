@@ -1,80 +1,80 @@
 Projectiles: {
-	// PhantasmalSphere.DisplayName: Phantasmal Sphere
-	// VoidSphere.DisplayName: Void Sphere
-	// PhantasmalDeathray.DisplayName: Phantasmal Deathray
-	// RitualCircle.DisplayName: Ritual Circle
-	// IceCrystal.DisplayName: Ice Crystal
-	// RitualShield.DisplayName: Ritual Shield
-	// NebulaCollapse.DisplayName: Nebula Collapse
-	// SolarFlare.DisplayName: Solar Flare
-	// StardustField.DisplayName: Stardust Field
-	// VortexStorm.DisplayName: Vortex Storm
-	// CultistClone.DisplayName: Cultist Clone
-	// CultistDragon.DisplayName: Cultist Dragon
-	// PhantasmalBolt.DisplayName: Phantasmal Bolt
-	// WardPulse.DisplayName: Ward Pulse
-	// LightPillar.DisplayName: Light Pillar
-	// VerdantOrb.DisplayName: Verdant Orb
-	// BlackHole.DisplayName: Black Hole
-	// Supernova.DisplayName: Supernova
-	// SupernovaDeathray.DisplayName: Supernova Deathray
-	// SealStar.DisplayName: Seal Star
-	// StarVolleySeal.DisplayName: Star Volley Seal
-	// Boulder.DisplayName: Boulder
-	// EarthquakeRite.DisplayName: Earthquake Rite
-	// ElementAura.DisplayName: Element Aura
-	// ElementBlast.DisplayName: Element Blast
-	// ElementRite.DisplayName: Element Rite
-	// Fireball.DisplayName: Fireball
-	// FlameJet.DisplayName: Flame Jet
-	// GustWave.DisplayName: Gust Wave
-	// Hurricane.DisplayName: Hurricane
-	// LineStrike.DisplayName: Arc
-	// Meteor.DisplayName: Meteor
-	// RockShard.DisplayName: Rock Shard
-	// SpellBeam.DisplayName: Beam
-	// SpellBolt.DisplayName: Spell
-	// SpellMinion.DisplayName: Elemental Spirit
-	// SpellPillar.DisplayName: Pillar
-	// SpellWard.DisplayName: Ward
-	// SpellZone.DisplayName: Spell Field
-	// StoneSpike.DisplayName: Stone Spike
-	// SunCore.DisplayName: Sun Core
-	// Tornado.DisplayName: Tornado
-	// TsunamiWave.DisplayName: Tsunami Wave
-	// WaterBolt.DisplayName: Water Bolt
-	// Whirlpool.DisplayName: Whirlpool
-	// WindBlade.DisplayName: Wind Blade
-	// CelestialRite.DisplayName: Celestial Rite
-	// StarDragon.DisplayName: Star Dragon
-	// BubblePrison.DisplayName: Bubble Prison
-	// DrawnSlash.DisplayName: Drawn Slash
-	// FrozenOrb.DisplayName: Frozen Orb
-	// HarvestedSoul.DisplayName: Harvested Soul
-	// LastPrism.DisplayName: Last Prism
-	// LightningRod.DisplayName: Lightning Rod
-	// LockOn.DisplayName: Lock On
-	// RainbowRod.DisplayName: Rainbow Rod
-	// ReaperSweep.DisplayName: Reaper Sweep
-	// SniperScope.DisplayName: Sniper Scope
-	// SolarEruption.DisplayName: Solar Eruption
-	// Telekinesis.DisplayName: Telekinesis
-	// ThousandCuts.DisplayName: Thousand Cuts
-	// VampiricTether.DisplayName: Vampiric Tether
-	// BabylonWeapon.DisplayName: Babylon Weapon
-	// BloodOrb.DisplayName: Blood Orb
-	// CruelSun.DisplayName: Cruel Sun
-	// ElementSerpent.DisplayName: Element Serpent
-	// FireFist.DisplayName: Fire Fist
-	// GateOfBabylon.DisplayName: Gate Of Babylon
-	// IceClone.DisplayName: Ice Clone
-	// LightSwordSwing.DisplayName: Light Sword Swing
-	// PsychicStorm.DisplayName: Psychic Storm
-	// SandCoffin.DisplayName: Sand Coffin
-	// ShadowRemnant.DisplayName: Shadow Remnant
-	// ShadowSoldier.DisplayName: Shadow Soldier
-	// StandRush.DisplayName: Stand Rush
-	// SunDance.DisplayName: Sun Dance
+	PhantasmalSphere.DisplayName: Esfera Fantasmal
+	VoidSphere.DisplayName: Esfera do Vazio
+	PhantasmalDeathray.DisplayName: Raio da Morte Fantasmal
+	RitualCircle.DisplayName: Círculo Ritual
+	IceCrystal.DisplayName: Cristal de Gelo
+	RitualShield.DisplayName: Escudo Ritual
+	NebulaCollapse.DisplayName: Colapso da Nebulosa
+	SolarFlare.DisplayName: Chama Solar
+	StardustField.DisplayName: Campo de Poeira Estelar
+	VortexStorm.DisplayName: Tempestade do Vórtice
+	CultistClone.DisplayName: Clone do Cultista
+	CultistDragon.DisplayName: Dragão do Cultista
+	PhantasmalBolt.DisplayName: Dardo Fantasmal
+	WardPulse.DisplayName: Pulso de Proteção
+	LightPillar.DisplayName: Pilar de Luz
+	VerdantOrb.DisplayName: Orbe Verdejante
+	BlackHole.DisplayName: Buraco Negro
+	Supernova.DisplayName: Supernova
+	SupernovaDeathray.DisplayName: Raio da Morte da Supernova
+	SealStar.DisplayName: Estrela do Selo
+	StarVolleySeal.DisplayName: Selo da Salva de Estrelas
+	Boulder.DisplayName: Pedregulho
+	EarthquakeRite.DisplayName: Rito do Terremoto
+	ElementAura.DisplayName: Aura Elemental
+	ElementBlast.DisplayName: Explosão Elemental
+	ElementRite.DisplayName: Rito Elemental
+	Fireball.DisplayName: Bola de Fogo
+	FlameJet.DisplayName: Jato de Chamas
+	GustWave.DisplayName: Onda de Rajada
+	Hurricane.DisplayName: Furacão
+	LineStrike.DisplayName: Arco
+	Meteor.DisplayName: Meteoro
+	RockShard.DisplayName: Lasca de Rocha
+	SpellBeam.DisplayName: Raio
+	SpellBolt.DisplayName: Magia
+	SpellMinion.DisplayName: Espírito Elemental
+	SpellPillar.DisplayName: Pilar
+	SpellWard.DisplayName: Proteção
+	SpellZone.DisplayName: Campo Mágico
+	StoneSpike.DisplayName: Espinho de Pedra
+	SunCore.DisplayName: Núcleo Solar
+	Tornado.DisplayName: Tornado
+	TsunamiWave.DisplayName: Onda de Tsunami
+	WaterBolt.DisplayName: Dardo de Água
+	Whirlpool.DisplayName: Redemoinho
+	WindBlade.DisplayName: Lâmina de Vento
+	CelestialRite.DisplayName: Rito Celestial
+	StarDragon.DisplayName: Dragão Estelar
+	BubblePrison.DisplayName: Prisão de Bolhas
+	DrawnSlash.DisplayName: Corte Desembainhado
+	FrozenOrb.DisplayName: Orbe Congelado
+	HarvestedSoul.DisplayName: Alma Colhida
+	LastPrism.DisplayName: Último Prisma
+	LightningRod.DisplayName: Para-raios
+	LockOn.DisplayName: Mira Travada
+	RainbowRod.DisplayName: Cajado Arco-íris
+	ReaperSweep.DisplayName: Varredura do Ceifador
+	SniperScope.DisplayName: Mira de Franco-atirador
+	SolarEruption.DisplayName: Erupção Solar
+	Telekinesis.DisplayName: Telecinese
+	ThousandCuts.DisplayName: Mil Cortes
+	VampiricTether.DisplayName: Elo Vampírico
+	BabylonWeapon.DisplayName: Arma da Babilônia
+	BloodOrb.DisplayName: Orbe de Sangue
+	CruelSun.DisplayName: Sol Cruel
+	ElementSerpent.DisplayName: Serpente Elemental
+	FireFist.DisplayName: Punho de Fogo
+	GateOfBabylon.DisplayName: Portão da Babilônia
+	IceClone.DisplayName: Clone de Gelo
+	LightSwordSwing.DisplayName: Golpe de Espada de Luz
+	PsychicStorm.DisplayName: Tempestade Psíquica
+	SandCoffin.DisplayName: Caixão de Areia
+	ShadowRemnant.DisplayName: Resquício de Sombra
+	ShadowSoldier.DisplayName: Soldado das Sombras
+	StandRush.DisplayName: Investida do Stand
+	SunDance.DisplayName: Dança do Sol
 }
 
 Items: {
@@ -132,6 +132,26 @@ Items: {
 
 	CultistMask: {
 		Tooltip: ""
+		Line0: Poder das magias: {0}% (cresce com vida e mana máximas, assim como recargas, cargas e durações)
+		Line1: F assume ou deixa a forma, com a máscara equipada ou no inventário
+		Line2: Voo: direcionais movem, dois toques para cima travam o voo
+		Line3: Dois toques em esquerda/direita: teleporte para o cursor
+		Line4: Shift acelera; Shift + dois toques numa direção: corrida em alta velocidade (solte as direções para parar)
+		Line5: Esquerdo: esfera de energia (segure para carregar)
+		Line6: Meio: raio fantasmal
+		Line7: Direito: orbe verde (segure para carregar) que ergue um pilar de luz
+		Line8: Ctrl + esquerdo / meio / direito: esfera corrompida / clones / dragão
+		Line9: Os clones ficam até você repetir Ctrl + meio para desfazê-los
+		Line10: Shift + esquerdo: chuva de energia enquanto segurar
+		Line11: Shift + meio: planeta selecionado (Q troca)
+		Line12: Shift + direito: selo estelar (estrelas teleguiadas que confundem e enfraquecem)
+		Line13: Alt + esquerdo / meio / direito: barreira / renovação / fúria
+		Line14: A barreira absorve dano e dura até ser quebrada
+		Line15: G: roda do Controle do Tempo (hora, clima, eventos e chefes)
+		Line16: R: SUPERNOVA (ultimate, recarga de 60s após a explosão)
+		Line17: Como estrela - esquerdo / meio / direito: explosão / gênesis / raio da morte
+		Line18: Como estrela + Ctrl: versões corrompidas (destroem o terreno)
+		Line19: Como estrela + Shift + qualquer clique: Stars Volley
 		DisplayName: Máscara do Cultista
 	}
 
@@ -1630,11 +1650,13 @@ Buffs: {
 	LunarRenewal: {
 		DisplayName: Renovação Lunar
 		Description: Regenera vida e aumenta a defesa
+		Stats: Regenera {0} de vida por segundo, +{1} de defesa e {2}% menos dano recebido
 	}
 
 	LunarFrenzy: {
 		DisplayName: Fúria Lunar
 		Description: Voo mais rápido e magias mais fortes
+		Stats: Voo {0}% mais rápido, magias {1}% mais fortes e +{2}% de crítico
 	}
 
 	LunarWeakness: {
@@ -2996,4 +3018,118 @@ Grimoire: {
 	SlotName11: Alt + Direito
 	SlotName12: Shift + dois toques (movimento)
 	SlotName13: R (ultimate)
+}
+
+Bosses: {
+	KingSlime: Rei Slime
+	EyeOfCthulhu: Olho de Cthulhu
+	EaterOfWorlds: Devorador de Mundos
+	BrainOfCthulhu: Cérebro de Cthulhu
+	QueenBee: Abelha Rainha
+	Deerclops: Deerclops
+	Skeletron: Esqueletron
+	WallOfFlesh: Parede de Carne
+	QueenSlime: Rainha Slime
+	Destroyer: O Destruidor
+	Twins: Os Gêmeos
+	SkeletronPrime: Esqueletron Primordial
+	Plantera: Plantera
+	Golem: Golem
+	DukeFishron: Duque Fishron
+	EmpressOfLight: Imperatriz da Luz
+	LunaticCultist: Cultista Lunático
+	MoonLord: Senhor da Lua
+}
+
+TimeControl: {
+	Dawn: O Cultista chama o amanhecer.
+	Noon: O sol se ergue ao meio-dia.
+	Dusk: O Cultista chama o anoitecer.
+	Midnight: A lua chega ao seu ponto mais alto.
+	TimeFrozen: O tempo para.
+	TimeResumed: O tempo volta a correr.
+	RainStops: A chuva cessa.
+	RainStarts: Nuvens de chuva se formam.
+	SandstormEnds: A tempestade de areia se dissipa.
+	SandstormStarts: Uma tempestade de areia se levanta.
+	SlimeRainStarts: Slimes caem do céu!
+	SlimeRainEnds: A chuva de slimes termina.
+	WindCalms: O vento se acalma.
+	WindBlows: Um vendaval sopra.
+	SkyClears: O céu se abre.
+	BloodMoonEnds: A Lua de Sangue se apaga.
+	BloodMoonRises: A Lua de Sangue está nascendo...
+	EclipseEnds: O eclipse termina.
+	EclipseBegins: Um eclipse solar está acontecendo!
+	PartyStarts: Hora da festa!
+	PartyEnds: A festa acabou.
+	StopEvents: O Cultista silencia todos os eventos.
+	EventRetreats: "{0} recua."
+	EventApproaches: "{0} se aproxima!"
+	EventNeedsLife: "{0} ainda não responde ao chamado (precisa de 200 de vida máxima)."
+	EventEnds: "{0} termina."
+	EventRising: "{0} está nascendo..."
+	BossPresent: "{0} já está presente."
+	BossNeedsUnderworld: "{0} só pode ser invocada no Submundo."
+	Events: {
+		GoblinArmy: O Exército Goblin
+		Pirates: A Invasão Pirata
+		FrostLegion: A Legião Gelada
+		Martians: A Invasão Marciana
+		PumpkinMoon: A Lua de Abóbora
+		FrostMoon: A Lua Gelada
+	}
+}
+
+TimeWheel: {
+	Title: Controle do Tempo
+	GroupTime: Tempo
+	GroupWeather: Clima
+	GroupEvents: Eventos
+	GroupBosses: Chefes
+	Dawn: Amanhecer
+	Noon: Meio-dia
+	Dusk: Anoitecer
+	Midnight: Meia-noite
+	FreezeTime: Congelar o tempo
+	Rain: Chuva
+	Sandstorm: Tempestade de areia
+	SlimeRain: Chuva de slimes
+	Wind: Vendaval
+	ClearSky: Céu limpo
+	BloodMoon: Lua de Sangue
+	Eclipse: Eclipse Solar
+	GoblinArmy: Exército Goblin
+	Pirates: Invasão Pirata
+	FrostLegion: Legião Gelada
+	Martians: Invasão Marciana
+	PumpkinMoon: Lua de Abóbora
+	FrostMoon: Lua Gelada
+	Party: Festa
+	StopEvents: Encerrar eventos
+	ActiveHint: Ativo - clique para encerrar
+	IdleHint: Clique para ativar
+	BossPresent: Já está presente
+	BossSummon: Clique para invocar
+	HintRoot: Esquerdo: escolher   Direito/G: fechar
+	HintSub: Esquerdo: escolher   Direito: voltar
+	OpenCategory: Abrir categoria
+	ClickToUse: Clique para usar
+}
+
+LunarForm: {
+	SupernovaReady: Supernova pronta!
+	Genesis: Gênesis
+	GenesisCorrupted: Gênesis corrompido
+	StarsVolley: Stars Volley
+	HoverLocked: Voo fixo
+	HoverFree: Voo livre
+	Renewal: Renovação Lunar
+	Frenzy: Fúria Lunar
+	Planet0: Nebulosa
+	Planet1: Solar
+	Planet2: Vórtice
+	Planet3: Poeira Estelar
+	Planet4: Buraco Negro
+	BarrierStats: Resistência {0}%  Defesa {1}
 }

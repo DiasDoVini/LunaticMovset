@@ -110,8 +110,8 @@ namespace LunaticMovset.Content.Projectiles
 
 		public override bool PreDraw(ref Color lightColor)
 		{
-			bolt ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/VortexSky/Misc_LightningBolt", AssetRequestMode.ImmediateLoad);
-			flash ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/VortexSky/Misc_LightningFlash", AssetRequestMode.ImmediateLoad);
+			bolt ??= ModContent.Request<Texture2D>("Terraria/Images/Misc/VortexSky/Bolt", AssetRequestMode.ImmediateLoad);
+			flash ??= ModContent.Request<Texture2D>("Terraria/Images/Misc/VortexSky/Flash", AssetRequestMode.ImmediateLoad);
 
 			float opacity = Opacity();
 

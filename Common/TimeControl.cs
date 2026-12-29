@@ -74,64 +74,69 @@ namespace LunaticMovset.Common
 
 		public static void Apply(TimeAction action)
 		{
-			string message = Perform(action);
+			NetworkText message = Perform(action);
 
 			if (Main.netMode == NetmodeID.Server)
 			{
 				NetMessage.SendData(MessageID.WorldData);
-				ChatHelper.BroadcastChatMessage(NetworkText.FromLiteral(message), MessageColor);
+				ChatHelper.BroadcastChatMessage(message, MessageColor);
 			}
 			else
 			{
-				Main.NewText(message, MessageColor);
+				Main.NewText(message.ToString(), MessageColor);
 			}
 		}
 
+		// Messages are sent as localization keys, so every player reads them in their own language.
+		private static NetworkText Msg(string key, params object[] args) => NetworkText.FromKey("Mods.LunaticMovset.TimeControl." + key, args);
+
+		private static NetworkText Event(string name) => NetworkText.FromKey("Mods.LunaticMovset.TimeControl.Events." + name);
+
 		private static readonly Color MessageColor = new Color(150, 210, 255);
 
-		private static string Perform(TimeAction action)
+		private static NetworkText Perform(TimeAction action)
 		{
 			switch (action)
 			{
 				case TimeAction.Dawn:
 					Main.SkipToTime(0, true);
-					return "O Cultista chama o amanhecer.";
+					return Msg("Dawn");
 
 				case TimeAction.Noon:
 					Main.SkipToTime(27000, true);
-					return "O sol se ergue ao meio-dia.";
+					return Msg("Noon");
 
 				case TimeAction.Dusk:
 					Main.SkipToTime(0, false);
-					return "O Cultista chama o anoitecer.";
+					return Msg("Dusk");
 
 				case TimeAction.Midnight:
 					Main.SkipToTime(16200, false);
-					return "A lua chega ao seu ponto mais alto.";
+					return Msg("Midnight");
 
 				case TimeAction.FreezeTime:
 					Frozen = !Frozen;
-					return Frozen ? "O tempo para." : "O tempo volta a correr.";
+					return Msg(Frozen ? "TimeFrozen" : "TimeResumed");
 
 				case TimeAction.Rain:
 					if (Main.raining)
 					{
 						Main.StopRain();
-						return "A chuva cessa.";
+						return Msg("RainStops");
 					}
 
 					Main.StartRain();
-					return "Nuvens de chuva se formam.";
+					return Msg("RainStarts");
 
 				case TimeAction.Sandstorm:
 					if (Sandstorm.Happening)
 					{
 						Sandstorm.StopSandstorm();
-						return "A tempestade de areia se dissipa.";
+						return Msg("SandstormEnds");
 					}
 
 					Sandstorm.StartSandstorm();
-					return "Uma tempestade de areia se levanta.";
+					return Msg("SandstormStarts");
 
 				case TimeAction.SlimeRain:
 					if (Main.slimeRain)
@@ -143,20 +148,20 @@ namespace LunaticMovset.Common
 						Main.StartSlimeRain(true);
 					}
 
-					return Main.slimeRain ? "Slimes caem do ceu!" : "A chuva de slimes termina.";
+					return Msg(Main.slimeRain ? "SlimeRainStarts" : "SlimeRainEnds");
 
 				case TimeAction.Wind:
 					if (Windy)
 					{
 						Main.windSpeedTarget = 0f;
 						Main.windCounter = 60;
-						return "O vento se acalma.";
+						return Msg("WindCalms");
 					}
 
 					// Holding the counter keeps vanilla from rolling a new wind right away.
 					Main.windSpeedTarget = Main.rand.NextBool() ? StrongWind : -StrongWind;
 					Main.windCounter = WindHoldTicks;
-					return "Um vendaval sopra.";
+					return Msg("WindBlows");
 
 				case TimeAction.ClearSky:
 					Main.StopRain();
@@ -169,13 +174,13 @@ namespace LunaticMovset.Common
 
 					Main.windSpeedTarget = 0f;
 					Main.windCounter = 60;
-					return "O ceu se abre.";
+					return Msg("SkyClears");
 
 				case TimeAction.BloodMoon:
 					if (Main.bloodMoon)
 					{
 						Main.bloodMoon = false;
-						return "A lua de sangue se apaga.";
+						return Msg("BloodMoonEnds");
 					}
 
 					// A blood moon only exists at night.
@@ -185,13 +190,13 @@ namespace LunaticMovset.Common
 					}
 
 					Main.bloodMoon = true;
-					return "A lua de sangue esta nascendo...";
+					return Msg("BloodMoonRises");
 
 				case TimeAction.Eclipse:
 					if (Main.eclipse)
 					{
 						Main.eclipse = false;
-						return "O eclipse termina.";
+						return Msg("EclipseEnds");
 					}
 
 					if (!Main.dayTime)
@@ -200,44 +205,44 @@ namespace LunaticMovset.Common
 					}
 
 					Main.eclipse = true;
-					return "Um eclipse solar esta acontecendo!";
+					return Msg("EclipseBegins");
 
 				case TimeAction.GoblinArmy:
-					return ToggleInvasion(InvasionID.GoblinArmy, "O exercito goblin");
+					return ToggleInvasion(InvasionID.GoblinArmy, "GoblinArmy");
 
 				case TimeAction.Pirates:
-					return ToggleInvasion(InvasionID.PirateInvasion, "A invasao pirata");
+					return ToggleInvasion(InvasionID.PirateInvasion, "Pirates");
 
 				case TimeAction.FrostLegion:
-					return ToggleInvasion(InvasionID.SnowLegion, "A Legiao Gelada");
+					return ToggleInvasion(InvasionID.SnowLegion, "FrostLegion");
 
 				case TimeAction.Martians:
-					return ToggleInvasion(InvasionID.MartianMadness, "A invasao marciana");
+					return ToggleInvasion(InvasionID.MartianMadness, "Martians");
 
 				case TimeAction.PumpkinMoon:
-					return ToggleMoonEvent(Main.pumpkinMoon, Main.startPumpkinMoon, "A Lua de Abobora");
+					return ToggleMoonEvent(Main.pumpkinMoon, Main.startPumpkinMoon, "PumpkinMoon");
 
 				case TimeAction.FrostMoon:
-					return ToggleMoonEvent(Main.snowMoon, Main.startSnowMoon, "A Lua Gelada");
+					return ToggleMoonEvent(Main.snowMoon, Main.startSnowMoon, "FrostMoon");
 
 				case TimeAction.Party:
 					BirthdayParty.ToggleManualParty();
-					return BirthdayParty.ManualParty ? "Hora da festa!" : "A festa acabou.";
+					return Msg(BirthdayParty.ManualParty ? "PartyStarts" : "PartyEnds");
 
 				case TimeAction.StopEvents:
 					StopEvents();
-					return "O Cultista silencia todos os eventos.";
+					return Msg("StopEvents");
 			}
 
-			return string.Empty;
+			return NetworkText.Empty;
 		}
 
-		private static string ToggleInvasion(int type, string name)
+		private static NetworkText ToggleInvasion(int type, string name)
 		{
 			if (InvasionActive(type))
 			{
 				StopInvasion();
-				return name + " recua.";
+				return Msg("EventRetreats", Event(name));
 			}
 
 			StopInvasion();
@@ -245,15 +250,15 @@ namespace LunaticMovset.Common
 			Main.StartInvasion(type);
 
 			// Vanilla refuses to start an invasion until someone has at least 200 max life.
-			return Main.invasionType == type ? name + " se aproxima!" : name + " ainda nao responde ao chamado (precisa de 200 de vida maxima).";
+			return Main.invasionType == type ? Msg("EventApproaches", Event(name)) : Msg("EventNeedsLife", Event(name));
 		}
 
-		private static string ToggleMoonEvent(bool active, Action start, string name)
+		private static NetworkText ToggleMoonEvent(bool active, Action start, string name)
 		{
 			if (active)
 			{
 				Main.stopMoonEvent();
-				return name + " termina.";
+				return Msg("EventEnds", Event(name));
 			}
 
 			if (Main.pumpkinMoon || Main.snowMoon)
@@ -268,7 +273,7 @@ namespace LunaticMovset.Common
 			}
 
 			start();
-			return name + " esta nascendo...";
+			return Msg("EventRising", Event(name));
 		}
 
 		private static void StopInvasion()

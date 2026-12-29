@@ -10,6 +10,7 @@ using Terraria.Audio;
 using Terraria.GameContent;
 using Terraria.GameContent.Events;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.UI;
 
@@ -28,38 +29,31 @@ namespace LunaticMovset.Common
 		private const float IconSize = 32f;
 		private const float HoverScale = 1.25f;
 
-		private static readonly Rectangle BubbleFrame = new Rectangle(0, 0, 176, 144);
-		private static readonly Vector2 BubbleOrigin = new Vector2(88f, 92f);
-		private const float BubbleContentDiameter = 78f;
-
 		private static readonly Color ActiveColor = new Color(120, 255, 170);
 		private static readonly Color AccentColor = new Color(120, 200, 255);
 
 		private sealed class Option
 		{
-			public string Label;
+			public LocalizedText Label;
 			public int Icon;
 			public Action Invoke;
 			public Option[] Children;
 			public Func<bool> IsActive;
 
 			// What the centre text says for a toggle in each state.
-			public string ActiveHint = "Ativo - clique para encerrar";
-			public string IdleHint = "Clique para ativar";
+			public LocalizedText ActiveHint = T("ActiveHint");
+			public LocalizedText IdleHint = T("IdleHint");
 		}
 
 		private static Option[] root;
 		private static Option[] current;
-		private static string currentTitle;
+		private static LocalizedText currentTitle;
 		private static int hovered = -1;
 		private static bool wasToggleKey;
 		private static float openTime;
 		private static bool wasMouseLeft;
 		private static bool wasMouseRight;
 		private static Action pendingAction;
-
-		private Asset<Texture2D> bubble;
-		private Asset<Texture2D> seal;
 
 		public static bool IsOpen => current != null;
 
@@ -72,33 +66,33 @@ namespace LunaticMovset.Common
 
 			Option[] time =
 			{
-				Pick("Amanhecer", ItemID.Sundial, TimeAction.Dawn),
-				Pick("Meio-dia", ItemID.SunStone, TimeAction.Noon),
-				Pick("Anoitecer", ItemID.Moondial, TimeAction.Dusk),
-				Pick("Meia-noite", ItemID.MoonStone, TimeAction.Midnight),
-				Pick("Congelar o tempo", ItemID.Stopwatch, TimeAction.FreezeTime, () => TimeControlSystem.Frozen),
+				Pick(T("Dawn"), ItemID.Sundial, TimeAction.Dawn),
+				Pick(T("Noon"), ItemID.SunStone, TimeAction.Noon),
+				Pick(T("Dusk"), ItemID.Moondial, TimeAction.Dusk),
+				Pick(T("Midnight"), ItemID.MoonStone, TimeAction.Midnight),
+				Pick(T("FreezeTime"), ItemID.Stopwatch, TimeAction.FreezeTime, () => TimeControlSystem.Frozen),
 			};
 
 			Option[] weather =
 			{
-				Pick("Chuva", ItemID.Umbrella, TimeAction.Rain, () => Main.raining),
-				Pick("Tempestade de areia", ItemID.SandstorminaBottle, TimeAction.Sandstorm, () => Sandstorm.Happening),
-				Pick("Chuva de slimes", ItemID.SlimeCrown, TimeAction.SlimeRain, () => Main.slimeRain),
-				Pick("Vendaval", ItemID.KiteBlue, TimeAction.Wind, () => TimeControlSystem.Windy),
-				Pick("Ceu limpo", ItemID.WeatherRadio, TimeAction.ClearSky),
+				Pick(T("Rain"), ItemID.Umbrella, TimeAction.Rain, () => Main.raining),
+				Pick(T("Sandstorm"), ItemID.SandstorminaBottle, TimeAction.Sandstorm, () => Sandstorm.Happening),
+				Pick(T("SlimeRain"), ItemID.SlimeCrown, TimeAction.SlimeRain, () => Main.slimeRain),
+				Pick(T("Wind"), ItemID.KiteBlue, TimeAction.Wind, () => TimeControlSystem.Windy),
+				Pick(T("ClearSky"), ItemID.WeatherRadio, TimeAction.ClearSky),
 			};
 
 			Option[] events =
 			{
-				Pick("Lua de Sangue", ItemID.BloodMoonStarter, TimeAction.BloodMoon, () => Main.bloodMoon),
-				Pick("Eclipse Solar", ItemID.SolarTablet, TimeAction.Eclipse, () => Main.eclipse),
-				Pick("Exercito Goblin", ItemID.GoblinBattleStandard, TimeAction.GoblinArmy, () => TimeControlSystem.InvasionActive(InvasionID.GoblinArmy)),
-				Pick("Invasao Pirata", ItemID.PirateMap, TimeAction.Pirates, () => TimeControlSystem.InvasionActive(InvasionID.PirateInvasion)),
-				Pick("Legiao Gelada", ItemID.SnowGlobe, TimeAction.FrostLegion, () => TimeControlSystem.InvasionActive(InvasionID.SnowLegion)),
-				Pick("Invasao Marciana", ItemID.MartianConduitPlating, TimeAction.Martians, () => TimeControlSystem.InvasionActive(InvasionID.MartianMadness)),
-				Pick("Lua de Abobora", ItemID.PumpkinMoonMedallion, TimeAction.PumpkinMoon, () => Main.pumpkinMoon),
-				Pick("Lua Gelada", ItemID.NaughtyPresent, TimeAction.FrostMoon, () => Main.snowMoon),
-				Pick("Festa", ItemID.PartyPresent, TimeAction.Party, () => BirthdayParty.ManualParty),
+				Pick(T("BloodMoon"), ItemID.BloodMoonStarter, TimeAction.BloodMoon, () => Main.bloodMoon),
+				Pick(T("Eclipse"), ItemID.SolarTablet, TimeAction.Eclipse, () => Main.eclipse),
+				Pick(T("GoblinArmy"), ItemID.GoblinBattleStandard, TimeAction.GoblinArmy, () => TimeControlSystem.InvasionActive(InvasionID.GoblinArmy)),
+				Pick(T("Pirates"), ItemID.PirateMap, TimeAction.Pirates, () => TimeControlSystem.InvasionActive(InvasionID.PirateInvasion)),
+				Pick(T("FrostLegion"), ItemID.SnowGlobe, TimeAction.FrostLegion, () => TimeControlSystem.InvasionActive(InvasionID.SnowLegion)),
+				Pick(T("Martians"), ItemID.MartianConduitPlating, TimeAction.Martians, () => TimeControlSystem.InvasionActive(InvasionID.MartianMadness)),
+				Pick(T("PumpkinMoon"), ItemID.PumpkinMoonMedallion, TimeAction.PumpkinMoon, () => Main.pumpkinMoon),
+				Pick(T("FrostMoon"), ItemID.NaughtyPresent, TimeAction.FrostMoon, () => Main.snowMoon),
+				Pick(T("Party"), ItemID.PartyPresent, TimeAction.Party, () => BirthdayParty.ManualParty),
 			};
 
 			Option[] bosses = new Option[BossSummoner.Bosses.Length];
@@ -110,22 +104,22 @@ namespace LunaticMovset.Common
 
 				bosses[i] = new Option
 				{
-					Label = boss.Name,
+					Label = Language.GetText(boss.NameKey),
 					Icon = boss.Icon,
 					Invoke = () => BossSummoner.Request(index),
 					IsActive = () => NPC.AnyNPCs(boss.Types[0]),
-					ActiveHint = "Ja esta presente",
-					IdleHint = "Clique para invocar",
+					ActiveHint = T("BossPresent"),
+					IdleHint = T("BossSummon"),
 				};
 			}
 
 			root = new[]
 			{
-				Group("Tempo", ItemID.Sundial, time),
-				Group("Clima", ItemID.Umbrella, weather),
-				Group("Eventos", ItemID.BloodMoonStarter, events),
-				Group("Chefes", ItemID.SuspiciousLookingEye, bosses),
-				Pick("Encerrar eventos", ItemID.CalmingPotion, TimeAction.StopEvents),
+				Group(T("GroupTime"), ItemID.Sundial, time),
+				Group(T("GroupWeather"), ItemID.Umbrella, weather),
+				Group(T("GroupEvents"), ItemID.BloodMoonStarter, events),
+				Group(T("GroupBosses"), ItemID.SuspiciousLookingEye, bosses),
+				Pick(T("StopEvents"), ItemID.CalmingPotion, TimeAction.StopEvents),
 			};
 		}
 
@@ -135,17 +129,19 @@ namespace LunaticMovset.Common
 			current = null;
 		}
 
-		private static Option Pick(string label, int icon, TimeAction action, Func<bool> isActive = null)
+		private static LocalizedText T(string key) => Language.GetText("Mods.LunaticMovset.TimeWheel." + key);
+
+		private static Option Pick(LocalizedText label, int icon, TimeAction action, Func<bool> isActive = null)
 		{
 			return new Option { Label = label, Icon = icon, Invoke = () => TimeControlSystem.Request(action), IsActive = isActive };
 		}
 
-		private static Option Group(string label, int icon, Option[] children)
+		private static Option Group(LocalizedText label, int icon, Option[] children)
 		{
 			return new Option { Label = label, Icon = icon, Children = children };
 		}
 
-		private static void Open(Option[] options, string title)
+		private static void Open(Option[] options, LocalizedText title)
 		{
 			current = options;
 			currentTitle = title;
@@ -205,7 +201,7 @@ namespace LunaticMovset.Common
 				}
 				else
 				{
-					Open(root, "Controle do Tempo");
+					Open(root, T("Title"));
 				}
 
 				return;
@@ -244,7 +240,7 @@ namespace LunaticMovset.Common
 				}
 				else
 				{
-					Open(root, "Controle do Tempo");
+					Open(root, T("Title"));
 				}
 			}
 		}
@@ -330,18 +326,18 @@ namespace LunaticMovset.Common
 
 		private void DrawWheel(SpriteBatch spriteBatch)
 		{
-			bubble ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/Projectile_Burst_Core", AssetRequestMode.ImmediateLoad);
-			seal ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/Lunatic_Teleport_Seal", AssetRequestMode.ImmediateLoad);
-
 			float grow = MathHelper.Clamp(openTime / 8f, 0f, 1f);
 			float ease = 1f - (1f - grow) * (1f - grow);
 			Vector2 center = Center;
 
 			// Dark backdrop with a slowly turning seal behind the slots.
 			DrawBubble(spriteBatch, center, Color.Black * (0.55f * ease), (OuterReach * 2f + 20f) * ease);
-			Texture2D ring = seal.Value;
-			float ringScale = (Radius * 2f + SlotSize) / ring.Width * ease;
-			spriteBatch.Draw(ring, center, null, Color.White * (0.55f * ease), Main.GlobalTimeWrappedHourly * 0.3f, ring.Size() / 2f, ringScale, SpriteEffects.None, 0f);
+			float sealDiameter = (Radius * 2f + SlotSize) * ease;
+			float sealScale = ProceduralTextures.ScaleFor(sealDiameter);
+			float spin = Main.GlobalTimeWrappedHourly * 0.3f;
+			spriteBatch.Draw(ProceduralTextures.PhotonRing, center, null, Color.White * (0.55f * ease), 0f, ProceduralTextures.Origin, sealScale, SpriteEffects.None, 0f);
+			spriteBatch.Draw(ProceduralTextures.Star, center, null, ProceduralTextures.Additive(Color.White) * (0.3f * ease), spin, ProceduralTextures.Origin, sealScale, SpriteEffects.None, 0f);
+			spriteBatch.Draw(ProceduralTextures.Star, center, null, ProceduralTextures.Additive(Color.White) * (0.3f * ease), -spin + MathHelper.PiOver4, ProceduralTextures.Origin, sealScale, SpriteEffects.None, 0f);
 
 			int count = current.Length;
 
@@ -363,28 +359,28 @@ namespace LunaticMovset.Common
 
 		private void DrawCenterText(SpriteBatch spriteBatch, Vector2 center)
 		{
-			string title = currentTitle;
-			string detail = current == root ? "Esquerdo: escolher   Direito/G: fechar" : "Esquerdo: escolher   Direito: voltar";
+			string title = currentTitle.Value;
+			string detail = T(current == root ? "HintRoot" : "HintSub").Value;
 			Color color = Color.White;
 
 			if (hovered >= 0)
 			{
 				Option option = current[hovered];
-				title = option.Label;
+				title = option.Label.Value;
 
 				if (option.Children != null)
 				{
-					detail = "Abrir categoria";
+					detail = T("OpenCategory").Value;
 				}
 				else if (option.IsActive != null)
 				{
 					bool active = option.IsActive();
-					detail = active ? option.ActiveHint : option.IdleHint;
+					detail = (active ? option.ActiveHint : option.IdleHint).Value;
 					color = active ? ActiveColor : Color.White;
 				}
 				else
 				{
-					detail = "Clique para usar";
+					detail = T("ClickToUse").Value;
 				}
 			}
 
@@ -394,7 +390,7 @@ namespace LunaticMovset.Common
 
 		private void DrawBubble(SpriteBatch spriteBatch, Vector2 position, Color color, float diameter)
 		{
-			spriteBatch.Draw(bubble.Value, position, BubbleFrame, color, 0f, BubbleOrigin, diameter / BubbleContentDiameter, SpriteEffects.None, 0f);
+			spriteBatch.Draw(ProceduralTextures.Disc, position, null, color, 0f, ProceduralTextures.Origin, ProceduralTextures.ScaleFor(diameter), SpriteEffects.None, 0f);
 		}
 
 		private static void DrawItemIcon(SpriteBatch spriteBatch, int itemType, Vector2 position, float size)

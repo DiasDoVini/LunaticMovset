@@ -22,13 +22,11 @@ namespace LunaticMovset.Content.Elements.Projectiles
 		Spin,
 	}
 
-	// A texture from Content/Assets/Utils (see CATALOG.md there) and how to draw it: its
+	// One of the game's own textures (a path like "Terraria/Images/Projectile_47") and how to draw it: its
 	// frames, which way it points, its size and whether it glows. The generic spells
 	// take one of these in their spec to be drawn with real art instead of shapes.
 	public sealed class SpriteArt
 	{
-		private const string Root = "LunaticMovset/Content/Assets/Utils/";
-
 		public readonly string Path;
 
 		// Frames stacked top to bottom. Variants picks one frame per projectile instead of
@@ -67,9 +65,8 @@ namespace LunaticMovset.Content.Elements.Projectiles
 			Path = path;
 		}
 
-		// Paths starting with "Terraria/" are the game's own textures (an item's sprite, say);
-		// anything else is in Assets/Utils.
-		public Texture2D Texture => (asset ??= ModContent.Request<Texture2D>(Path.StartsWith("Terraria/") ? Path : Root + Path, AssetRequestMode.ImmediateLoad)).Value;
+		// Loaded from the game's own files at runtime; nothing is shipped with the mod.
+		public Texture2D Texture => (asset ??= ModContent.Request<Texture2D>(Path, AssetRequestMode.ImmediateLoad)).Value;
 
 		// The sprite of a vanilla item.
 		public static SpriteArt Item(int itemId) => new($"Terraria/Images/Item_{itemId}");

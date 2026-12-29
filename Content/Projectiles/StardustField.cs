@@ -136,8 +136,8 @@ namespace LunaticMovset.Content.Projectiles
 		{
 			stars ??= new[]
 			{
-				ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/StarDustSky/Misc_TwinkleStar_0", AssetRequestMode.ImmediateLoad),
-				ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/StarDustSky/Misc_TwinkleStar_1", AssetRequestMode.ImmediateLoad)
+				ModContent.Request<Texture2D>("Terraria/Images/Misc/StarDustSky/Star 0", AssetRequestMode.ImmediateLoad),
+				ModContent.Request<Texture2D>("Terraria/Images/Misc/StarDustSky/Star 1", AssetRequestMode.ImmediateLoad)
 			};
 
 			float opacity = Opacity();
