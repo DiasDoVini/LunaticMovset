@@ -11,6 +11,9 @@ namespace LunaticMovset.Content.Projectiles
 	// the first solid tile.
 	public class PhantasmalDeathray : ModProjectile
 	{
+		// Drawn entirely in PreDraw; no sprite is shipped, so this points at an empty vanilla texture.
+		public override string Texture => "Terraria/Images/Projectile_0";
+
 		public const int LifeTicks = 80;
 
 		private const float MaxLength = 1400f;

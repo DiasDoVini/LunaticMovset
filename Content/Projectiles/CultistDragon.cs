@@ -16,6 +16,9 @@ namespace LunaticMovset.Content.Projectiles
 	// same trailing worm without any inter-projectile syncing.
 	public class CultistDragon : ModProjectile
 	{
+		// The dragon head is the game's own sprite, loaded at runtime; nothing is shipped with the mod.
+		public override string Texture => "Terraria/Images/NPC_454";
+
 		public const int LifeTicks = 660;
 
 		// Spacing is in ticks of travel, so at FlySpeed the gap is SpacingTicks * FlySpeed

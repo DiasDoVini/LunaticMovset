@@ -13,6 +13,9 @@ namespace LunaticMovset.Content.Projectiles
 	// Projectile.Center is the base of the column; ai[0] is the charge from 0 to 1.
 	public class LightPillar : ModProjectile
 	{
+		// Drawn entirely in PreDraw; no sprite is shipped, so this points at an empty vanilla texture.
+		public override string Texture => "Terraria/Images/Projectile_0";
+
 		public const int LifeTicks = 72;
 		private const int RiseTicks = 12;
 		private const int FadeTicks = 16;
