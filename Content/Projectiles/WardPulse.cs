@@ -17,7 +17,7 @@ namespace LunaticMovset.Content.Projectiles
 		private static readonly Color FrenzyColor = CosmicPalette.EclipseHot;
 
 		// Drawn procedurally; the sprite only satisfies the texture every projectile needs.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Lunatic_Outer_Magic_Circle";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		private bool Frenzy => Projectile.ai[0] == 1f;
 

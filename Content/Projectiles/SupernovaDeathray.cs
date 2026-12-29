@@ -37,7 +37,7 @@ namespace LunaticMovset.Content.Projectiles
 		private static readonly Color CorruptGlow = new Color(200, 40, 110);
 
 		// Drawn procedurally; the sprite only satisfies the texture every projectile needs.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Projectile_White_3_Part_Beam";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		private int Age => Duration - Projectile.timeLeft;
 

@@ -83,7 +83,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 
 		public override bool PreDraw(ref Color lightColor)
 		{
-			scythe ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/DarkMage/Proj_DeathSickle_274", AssetRequestMode.ImmediateLoad);
+			scythe ??= ModContent.Request<Texture2D>("Terraria/Images/Projectile_274", AssetRequestMode.ImmediateLoad);
 			Texture2D texture = scythe.Value;
 			ElementPalette palette = Palette;
 

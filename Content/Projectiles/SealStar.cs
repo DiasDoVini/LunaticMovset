@@ -34,7 +34,7 @@ namespace LunaticMovset.Content.Projectiles
 		private static readonly Color NovaCore = CosmicPalette.Star;
 
 		// Drawn procedurally; the sprite only satisfies the texture every projectile needs.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Particle_White_Shine_4_Point_Star";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		private bool Nova => Projectile.ai[0] == 1f;
 

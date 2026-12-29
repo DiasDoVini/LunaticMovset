@@ -34,86 +34,86 @@ namespace LunaticMovset.Content.Elements.Projectiles
 		// An exclusive debuff (see ElementDebuffs).
 		private static int Ex<T>() where T : ModBuff => ModContent.BuffType<T>();
 
-		// ---------------------------------------------------------------- art (see Assets/Utils/CATALOG.md)
+		// ---------------------------------------------------------------- art
 
 		// Water
-		public static readonly SpriteArt BubbleArt = new("WaterMage/Proj_Bubble_410") { Facing = ArtFacing.Spin, Spin = 0.05f, Scale = 0.9f, Trail = 0.25f };
-		public static readonly SpriteArt TyphoonArt = new("WaterMage/Proj_Typhoon_409") { Frames = 3, Facing = ArtFacing.None, Scale = 0.55f };
+		public static readonly SpriteArt BubbleArt = new("Terraria/Images/Projectile_410") { Facing = ArtFacing.Spin, Spin = 0.05f, Scale = 0.9f, Trail = 0.25f };
+		public static readonly SpriteArt TyphoonArt = new("Terraria/Images/Projectile_409") { Frames = 3, Facing = ArtFacing.None, Scale = 0.55f };
 		public static readonly SpriteArt SharkronArt = new("Terraria/Images/NPC_372") { Frames = 4, FrameTicks = 6, Facing = ArtFacing.None, Lit = true, Scale = 0.7f };
 
 		// Fire
-		public static readonly SpriteArt FireballArt = new("FireMage/Proj_CultistBossFireBall_467") { Frames = 4, Facing = ArtFacing.None, Scale = 0.75f, Trail = 0f };
-		public static readonly SpriteArt SmallFireballArt = new("FireMage/Proj_CultistBossFireBall_467") { Frames = 4, Facing = ArtFacing.None, Scale = 0.45f, Trail = 0f };
-		public static readonly SpriteArt EmberArt = new("FireMage/Proj_Flamelash_34") { Frames = 6, Facing = ArtFacing.VelocityUp, RotationOffset = MathHelper.Pi, Scale = 0.6f };
-		public static readonly SpriteArt SunfuryArt = new("FireMage/Proj_Sunfury_35") { Facing = ArtFacing.Spin, Spin = 0.25f, Scale = 0.9f };
+		public static readonly SpriteArt FireballArt = new("Terraria/Images/Projectile_467") { Frames = 4, Facing = ArtFacing.None, Scale = 0.75f, Trail = 0f };
+		public static readonly SpriteArt SmallFireballArt = new("Terraria/Images/Projectile_467") { Frames = 4, Facing = ArtFacing.None, Scale = 0.45f, Trail = 0f };
+		public static readonly SpriteArt EmberArt = new("Terraria/Images/Projectile_34") { Frames = 6, Facing = ArtFacing.VelocityUp, RotationOffset = MathHelper.Pi, Scale = 0.6f };
+		public static readonly SpriteArt SunfuryArt = new("Terraria/Images/Projectile_35") { Facing = ArtFacing.Spin, Spin = 0.25f, Scale = 0.9f };
 		public static readonly SpriteArt BetsyFireballArt = new("Terraria/Images/Projectile_686") { Facing = ArtFacing.VelocityUp, Scale = 1f, Trail = 0.2f };
-		public static readonly SpriteArt FireDragonArt = new("SolarSky/Proj_MonkStaffT2Ghast_700") { Frames = 4, Scale = 0.8f };
+		public static readonly SpriteArt FireDragonArt = new("Terraria/Images/Projectile_700") { Frames = 4, Scale = 0.8f };
 
 		// Earth
-		public static readonly SpriteArt PebbleArt = new("EarthMage/Proj_BoulderStaffOfEarth_261") { Facing = ArtFacing.Spin, Spin = 0.15f, Scale = 0.45f, Lit = true, Trail = 0f };
-		public static readonly SpriteArt DrillArt = new("EarthMage/Proj_BoulderStaffOfEarth_261") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.1f, Lit = true, Trail = 0.2f };
-		public static readonly SpriteArt GolemFistArt = new("EarthMage/NPC_GolemFistLeft_247") { FacesLeft = true, RotationOffset = MathHelper.Pi, Scale = 0.8f, Lit = true };
-		public static readonly SpriteArt CrystalLeafArt = new("EarthMage/Proj_CrystalLeaf_226") { Facing = ArtFacing.None, Scale = 1.3f };
-		public static readonly SpriteArt CrystalShotArt = new("EarthMage/Proj_CrystalLeafShot_227") { Scale = 1f };
+		public static readonly SpriteArt PebbleArt = new("Terraria/Images/Projectile_261") { Facing = ArtFacing.Spin, Spin = 0.15f, Scale = 0.45f, Lit = true, Trail = 0f };
+		public static readonly SpriteArt DrillArt = new("Terraria/Images/Projectile_261") { Facing = ArtFacing.Spin, Spin = 0.3f, Scale = 1.1f, Lit = true, Trail = 0.2f };
+		public static readonly SpriteArt GolemFistArt = new("Terraria/Images/NPC_247") { FacesLeft = true, RotationOffset = MathHelper.Pi, Scale = 0.8f, Lit = true };
+		public static readonly SpriteArt CrystalLeafArt = new("Terraria/Images/Projectile_226") { Facing = ArtFacing.None, Scale = 1.3f };
+		public static readonly SpriteArt CrystalShotArt = new("Terraria/Images/Projectile_227") { Scale = 1f };
 		public static readonly SpriteArt GolemRockArt = new("Terraria/Images/Projectile_909") { Frames = 6, Variants = true, Facing = ArtFacing.Spin, Spin = 0.15f, Lit = true, Trail = 0f };
 		public static readonly SpriteArt PlanteraSeedArt = new("Terraria/Images/Projectile_275") { Frames = 2, FrameTicks = 4, Facing = ArtFacing.VelocityUp, Scale = 1.1f };
 
 		// Air
-		public static readonly SpriteArt WindSlashArt = new("WindMage/Proj_NightsEdge_972") { Frames = 4, FrameTicks = 3, Glow = true, Tint = new Color(170, 255, 225), Scale = 0.35f };
-		public static readonly SpriteArt SonicBoomArt = new("WindMage/Proj_DD2SquireSonicBoom_684") { Facing = ArtFacing.VelocityUp, Glow = true, Tint = new Color(200, 255, 235), Scale = 0.5f };
-		public static readonly SpriteArt MiniTornadoArt = new("WindMage/Proj_WeatherPainShot_969") { Frames = 8, FrameTicks = 3, Facing = ArtFacing.None, Scale = 1.2f };
+		public static readonly SpriteArt WindSlashArt = new("Terraria/Images/Projectile_972") { Frames = 4, FrameTicks = 3, Glow = true, Tint = new Color(170, 255, 225), Scale = 0.35f };
+		public static readonly SpriteArt SonicBoomArt = new("Terraria/Images/Projectile_684") { Facing = ArtFacing.VelocityUp, Glow = true, Tint = new Color(200, 255, 235), Scale = 0.5f };
+		public static readonly SpriteArt MiniTornadoArt = new("Terraria/Images/Projectile_969") { Frames = 8, FrameTicks = 3, Facing = ArtFacing.None, Scale = 1.2f };
 		public static readonly SpriteArt HarpyFeatherArt = new("Terraria/Images/Projectile_38") { Facing = ArtFacing.VelocityUp, Scale = 1f, Trail = 0.2f };
 
 		// Lightning
-		public static readonly SpriteArt LightningOrbArt = new("LightningMage/Proj_CultistBossLightningOrb_465") { Frames = 4, Facing = ArtFacing.None, Scale = 0.35f, Trail = 0.2f };
-		public static readonly SpriteArt ThunderWispArt = new("LightningMage/Proj_CultistBossLightningOrb_465") { Frames = 4, Facing = ArtFacing.None, Scale = 0.28f };
-		public static readonly SpriteArt NimbusArt = new("LightningMage/NPC_AngryNimbus_250") { Frames = 4, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true, Scale = 1.3f };
+		public static readonly SpriteArt LightningOrbArt = new("Terraria/Images/Projectile_465") { Frames = 4, Facing = ArtFacing.None, Scale = 0.35f, Trail = 0.2f };
+		public static readonly SpriteArt ThunderWispArt = new("Terraria/Images/Projectile_465") { Frames = 4, Facing = ArtFacing.None, Scale = 0.28f };
+		public static readonly SpriteArt NimbusArt = new("Terraria/Images/NPC_250") { Frames = 4, FrameTicks = 6, Facing = ArtFacing.None, FacesLeft = true, Scale = 1.3f };
 		public static readonly SpriteArt ProbeArt = new("Terraria/Images/NPC_139") { Facing = ArtFacing.None, FacesLeft = true, Lit = true, Scale = 1f };
 		public static readonly SpriteArt SaucerMissileArt = new("Terraria/Images/Projectile_448") { Frames = 3, FrameTicks = 4, Facing = ArtFacing.VelocityUp, Scale = 1f };
 
 		// Void
-		public static readonly SpriteArt EclipseArt = new("VoidMage/Misc_SunEclipse") { Facing = ArtFacing.Spin, Spin = 0.01f, Glow = true, Tint = new Color(200, 140, 255), Scale = 1.4f };
+		public static readonly SpriteArt EclipseArt = new("Terraria/Images/Sun3") { Facing = ArtFacing.Spin, Spin = 0.01f, Glow = true, Tint = new Color(200, 140, 255), Scale = 1.4f };
 		public static readonly SpriteArt PhantasmalSphereArt = new("Terraria/Images/Projectile_454") { Frames = 2, Facing = ArtFacing.None, Scale = 0.32f, Trail = 0.3f };
 		public static readonly SpriteArt PhantasmalEyeArt = new("Terraria/Images/Projectile_452") { Facing = ArtFacing.VelocityUp, Scale = 0.9f, Trail = 0.4f };
 		public static readonly SpriteArt TrueEyeArt = new("Terraria/Images/NPC_400") { Frames = 4, FrameTicks = 7, Facing = ArtFacing.None, Scale = 0.45f };
 
 		// Light
-		public static readonly SpriteArt LightDartArt = new("LightMage/Proj_FairyQueenRangedItemShot_932") { Glow = true, Tint = new Color(255, 235, 170), Scale = 0.45f, Trail = 0.25f };
-		public static readonly SpriteArt PrismLanceArt = new("LightMage/Proj_FairyQueenLance_919") { Glow = true, Scale = 0.6f, Trail = 0.3f };
-		public static readonly SpriteArt JudgementLanceArt = new("LightMage/Proj_FairyQueenLance_919") { Glow = true, Tint = new Color(255, 230, 150), Scale = 2.2f, Trail = 0.5f };
-		public static readonly SpriteArt TerraprismaArt = new("LightMage/Proj_FairyQueenLance_919") { Glow = true, Scale = 0.55f };
-		public static readonly SpriteArt GoldCrescentArt = new("WindMage/Proj_DD2SquireSonicBoom_684") { Facing = ArtFacing.VelocityUp, Glow = true, Tint = new Color(255, 225, 120), Scale = 1.1f, Trail = 0.4f };
+		public static readonly SpriteArt LightDartArt = new("Terraria/Images/Projectile_932") { Glow = true, Tint = new Color(255, 235, 170), Scale = 0.45f, Trail = 0.25f };
+		public static readonly SpriteArt PrismLanceArt = new("Terraria/Images/Projectile_919") { Glow = true, Scale = 0.6f, Trail = 0.3f };
+		public static readonly SpriteArt JudgementLanceArt = new("Terraria/Images/Projectile_919") { Glow = true, Tint = new Color(255, 230, 150), Scale = 2.2f, Trail = 0.5f };
+		public static readonly SpriteArt TerraprismaArt = new("Terraria/Images/Projectile_919") { Glow = true, Scale = 0.55f };
+		public static readonly SpriteArt GoldCrescentArt = new("Terraria/Images/Projectile_684") { Facing = ArtFacing.VelocityUp, Glow = true, Tint = new Color(255, 225, 120), Scale = 1.1f, Trail = 0.4f };
 		public static readonly SpriteArt SacredSwordArt = new("Terraria/Images/Item_" + ItemID.TrueExcalibur) { Facing = ArtFacing.None, RotationOffset = MathHelper.PiOver4 * 3f, Scale = 1.8f };
 
 		// Dark
-		public static readonly SpriteArt ScytheArt = new("DarkMage/Proj_DemonSickle_44") { Facing = ArtFacing.Spin, Spin = 0.35f, Scale = 0.7f };
-		public static readonly SpriteArt DarkFireballArt = new("DarkMage/Proj_CultistBossFireBallClone_468") { Frames = 4, Facing = ArtFacing.None, Scale = 0.9f, Trail = 0f };
-		public static readonly SpriteArt ReaperArt = new("DarkMage/NPC_Reaper_253") { Frames = 3, FrameTicks = 8, Facing = ArtFacing.None, FacesLeft = true, Scale = 1f };
-		public static readonly SpriteArt ShadowClawArt = new("VoidMage/Proj_InsanityShadowFriendly_964") { Tint = new Color(150, 25, 60), RotationOffset = MathHelper.PiOver2, Anchor = new Vector2(0.35f, 1f) };
+		public static readonly SpriteArt ScytheArt = new("Terraria/Images/Projectile_44") { Facing = ArtFacing.Spin, Spin = 0.35f, Scale = 0.7f };
+		public static readonly SpriteArt DarkFireballArt = new("Terraria/Images/Projectile_468") { Frames = 4, Facing = ArtFacing.None, Scale = 0.9f, Trail = 0f };
+		public static readonly SpriteArt ReaperArt = new("Terraria/Images/NPC_253") { Frames = 3, FrameTicks = 8, Facing = ArtFacing.None, FacesLeft = true, Scale = 1f };
+		public static readonly SpriteArt ShadowClawArt = new("Terraria/Images/Projectile_964") { Tint = new Color(150, 25, 60), RotationOffset = MathHelper.PiOver2, Anchor = new Vector2(0.35f, 1f) };
 		public static readonly SpriteArt SkeletronHeadArt = new("Terraria/Images/NPC_35") { Facing = ArtFacing.None, Lit = true, Scale = 0.6f };
 		public static readonly SpriteArt SkullArt = new("Terraria/Images/Projectile_270") { Frames = 3, Variants = true, Facing = ArtFacing.Spin, Spin = 0.2f, Scale = 0.8f, Trail = 0.3f };
 
 		// Blood
-		public static readonly SpriteArt VampireKnifeArt = new("BloodMage/Proj_VampireKnife_304") { Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt BloodDartArt = new("BloodMage/Proj_PoisonDartBlowgun_267") { Facing = ArtFacing.VelocityUp };
-		public static readonly SpriteArt RubyArt = new("BloodMage/Proj_GemHookRuby_234") { Facing = ArtFacing.Spin, Spin = 0.15f, Scale = 1.2f };
-		public static readonly SpriteArt BloodDropArt = new("BloodMage/Proj_BloodRain_245") { Facing = ArtFacing.VelocityUp, Trail = 0f };
-		public static readonly SpriteArt BloodCloudArt = new("BloodMage/Proj_BloodCloudRaining_244") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None };
-		public static readonly SpriteArt BloodletArt = new("BloodMage/Proj_BloodCloudMoving_243") { Frames = 4, FrameTicks = 6, Facing = ArtFacing.None, Scale = 1.3f };
-		public static readonly SpriteArt BloodSpikeArt = new("BloodMage/Proj_SharpTears_756") { Frames = 6, Variants = true };
+		public static readonly SpriteArt VampireKnifeArt = new("Terraria/Images/Projectile_304") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt BloodDartArt = new("Terraria/Images/Projectile_267") { Facing = ArtFacing.VelocityUp };
+		public static readonly SpriteArt RubyArt = new("Terraria/Images/Projectile_234") { Facing = ArtFacing.Spin, Spin = 0.15f, Scale = 1.2f };
+		public static readonly SpriteArt BloodDropArt = new("Terraria/Images/Projectile_245") { Facing = ArtFacing.VelocityUp, Trail = 0f };
+		public static readonly SpriteArt BloodCloudArt = new("Terraria/Images/Projectile_244") { Frames = 6, FrameTicks = 6, Facing = ArtFacing.None };
+		public static readonly SpriteArt BloodletArt = new("Terraria/Images/Projectile_243") { Frames = 4, FrameTicks = 6, Facing = ArtFacing.None, Scale = 1.3f };
+		public static readonly SpriteArt BloodSpikeArt = new("Terraria/Images/Projectile_756") { Frames = 6, Variants = true };
 		public static readonly SpriteArt CreeperArt = new("Terraria/Images/NPC_267") { Facing = ArtFacing.None, Lit = true, Scale = 0.8f };
 		public static readonly SpriteArt DreadnautilusArt = new("Terraria/Images/NPC_618") { Frames = 4, FrameTicks = 7, Facing = ArtFacing.None, FacesLeft = true, Lit = true, Scale = 0.5f };
 		public static readonly SpriteArt NautilusTearArt = new("Terraria/Images/Projectile_813") { Facing = ArtFacing.VelocityUp, Scale = 0.55f, Trail = 0.2f };
 
 		// Ice
-		public static readonly SpriteArt FrostShardArt = new("IceMage/Proj_FrostShard_349") { Frames = 5, Variants = true, Facing = ArtFacing.VelocityUp, Scale = 1.3f };
-		public static readonly SpriteArt IceSickleArt = new("IceMage/Proj_IceSickle_263") { Facing = ArtFacing.Spin, Spin = 0.3f };
-		public static readonly SpriteArt FrostWaveArt = new("IceMage/Proj_FrostWave_348") { Facing = ArtFacing.VelocityUp, Scale = 1.4f, Trail = 0.3f };
-		public static readonly SpriteArt IceSpearArt = new("IceMage/Proj_NorthPoleSpear_343") { Facing = ArtFacing.VelocityUp, Scale = 1.1f };
-		public static readonly SpriteArt SnowflakeArt = new("IceMage/Proj_NorthPoleSnowflake_344") { Frames = 3, Variants = true, Facing = ArtFacing.Spin, Spin = 0.08f, Trail = 0f };
-		public static readonly SpriteArt FrostSpriteArt = new("IceMage/Proj_CoolWhipProj_917") { Facing = ArtFacing.Spin, Spin = 0.04f, Scale = 0.75f };
-		public static readonly SpriteArt IceStarArt = new("IceMage/Proj_CultistBossIceMist_464") { Facing = ArtFacing.Spin, Spin = 0.02f, Scale = 0.6f };
-		public static readonly SpriteArt IceSpikeArt = new("IceMage/Proj_DeerclopsIceSpike_961") { Frames = 5, Variants = true };
+		public static readonly SpriteArt FrostShardArt = new("Terraria/Images/Projectile_349") { Frames = 5, Variants = true, Facing = ArtFacing.VelocityUp, Scale = 1.3f };
+		public static readonly SpriteArt IceSickleArt = new("Terraria/Images/Projectile_263") { Facing = ArtFacing.Spin, Spin = 0.3f };
+		public static readonly SpriteArt FrostWaveArt = new("Terraria/Images/Projectile_348") { Facing = ArtFacing.VelocityUp, Scale = 1.4f, Trail = 0.3f };
+		public static readonly SpriteArt IceSpearArt = new("Terraria/Images/Projectile_343") { Facing = ArtFacing.VelocityUp, Scale = 1.1f };
+		public static readonly SpriteArt SnowflakeArt = new("Terraria/Images/Projectile_344") { Frames = 3, Variants = true, Facing = ArtFacing.Spin, Spin = 0.08f, Trail = 0f };
+		public static readonly SpriteArt FrostSpriteArt = new("Terraria/Images/Projectile_917") { Facing = ArtFacing.Spin, Spin = 0.04f, Scale = 0.75f };
+		public static readonly SpriteArt IceStarArt = new("Terraria/Images/Projectile_464") { Facing = ArtFacing.Spin, Spin = 0.02f, Scale = 0.6f };
+		public static readonly SpriteArt IceSpikeArt = new("Terraria/Images/Projectile_961") { Frames = 5, Variants = true };
 		public static readonly SpriteArt IceQueenArt = new("Terraria/Images/NPC_345") { Frames = 6, FrameTicks = 7, Facing = ArtFacing.None, Scale = 0.28f };
 		public static readonly SpriteArt EverscreamArt = new("Terraria/Images/NPC_344") { Frames = 10, FrameTicks = 7, Facing = ArtFacing.None, Lit = true, Scale = 0.42f };
 
@@ -167,7 +167,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 		public static readonly BoltSpec Corrosion = Bolt(new BoltSpec { Element = Element.Dark, Radius = 9f, Life = 100, MineOnImpact = true, MineRadius = 44f, MineBudget = 80, BlastRadius = 70f, BlastRatio = 0.5f });
 
 		// Iconic signatures
-		public static readonly SpriteArt PsychicRockArt = new("NebulaSky/Misc_FloatingRock_1") { Facing = ArtFacing.Spin, Spin = 0.2f, Scale = 2f, Lit = true, Trail = 0.2f };
+		public static readonly SpriteArt PsychicRockArt = new("Terraria/Images/Misc/NebulaSky/Rock_1") { Facing = ArtFacing.Spin, Spin = 0.2f, Scale = 2f, Lit = true, Trail = 0.2f };
 		public static readonly BoltSpec PsychicRock = Bolt(new BoltSpec { Element = Element.Nebula, Radius = 12f, Pierce = 2, Life = 90, BlastRadius = 60f, BlastRatio = 0.5f, Debuff = BuffID.Confused, DebuffTime = 120, DeathSound = SoundID.Dig, Art = PsychicRockArt });
 		public static readonly BoltSpec HollowPurple = Bolt(new BoltSpec { Element = Element.Void, Radius = 44f, Pierce = -1, HitCooldown = 12, Life = 150, TileCollide = false, MineRadius = 72f, MineBudget = 1200, Erase = true, Debuff = Ex<Buffs.Crushed>(), DebuffTime = 240, DeathSound = SoundID.Item14 });
 

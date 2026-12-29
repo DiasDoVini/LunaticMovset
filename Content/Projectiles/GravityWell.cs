@@ -345,7 +345,7 @@ namespace LunaticMovset.Content.Projectiles
 
 			for (int i = 0; i < DebrisCount; i++)
 			{
-				debris[i] = ModContent.Request<Texture2D>($"LunaticMovset/Content/Assets/Utils/NebulaSky/Misc_FloatingRock_{i}", AssetRequestMode.ImmediateLoad);
+				debris[i] = ModContent.Request<Texture2D>($"Terraria/Images/Misc/NebulaSky/Rock_{i}", AssetRequestMode.ImmediateLoad);
 			}
 		}
 

@@ -418,7 +418,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 
 		public override bool PreDraw(ref Color lightColor)
 		{
-			trident ??= ModContent.Request<Texture2D>("LunaticMovset/Content/Assets/Utils/LightningMage/Proj_Trident_47", AssetRequestMode.ImmediateLoad);
+			trident ??= ModContent.Request<Texture2D>("Terraria/Images/Projectile_47", AssetRequestMode.ImmediateLoad);
 			Texture2D texture = trident.Value;
 			Vector2 basePoint = Projectile.Center - Main.screenPosition;
 			float fade = MathHelper.Clamp(Projectile.timeLeft / 20f, 0f, 1f);

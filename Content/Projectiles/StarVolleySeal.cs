@@ -29,7 +29,7 @@ namespace LunaticMovset.Content.Projectiles
 		private static readonly Color InnerColor = CosmicPalette.Magenta;
 
 		// Drawn procedurally; the sprite only satisfies the texture every projectile needs.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Ritual/Misc_RitualOuter";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		private int Age => LifeTicks - Projectile.timeLeft;
 

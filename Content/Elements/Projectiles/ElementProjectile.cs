@@ -11,7 +11,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 	public abstract class ElementProjectile : ModProjectile
 	{
 		// Every projectile needs a texture to load, even when it never draws it.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Particle_White_Shine_4_Point_Star";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		protected abstract Element Element { get; }
 

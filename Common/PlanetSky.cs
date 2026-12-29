@@ -12,12 +12,12 @@ using Terraria.Utilities;
 
 namespace LunaticMovset.Common
 {
-	// The sky of a celestial pillar, built from the art in Assets/Utils/<Planet>Sky: the
+	// The sky of a celestial pillar, built from the game's own Images/Misc/<Planet>Sky art: the
 	// gradient, the planet, and each sky's own touch (falling meteors, drifting rocks,
 	// twinkling stars, lightning). The planetary cultists call it up with their ultimates.
 	public class PlanetSky : CustomSky
 	{
-		private const string Root = "LunaticMovset/Content/Assets/Utils/";
+		private const string Root = "Terraria/Images/Misc/";
 		private const float FadeSpeed = 0.02f;
 		private const int Motes = 40;
 
@@ -125,11 +125,11 @@ namespace LunaticMovset.Common
 
 			Rectangle screen = new Rectangle(0, 0, Main.screenWidth, Main.screenHeight);
 			spriteBatch.Draw(TextureAssets.BlackTile.Value, screen, Color.Black * (opacity * 0.85f));
-			spriteBatch.Draw(Load(ref gradient, "Misc_SkyGradient"), screen, Color.White * opacity);
+			spriteBatch.Draw(Load(ref gradient, "Background"), screen, Color.White * opacity);
 
 			DrawMotes(spriteBatch);
 
-			Texture2D planetTexture = Load(ref planet, "Misc_Planet");
+			Texture2D planetTexture = Load(ref planet, "Planet");
 			float scale = planetSize * Main.screenHeight / 1080f / planetTexture.Height;
 			Vector2 at = new Vector2(Main.screenWidth * 0.5f, Main.screenHeight * 0.32f);
 			spriteBatch.Draw(planetTexture, at, null, Color.White * opacity, 0f, planetTexture.Size() / 2f, scale, SpriteEffects.None, 0f);
@@ -151,7 +151,7 @@ namespace LunaticMovset.Common
 				{
 					case Element.Solar:
 					{
-						Texture2D meteor = Extra(0, "Misc_MeteorStreak");
+						Texture2D meteor = Extra(0, "Meteor");
 						int frameHeight = meteor.Height / 4;
 						Rectangle frame = new Rectangle(0, (i % 4) * frameHeight, meteor.Width, frameHeight);
 						spriteBatch.Draw(meteor, at, frame, Color.White * (opacity * depth), 0f, frame.Size() / 2f, depth, SpriteEffects.None, 0f);
@@ -160,7 +160,7 @@ namespace LunaticMovset.Common
 
 					case Element.Nebula:
 					{
-						Texture2D rock = Extra(i % 3, $"Misc_FloatingRock_{i % 3}");
+						Texture2D rock = Extra(i % 3, $"Rock_{i % 3}");
 						float bob = (float)Math.Sin(Main.GlobalTimeWrappedHourly + i) * 6f;
 						Color shade = Color.Lerp(Color.Black, new Color(255, 180, 240), depth) * opacity;
 						spriteBatch.Draw(rock, at + new Vector2(0f, bob), null, shade, i * 0.7f, rock.Size() / 2f, depth * 2f, SpriteEffects.None, 0f);
@@ -169,7 +169,7 @@ namespace LunaticMovset.Common
 
 					case Element.Stardust:
 					{
-						Texture2D star = Extra(i % 2, $"Misc_TwinkleStar_{i % 2}");
+						Texture2D star = Extra(i % 2, $"Star {i % 2}");
 						float twinkle = 0.5f + 0.5f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 3f + i * 1.3f);
 						spriteBatch.Draw(star, at, null, (Color.White with { A = 0 }) * (opacity * twinkle * depth), 0f, star.Size() / 2f, depth * 0.6f, SpriteEffects.None, 0f);
 						break;
@@ -181,8 +181,8 @@ namespace LunaticMovset.Common
 		private void DrawLightning(SpriteBatch spriteBatch)
 		{
 			float fade = flashTimer / 20f;
-			Texture2D bolt = Extra(0, "Misc_LightningBolt");
-			Texture2D flash = Extra(1, "Misc_LightningFlash");
+			Texture2D bolt = Extra(0, "Bolt");
+			Texture2D flash = Extra(1, "Flash");
 			Vector2 at = boltPosition * new Vector2(Main.screenWidth, Main.screenHeight);
 			spriteBatch.Draw(flash, at, null, (Color.White with { A = 0 }) * (opacity * fade), 0f, new Vector2(flash.Width / 2f, 0f), 1.4f, SpriteEffects.None, 0f);
 			spriteBatch.Draw(bolt, at, null, (Color.White with { A = 0 }) * (opacity * fade), 0f, new Vector2(bolt.Width / 2f, 0f), 1.4f, SpriteEffects.None, 0f);

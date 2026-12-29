@@ -56,7 +56,7 @@ namespace LunaticMovset.Content.Projectiles
 		public static bool DistortionOwned;
 
 		// Never drawn (see DrawPlanet), but every projectile needs a texture to load.
-		public override string Texture => "LunaticMovset/Content/Assets/Utils/Sun_Eclipse";
+		public override string Texture => "Terraria/Images/Projectile_0";
 
 		protected override int RimDust => DustID.Shadowflame;
 

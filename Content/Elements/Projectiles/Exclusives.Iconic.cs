@@ -888,7 +888,7 @@ namespace LunaticMovset.Content.Elements.Projectiles
 			for (int i = Math.Max(0, Thrown); i < Rocks; i++)
 			{
 				int variant = i % 3;
-				rocks[variant] ??= ModContent.Request<Texture2D>($"LunaticMovset/Content/Assets/Utils/NebulaSky/Misc_FloatingRock_{variant}", AssetRequestMode.ImmediateLoad);
+				rocks[variant] ??= ModContent.Request<Texture2D>($"Terraria/Images/Misc/NebulaSky/Rock_{variant}", AssetRequestMode.ImmediateLoad);
 				Texture2D texture = rocks[variant].Value;
 				Vector2 at = RockPosition(i) - Main.screenPosition;
 				ProceduralTextures.Draw(ProceduralTextures.Glow, at, Glow(Palette.Hot) * 0.5f, 50f);
