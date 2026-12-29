@@ -1,7 +1,7 @@
 # Boss art per form
 
 Which vanilla bosses each mage and cultist borrows its sprites from. Forms can mix several.
-Paths are `Terraria/Images/<Asset>`; see `LunaticMovset-tools/VanillaImages/CATALOG.md`.
+Paths are `Terraria/Images/<Asset>` in the game's own `Content` folder. The mod loads these at runtime; none of them are shipped here.
 
 | Form | Bosses | Key sprites |
 |---|---|---|

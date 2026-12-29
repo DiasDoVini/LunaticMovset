@@ -4,10 +4,10 @@
 
 A [tModLoader](https://github.com/tModLoader/tModLoader) (Terraria) mod that lets the player transform into the Lunatic Cultist and fight with a moveset inspired by the boss's attacks. The mod also brings elemental forms (mages and cultists) with their own spell kits.
 
-- Author: Vini
+- Author: DiasDoVini
 - Version: 0.1 (`build.txt`)
 - Side: client and server (`side = Both`)
-- Languages: English (`en-US`) and Brazilian Portuguese (`pt-BR`)
+- Languages: English (`en-US`, the default) and Brazilian Portuguese (`pt-BR`), following the game language (see [Language](#language))
 
 ## Features
 
@@ -36,7 +36,7 @@ With the Cultist Mask equipped (or left in the inventory), the F key assumes or 
 
 ### Visual effects
 
-Compiled shaders (`Assets/Effects/*.fxc`: `CosmicRobe`, `GravitationalLens`, `SpellDistortion`) and procedural generation of textures and effects (`Common/`).
+Compiled shaders (`Assets/Effects/*.fxc`: `CosmicRobe`, `GravitationalLens`, `SpellDistortion`) and procedural generation of textures and effects (`Common/`). Spell sprites and the pillar skies are read from the game's own files at runtime (`Terraria/Images/...`); no Terraria textures are shipped with the mod.
 
 ## Stack
 
@@ -50,7 +50,7 @@ Compiled shaders (`Assets/Effects/*.fxc`: `CosmicRobe`, `GravitationalLens`, `Sp
 LunaticMovset.cs        Mod class (network packets: time control and boss summoning)
 LunaticMovset.csproj    .NET project (imports tMLMod.targets from tModLoader)
 build.txt               Mod metadata
-description.txt         Description shown in tModLoader
+description.txt         Description shown in tModLoader (English; Portuguese in description.pt-BR.txt)
 Common/                 Shared systems: time control, sanctuary, boss summoning,
                         black holes/lenses, procedural textures and effects, cosmic palette
 Content/
@@ -59,7 +59,6 @@ Content/
   Players/              Drawing layers and ModPlayer of the lunatic form
   Projectiles/          Cultist moveset projectiles
   Elements/             Elemental forms: kits, masks, projectiles, buffs, grimoire UI
-  Assets/               Reference sprites (CultistReference, Utils)
 Assets/Effects/         Compiled shaders (.fxc)
 Localization/           en-US and pt-BR translations
 BOSS-ART.md             Which vanilla bosses each form uses as an art reference
@@ -69,13 +68,17 @@ BOSS-ART.md             Which vanilla bosses each form uses as an art reference
 
 - tModLoader installed (Steam version) with the mod development tools.
 - .NET 8 SDK.
-- `LunaticMovset.csproj` imports `tMLMod.targets` from `C:\Program Files (x86)\Steam\steamapps\common\tModLoader\`. If tModLoader is in another path, adjust the `Import` line in the `.csproj`.
+- `LunaticMovset.csproj` imports `tMLMod.targets` from `<Program Files (x86)>\Steam\steamapps\common\tModLoader\`. If tModLoader is somewhere else, pass `-p:TModLoaderPath="<folder>"` (or set the `TModLoaderPath` environment variable).
 
 ## Build and installation
 
 1. Clone the repository inside tModLoader's `ModSources` folder (or point it to the repository).
 2. In tModLoader, open **Workshop > Develop Mods** and use **Build + Reload** on "Lunatic Cultist Movset".
 3. Enable the mod in **Mods** and enter a world.
+
+## Language
+
+English (`en-US`) is the default and fallback language. Portuguese (`pt-BR`) is used automatically when the game language is set to Português (Brasil). To switch, change the language in the Terraria main menu (**Settings > Language**). All text, including chat messages and combat text, comes from `Localization/*.hjson`.
 
 ## Usage
 

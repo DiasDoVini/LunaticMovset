@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace LunaticMovset.Content.Players
 {
 	// The shader that paints the cultist's robe as a drifting night sky and makes its gold
-	// trim shimmer (Assets/Effects/CosmicRobe, source in LunaticMovset-tools/Shaders). The
+	// trim shimmer (Assets/Effects/CosmicRobe). The
 	// game looks armor shaders up through an item, so this hidden item only carries it.
 	public class CosmicRobe : ModItem
 	{
