@@ -11,6 +11,9 @@ namespace LunaticMovset.Content.Projectiles
 	// button is held, swelling as they charge, then launch toward the cursor on release.
 	public abstract class ChargedSphere : ModProjectile
 	{
+		// Drawn entirely in PreDraw; no sprite is shipped, so this points at an empty vanilla texture.
+		public override string Texture => "Terraria/Images/Projectile_0";
+
 		public const int LifeTicks = 420;
 		public const float MaxChargeTicks = 120f;
 

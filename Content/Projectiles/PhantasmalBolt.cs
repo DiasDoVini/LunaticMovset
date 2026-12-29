@@ -11,6 +11,9 @@ namespace LunaticMovset.Content.Projectiles
 	// The small skull bolt the cultist and his illusions throw, filled with his night sky.
 	public class PhantasmalBolt : ModProjectile
 	{
+		// Uses the game's own Phantasmal Bolt sprite, loaded at runtime (frame 0 of 5); nothing is shipped with the mod.
+		public override string Texture => "Terraria/Images/Projectile_462";
+
 		public override void SetDefaults()
 		{
 			Projectile.width = 22;
@@ -45,7 +48,8 @@ namespace LunaticMovset.Content.Projectiles
 			ProceduralTextures.Draw(ProceduralTextures.Glow, center, ProceduralTextures.Additive(CosmicPalette.Nebula(Projectile.identity * 0.7f)) * 0.6f, 44f);
 
 			CosmicFill.Begin();
-			CosmicFill.Draw(texture, center, null, Color.White, Projectile.rotation, texture.Size() / 2f, Projectile.scale);
+			Rectangle frame = new Rectangle(0, 0, texture.Width, texture.Height / 5);
+			CosmicFill.Draw(texture, center, frame, Color.White, Projectile.rotation, frame.Size() / 2f, Projectile.scale);
 			CosmicFill.End();
 
 			return false;

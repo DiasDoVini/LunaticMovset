@@ -20,6 +20,9 @@ namespace LunaticMovset.Content.Projectiles
 	// corrupted collapse is its negative, blacking out the screen and carving a crater.
 	public class Supernova : ModProjectile
 	{
+		// Drawn entirely in PreDraw; no sprite is shipped, so this points at an empty vanilla texture.
+		public override string Texture => "Terraria/Images/Projectile_0";
+
 		public const int GatherTicks = 110;
 		public const int ImplodeTicks = 18;
 		public const int BlastTicks = 70;

@@ -11,6 +11,9 @@ namespace LunaticMovset.Content.Projectiles
 	// whatever is closest on the way down, bursting open on whatever it hits.
 	public class IceCrystal : ModProjectile
 	{
+		// Drawn entirely in PreDraw; no sprite is shipped, so this points at an empty vanilla texture.
+		public override string Texture => "Terraria/Images/Projectile_0";
+
 		private const float FallAcceleration = 0.28f;
 		private const float MaxFallSpeed = 15f;
 		private const float HomingRange = 320f;
